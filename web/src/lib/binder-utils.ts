@@ -26,6 +26,7 @@ export interface BinderInventory {
   updatedAt: string;
   verifiedAt: string;
   evidence: { source: string; kind: string; coverage: string; limits: string };
+  ownershipConfirmation?: { date: string; source: string; scope: string; limits: string };
   rules: {
     mainSet: 'SPM'; mainTarget: 79; optionalSet: 'SPE'; optionalSlots: 14;
     pocketsPerPage: 4; galleryPages: 2; artworkPreference: string[];

@@ -44,7 +44,7 @@ Other current Arena snapshots are tracked under [decks/arena](decks/arena): [Sac
 
 ## Binder collections
 
-The [Spider-Man binder project](collections/spider-man/README.md) tracks **60/79 main SPM characters**, plus **8 owned SPE bonuses**. [inventory.json](collections/spider-man/inventory.json) preserves the 17 November video-verified ownership and order. The website at `/collections/spider-man/` now also presents the **[proposed layout with both scenes](collections/spider-man/scene-layout.md)**: 104 display entries across 26 full four-pocket page sides, each character displayed once, with reserved missing printings and no unassigned pockets. The larger scene is temporarily split across pages 4-6. Owned regular Miles and Spider-Punk fill their scene positions, with scene artwork as optional upgrades. The six-card Scene Box remains on order; placeholders do not change character completion. The verified layout is still selectable. The main target remains 79; the [SPM missing list](collections/spider-man/missing.txt) and deck releases remain separate.
+The [Spider-Man binder project](collections/spider-man/README.md) is **complete: 79/79 main SPM characters and 14/14 SPE bonus characters**, for 93/93 identities. The user confirmed completion on 10 December 2026. [inventory.json](collections/spider-man/inventory.json) records current ownership and the 17 November video-verified slot order. The website at `/collections/spider-man/` opens the completed character collection. The [optional panorama reference](collections/spider-man/scene-layout.md) preserves the earlier scene arrangement and observed artwork without extending the collection target. The [SPM missing list](collections/spider-man/missing.txt) is empty.
 
 ## Versioning
 

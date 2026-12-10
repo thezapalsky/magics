@@ -6,7 +6,7 @@
   import type { loadBinder } from '../lib/binder.ts';
 
   let { inventory, stats, cards: verifiedCards, scenePlan }: Omit<ReturnType<typeof loadBinder>, 'pages'> = $props();
-  let layout: 'scenes' | 'verified' = $state('scenes');
+  let layout = $state<'scenes' | 'verified'>('verified');
   let query = $state('');
   let status: BinderFilters['status'] = $state('all');
   let set: BinderFilters['set'] = $state('all');
@@ -27,8 +27,8 @@
   function reset() { query = ''; status = 'all'; set = 'all'; }
   function chooseLayout(value: typeof layout) { layout = value; reset(); }
   function displayStatus(card: BinderCard) {
-    return card.sceneCollectorNumber && card.sceneCollectorNumber !== card.collectorNumber ? 'Regular copy'
-      : card.availability === 'ordered' ? 'On order' : card.availability === 'proxy' ? 'Placeholder'
+    return card.sceneCollectorNumber && card.sceneCollectorNumber !== card.collectorNumber ? 'Owned copy'
+      : card.availability === 'ordered' ? 'Order recorded' : card.availability === 'proxy' ? 'Optional placeholder'
       : card.status === 'owned' ? 'Owned' : card.placeholder === 'label' ? 'Reserved' : 'Proxy';
   }
   onMount(() => { ready = true; });
@@ -38,25 +38,25 @@
   <a class="back-link" href="/">← My decks</a>
   <p class="eyebrow">The character collection</p>
   <h1 id="binder-title">Spider-Man<span>.</span></h1>
-  <p class="intro-note">Both scenes in your four-pocket binder, then Peter and the rest of the character collection. A reserved place for every missing card.</p>
+  <p class="intro-note">{stats.missing === 0 ? 'Every SPM and SPE character is collected.' : 'One place for every SPM and SPE character.'} Panorama artwork is a separate, optional display.</p>
   <div class="collection-progress">
     <div class="main-progress">
       <div class="progress-heading"><h2>Main collection <span>SPM</span></h2><span class="percent">{stats.percent}%</span></div>
-      <p><strong>{stats.mainOwned}<span> / {stats.mainTarget}</span></strong> legendary creatures <span class="remaining">{stats.mainMissing} to find</span></p>
+      <p><strong>{stats.mainOwned}<span> / {stats.mainTarget}</span></strong> legendary creatures <span class="remaining">{stats.mainMissing === 0 ? 'Complete' : `${stats.mainMissing} to find`}</span></p>
       <progress value={stats.mainOwned} max={stats.mainTarget} aria-label={`SPM collection: ${stats.mainOwned} of ${stats.mainTarget} owned`}></progress>
     </div>
-    <div class="bonus-progress"><h2>The extras <span>SPE</span></h2><p><strong>{stats.bonusOwned}</strong> bonus cards</p><span>{stats.bonusReserved} reserved spaces · optional additions</span></div>
+    <div class="bonus-progress"><h2>The extras <span>SPE</span></h2><p><strong>{stats.bonusOwned} / {inventory.rules.optionalSlots}</strong> bonus characters</p><span>{stats.bonusReserved === 0 ? 'Complete' : `${stats.bonusReserved} reserved spaces`}</span></div>
   </div>
-  <p class="inventory-note">Ownership checked {inventory.verifiedAt} · {stats.slots} character entries · 4 pockets per page</p>
+  <p class="inventory-note">Ownership {inventory.ownershipConfirmation ? 'confirmed' : 'checked'} {inventory.ownershipConfirmation?.date ?? inventory.verifiedAt} · {stats.slots} character entries · 4 pockets per page</p>
 </section>
 
 <div class="layout-choice" role="group" aria-label="Binder layout">
-  <button type="button" aria-pressed={layout === 'scenes'} onclick={() => chooseLayout('scenes')} disabled={!ready}>Both scenes · proposed</button>
-  <button type="button" aria-pressed={layout === 'verified'} onclick={() => chooseLayout('verified')} disabled={!ready}>Video-verified layout</button>
+  <button type="button" aria-pressed={layout === 'verified'} onclick={() => chooseLayout('verified')} disabled={!ready}>Character collection</button>
+  <button type="button" aria-pressed={layout === 'scenes'} onclick={() => chooseLayout('scenes')} disabled={!ready}>Optional panoramas</button>
 </div>
 <p class="layout-note">{layout === 'scenes'
-  ? 'Proposed rearrangement · 26 full page sides. The larger scene is split across three pages until the move to a 3×3 binder. Owned regular copies fill their scene positions; missing cards keep placeholders. The Scene Box is on order.'
-  : 'Physical layout checked in the 17 November video · 26 page sides. The proposed scene arrangement has not been physically verified.'}</p>
+  ? 'Optional November scene plan · 26 full page sides. Existing character copies fill their places. Scene-only pieces and artwork variants are outside the character collection.'
+  : `Character order from the ${inventory.verifiedAt} binder video · 26 page sides. Current ownership is shown in the original slots.`}</p>
 
 <section class="binder-controls" aria-label="Filter binder cards">
   <label class="search"><span class="sr-only">Search binder cards</span><span aria-hidden="true">⌕</span><input type="search" placeholder="Find a character…" bind:value={query} disabled={!ready} /></label>
@@ -65,7 +65,7 @@
       <button type="button" aria-pressed={status === option.value} onclick={() => status = option.value as BinderFilters['status']} disabled={!ready}>{option.label}</button>
     {/each}
   </div>
-  <label class="set-filter"><span class="sr-only">Card set</span><select aria-label="Card set" bind:value={set} disabled={!ready}><option value="all">All cards</option><option value="SPM">SPM · main characters</option><option value="SPE">SPE · bonus characters</option>{#if layout === 'scenes'}<option value="Scenes">Both scenes</option>{/if}<option value="Gallery">Display gallery</option></select></label>
+  <label class="set-filter"><span class="sr-only">Card set</span><select aria-label="Card set" bind:value={set} disabled={!ready}><option value="all">All cards</option><option value="SPM">SPM · main characters</option><option value="SPE">SPE · bonus characters</option>{#if layout === 'scenes'}<option value="Scenes">Optional scenes</option>{/if}<option value="Gallery">Display gallery</option></select></label>
 </section>
 <div class="results-heading">
   <p role="status" aria-live="polite"><strong>{matching.length}</strong> {matching.length === 1 ? 'card' : 'cards'} {filtered ? 'matching' : 'in the binder'} · {visiblePages.length} {visiblePages.length === 1 ? 'page' : 'pages'}</p>
@@ -109,7 +109,7 @@
                   <CardImage src={card.metadata.faces[card.initialFaceIndex ?? 0].images?.normal} alt={card.metadata.faces[card.initialFaceIndex ?? 0].name} eager={page.number === 1 && pocket < 2} />
                   {#if card.placeholder === 'label'}<span class="reserved-label"><span>Reserved</span><strong>{card.name}</strong><small>{card.set?.toUpperCase()} {card.collectorNumber?.padStart(4, '0')}</small></span>{/if}
                 </button>
-                <div class="pocket-info"><div class="pocket-label"><span class="pocket-set">{card.set?.toUpperCase()} {card.collectorNumber?.padStart(4, '0')}</span><span class="card-status" class:is-owned={card.status === 'owned'}><i></i>{displayStatus(card)}</span></div><h3>{card.name}</h3><span class="slot-number">{card.characterSlot ? `Character ${String(card.characterSlot).padStart(2, '0')}` : card.sceneId ? 'Scene display only' : 'Display gallery'}{card.sceneCollectorNumber && card.sceneCollectorNumber !== card.collectorNumber ? ` · scene upgrade ${card.sceneCollectorNumber.padStart(4, '0')}` : ''}</span></div>
+                <div class="pocket-info"><div class="pocket-label"><span class="pocket-set">{card.set?.toUpperCase()} {card.collectorNumber?.padStart(4, '0')}</span><span class="card-status" class:is-owned={card.status === 'owned'}><i></i>{displayStatus(card)}</span></div><h3>{card.name}</h3><span class="slot-number">{card.characterSlot ? `Character ${String(card.characterSlot).padStart(2, '0')}` : card.sceneId ? 'Scene display only' : 'Display gallery'}{card.sceneCollectorNumber && card.sceneCollectorNumber !== card.collectorNumber ? ` · optional artwork ${card.sceneCollectorNumber.padStart(4, '0')}` : ''}</span></div>
               </article>
             {:else}
               <div class="empty-pocket" data-pocket={pocket + 1} aria-label={`Empty pocket, page ${page.number}, ${positions[pocket]}`}><span aria-hidden="true">◇</span><span>Empty pocket</span></div>
@@ -122,8 +122,13 @@
 {/if}
 
 <section class="binder-notes" aria-labelledby="collection-notes">
-  <div><h2 id="collection-notes">Room for the next find.</h2><p>A new card replaces its placeholder or regular copy in the same pocket. Miles and Spider-Punk use owned regular copies while their scene printings remain optional upgrades. Gwen is missing; Web-Warriors ownership is unconfirmed. The main goal stays at 79 SPM names; SPE cards are optional. Gallery cards and the four nonlegendary scene pieces sit outside those counts. Each character appears once in the proposed layout.</p><p>Pages count sides, with page 1 on the right. The smaller scene joins across pages 2-3; gallery cards fill its two remaining pockets. The larger scene continues in artwork order across pages 4-6, followed immediately by the remaining gallery card and Peter. All 104 pockets have an assigned card or placeholder. When you move to a 3×3 binder, each scene can use one page.</p><p>Display preference: full-art / showcase → foil → regular. Artwork is a reference where the physical printing has not been identified; foil finishes are unverified.</p></div>
-  <div class="missing-downloads"><h3>Missing-card print lists</h3><a href="/exports/spider-man-spm.txt" download>SPM · {stats.mainMissing} missing ↗</a><a href="/exports/spider-man-spe.txt" download>SPE · {stats.bonusReserved} reserved ↗</a><a href="/exports/spider-man-scenes.txt" download>Scene placeholders · {sceneProxyCount} cards ↗</a><span>Use real regular copies where owned. This optional placeholder list covers the remaining scene positions; print Gwen 0202 on her reverse face. Ordered Scene Box cards and Miles / Spider-Punk artwork upgrades are excluded.</span></div>
+  <div><h2 id="collection-notes">The character checklist</h2><p>The collection covers {stats.mainTarget} main-set characters and {inventory.rules.optionalSlots} SPE bonus characters. Each character keeps its own permanent slot. Gallery cards and panorama artwork variants are separate.</p><p>The optional scene arrangement retains the original artwork order for reference. Miles, Gwen and Spider-Punk use their owned character copies in the scene positions.</p><p>Display preference: full-art / showcase → foil → regular. Artwork is a reference where the physical printing has not been identified; foil finishes are unverified.</p></div>
+  <div class="missing-downloads"><h3>Character collection</h3>
+    {#if stats.mainMissing}<a href="/exports/spider-man-spm.txt" download>SPM · {stats.mainMissing} missing ↗</a>{:else}<span>SPM complete · {stats.mainOwned}/{stats.mainTarget}</span>{/if}
+    {#if stats.bonusReserved}<a href="/exports/spider-man-spe.txt" download>SPE · {stats.bonusReserved} reserved ↗</a>{:else}<span>SPE complete · {stats.bonusOwned}/{inventory.rules.optionalSlots}</span>{/if}
+    {#if stats.missing === 0}<span>All {stats.slots} character identities owned.</span>{/if}
+    {#if layout === 'scenes' && sceneProxyCount}<a href="/exports/spider-man-scenes.txt" download>Optional scene reference · {sceneProxyCount} cards ↗</a>{/if}
+  </div>
 </section>
 <CardBrowser bind:this={browser} cards={matching} warmAt={() => {}} />
 
