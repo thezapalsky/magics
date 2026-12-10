@@ -10518,6 +10518,1949 @@
           }
         }
       ]
+    },
+    "[\"Cosmic Spider-Man\",null,null]": {
+      "id": "f82f4013-7308-4917-9042-19a5909f2134",
+      "oracleId": "0334a2f8-a74a-44c9-ba64-d9b7fabe160c",
+      "name": "Cosmic Spider-Man",
+      "manaValue": 5,
+      "colors": [
+        "B",
+        "G",
+        "R",
+        "U",
+        "W"
+      ],
+      "colorIdentity": [
+        "B",
+        "G",
+        "R",
+        "U",
+        "W"
+      ],
+      "set": "spm",
+      "collectorNumber": "127",
+      "scryfallUrl": "https://scryfall.com/card/spm/127/cosmic-spider-man",
+      "faces": [
+        {
+          "name": "Cosmic Spider-Man",
+          "manaCost": "{W}{U}{B}{R}{G}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "Flying, first strike, trample, lifelink, haste\nAt the beginning of combat on your turn, other Spiders you control gain flying, first strike, trample, lifelink, and haste until end of turn.",
+          "power": "5",
+          "toughness": "5",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/f/8/f82f4013-7308-4917-9042-19a5909f2134.jpg?1783905318",
+            "normal": "https://cards.scryfall.io/normal/front/f/8/f82f4013-7308-4917-9042-19a5909f2134.jpg?1783905318",
+            "large": "https://cards.scryfall.io/large/front/f/8/f82f4013-7308-4917-9042-19a5909f2134.jpg?1783905318",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/f/8/f82f4013-7308-4917-9042-19a5909f2134.jpg?1783905318"
+          }
+        }
+      ]
+    },
+    "[\"Spectacular Spider-Man\",null,null]": {
+      "id": "32bff506-efc0-42ef-8286-ed939bf853d7",
+      "oracleId": "eed5e0cc-8f88-4779-bf10-6a823c72df7f",
+      "name": "Spectacular Spider-Man",
+      "manaValue": 2,
+      "colors": [
+        "W"
+      ],
+      "colorIdentity": [
+        "W"
+      ],
+      "set": "spm",
+      "collectorNumber": "14",
+      "scryfallUrl": "https://scryfall.com/card/spm/14/spectacular-spider-man",
+      "faces": [
+        {
+          "name": "Spectacular Spider-Man",
+          "manaCost": "{1}{W}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "Flash\n{1}: Spectacular Spider-Man gains flying until end of turn.\n{1}, Sacrifice Spectacular Spider-Man: Creatures you control gain hexproof and indestructible until end of turn.",
+          "power": "3",
+          "toughness": "2",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/3/2/32bff506-efc0-42ef-8286-ed939bf853d7.jpg?1783905360",
+            "normal": "https://cards.scryfall.io/normal/front/3/2/32bff506-efc0-42ef-8286-ed939bf853d7.jpg?1783905360",
+            "large": "https://cards.scryfall.io/large/front/3/2/32bff506-efc0-42ef-8286-ed939bf853d7.jpg?1783905360",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/3/2/32bff506-efc0-42ef-8286-ed939bf853d7.jpg?1783905360"
+          }
+        }
+      ]
+    },
+    "[\"Mary Jane Watson\",null,null]": {
+      "id": "178345f7-8ccd-4e47-80f4-5bd31bab6655",
+      "oracleId": "6d44c87b-8945-4c39-b034-7690cf483992",
+      "name": "Mary Jane Watson",
+      "manaValue": 2,
+      "colors": [
+        "G",
+        "W"
+      ],
+      "colorIdentity": [
+        "G",
+        "W"
+      ],
+      "set": "spm",
+      "collectorNumber": "134",
+      "scryfallUrl": "https://scryfall.com/card/spm/134/mary-jane-watson",
+      "faces": [
+        {
+          "name": "Mary Jane Watson",
+          "manaCost": "{1}{G/W}",
+          "typeLine": "Legendary Creature — Human Performer",
+          "oracleText": "Whenever a Spider you control enters, draw a card. This ability triggers only once each turn.",
+          "power": "2",
+          "toughness": "2",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/1/7/178345f7-8ccd-4e47-80f4-5bd31bab6655.jpg?1783905316",
+            "normal": "https://cards.scryfall.io/normal/front/1/7/178345f7-8ccd-4e47-80f4-5bd31bab6655.jpg?1783905316",
+            "large": "https://cards.scryfall.io/large/front/1/7/178345f7-8ccd-4e47-80f4-5bd31bab6655.jpg?1783905316",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/1/7/178345f7-8ccd-4e47-80f4-5bd31bab6655.jpg?1783905316"
+          }
+        }
+      ]
+    },
+    "[\"Spider-Girl, Legacy Hero\",null,null]": {
+      "id": "d1f3196a-fe48-446f-ab07-00c66b7816c8",
+      "oracleId": "d459b3f5-a18c-4c17-a855-dc147f7c2161",
+      "name": "Spider-Girl, Legacy Hero",
+      "manaValue": 2,
+      "colors": [
+        "G",
+        "W"
+      ],
+      "colorIdentity": [
+        "G",
+        "W"
+      ],
+      "set": "spm",
+      "collectorNumber": "149",
+      "scryfallUrl": "https://scryfall.com/card/spm/149/spider-girl-legacy-hero",
+      "faces": [
+        {
+          "name": "Spider-Girl, Legacy Hero",
+          "manaCost": "{G}{W}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "During your turn, Spider-Girl has flying.\nWhen Spider-Girl leaves the battlefield, create a 1/1 green and white Human Citizen creature token.",
+          "power": "2",
+          "toughness": "2",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/d/1/d1f3196a-fe48-446f-ab07-00c66b7816c8.jpg?1783905311",
+            "normal": "https://cards.scryfall.io/normal/front/d/1/d1f3196a-fe48-446f-ab07-00c66b7816c8.jpg?1783905311",
+            "large": "https://cards.scryfall.io/large/front/d/1/d1f3196a-fe48-446f-ab07-00c66b7816c8.jpg?1783905311",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/d/1/d1f3196a-fe48-446f-ab07-00c66b7816c8.jpg?1783905311"
+          }
+        }
+      ]
+    },
+    "[\"Spider-Man 2099\",null,null]": {
+      "id": "2a72c7e7-34f5-4cb0-9959-35516e398e49",
+      "oracleId": "19845456-3d96-48a4-89fa-9b8e583774c9",
+      "name": "Spider-Man 2099",
+      "manaValue": 2,
+      "colors": [
+        "R",
+        "U"
+      ],
+      "colorIdentity": [
+        "R",
+        "U"
+      ],
+      "set": "spm",
+      "collectorNumber": "150",
+      "scryfallUrl": "https://scryfall.com/card/spm/150/spider-man-2099",
+      "faces": [
+        {
+          "name": "Spider-Man 2099",
+          "manaCost": "{U}{R}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "From the Future — You can't cast Spider-Man 2099 during your first, second, or third turns of the game.\nDouble strike, vigilance\nAt the beginning of your end step, if you've played a land or cast a spell this turn from anywhere other than your hand, Spider-Man 2099 deals damage equal to his power to any target.",
+          "power": "2",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/2/a/2a72c7e7-34f5-4cb0-9959-35516e398e49.jpg?1791803585",
+            "normal": "https://cards.scryfall.io/normal/front/2/a/2a72c7e7-34f5-4cb0-9959-35516e398e49.jpg?1791803585",
+            "large": "https://cards.scryfall.io/large/front/2/a/2a72c7e7-34f5-4cb0-9959-35516e398e49.jpg?1791803585",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/2/a/2a72c7e7-34f5-4cb0-9959-35516e398e49.jpg?1791803585"
+          }
+        }
+      ]
+    },
+    "[\"Spider-Byte, Web Warden\",null,null]": {
+      "id": "210ae606-12a4-453b-bfb4-73ca9c22b8b5",
+      "oracleId": "845472ca-3fcb-4bcd-953c-96eb8d914af9",
+      "name": "Spider-Byte, Web Warden",
+      "manaValue": 3,
+      "colors": [
+        "U"
+      ],
+      "colorIdentity": [
+        "U"
+      ],
+      "set": "spm",
+      "collectorNumber": "44",
+      "scryfallUrl": "https://scryfall.com/card/spm/44/spider-byte-web-warden",
+      "faces": [
+        {
+          "name": "Spider-Byte, Web Warden",
+          "manaCost": "{2}{U}",
+          "typeLine": "Legendary Creature — Spider Avatar Hero",
+          "oracleText": "When Spider-Byte enters, return up to one target nonland permanent to its owner's hand.",
+          "power": "2",
+          "toughness": "2",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/2/1/210ae606-12a4-453b-bfb4-73ca9c22b8b5.jpg?1783905352",
+            "normal": "https://cards.scryfall.io/normal/front/2/1/210ae606-12a4-453b-bfb4-73ca9c22b8b5.jpg?1783905352",
+            "large": "https://cards.scryfall.io/large/front/2/1/210ae606-12a4-453b-bfb4-73ca9c22b8b5.jpg?1783905352",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/2/1/210ae606-12a4-453b-bfb4-73ca9c22b8b5.jpg?1783905352"
+          }
+        }
+      ]
+    },
+    "[\"Spider-Man 2099, Miguel O'Hara\",null,null]": {
+      "id": "eca05fe2-f203-4e7c-ae90-41f1f2ae94cb",
+      "oracleId": "c0280d66-699f-4139-828b-a0f79ae2d20d",
+      "name": "Spider-Man 2099, Miguel O'Hara",
+      "manaValue": 5,
+      "colors": [
+        "U"
+      ],
+      "colorIdentity": [
+        "U"
+      ],
+      "set": "spe",
+      "collectorNumber": "8",
+      "scryfallUrl": "https://scryfall.com/card/spe/8/spider-man-2099-miguel-ohara",
+      "faces": [
+        {
+          "name": "Spider-Man 2099, Miguel O'Hara",
+          "manaCost": "{4}{U}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "When Spider-Man 2099 enters, return up to one target creature to its owner's hand.\nWhenever one or more creatures you control deal combat damage to a player, draw a card.",
+          "power": "4",
+          "toughness": "4",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/e/c/eca05fe2-f203-4e7c-ae90-41f1f2ae94cb.jpg?1783905373",
+            "normal": "https://cards.scryfall.io/normal/front/e/c/eca05fe2-f203-4e7c-ae90-41f1f2ae94cb.jpg?1783905373",
+            "large": "https://cards.scryfall.io/large/front/e/c/eca05fe2-f203-4e7c-ae90-41f1f2ae94cb.jpg?1783905373",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/e/c/eca05fe2-f203-4e7c-ae90-41f1f2ae94cb.jpg?1783905373"
+          }
+        }
+      ]
+    },
+    "[\"Spider-Ham, Peter Porker\",null,null]": {
+      "id": "41f18f42-b86b-4a12-9f0d-76b761571195",
+      "oracleId": "00b50215-e832-417f-9c80-2bc3050b6ebb",
+      "name": "Spider-Ham, Peter Porker",
+      "manaValue": 2,
+      "colors": [
+        "G"
+      ],
+      "colorIdentity": [
+        "G"
+      ],
+      "set": "spm",
+      "collectorNumber": "114",
+      "scryfallUrl": "https://scryfall.com/card/spm/114/spider-ham-peter-porker",
+      "faces": [
+        {
+          "name": "Spider-Ham, Peter Porker",
+          "manaCost": "{1}{G}",
+          "typeLine": "Legendary Creature — Spider Boar Hero",
+          "oracleText": "When Spider-Ham enters, create a Food token. (It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")\nAnimal May-Ham — Other Spiders, Boars, Bats, Bears, Birds, Cats, Dogs, Frogs, Jackals, Lizards, Mice, Otters, Rabbits, Raccoons, Rats, Squirrels, Turtles, and Wolves you control get +1/+1.",
+          "power": "2",
+          "toughness": "2",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/4/1/41f18f42-b86b-4a12-9f0d-76b761571195.jpg?1783905324",
+            "normal": "https://cards.scryfall.io/normal/front/4/1/41f18f42-b86b-4a12-9f0d-76b761571195.jpg?1783905324",
+            "large": "https://cards.scryfall.io/large/front/4/1/41f18f42-b86b-4a12-9f0d-76b761571195.jpg?1783905324",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/4/1/41f18f42-b86b-4a12-9f0d-76b761571195.jpg?1783905324"
+          }
+        }
+      ]
+    },
+    "[\"Spider-Man India\",null,null]": {
+      "id": "65b8af30-559b-43a9-8526-62c28c378339",
+      "oracleId": "8933297c-62f1-4df9-91b8-2d3481db77e5",
+      "name": "Spider-Man India",
+      "manaValue": 5,
+      "colors": [
+        "G",
+        "W"
+      ],
+      "colorIdentity": [
+        "G",
+        "W"
+      ],
+      "set": "spm",
+      "collectorNumber": "151",
+      "scryfallUrl": "https://scryfall.com/card/spm/151/spider-man-india",
+      "faces": [
+        {
+          "name": "Spider-Man India",
+          "manaCost": "{3}{G}{W}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "Web-slinging {1}{G}{W} (You may cast this spell for {1}{G}{W} if you also return a tapped creature you control to its owner's hand.)\nPavitr's Sevā — Whenever you cast a creature spell, put a +1/+1 counter on target creature you control. It gains flying until end of turn.",
+          "power": "4",
+          "toughness": "4",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/6/5/65b8af30-559b-43a9-8526-62c28c378339.jpg?1783905310",
+            "normal": "https://cards.scryfall.io/normal/front/6/5/65b8af30-559b-43a9-8526-62c28c378339.jpg?1783905310",
+            "large": "https://cards.scryfall.io/large/front/6/5/65b8af30-559b-43a9-8526-62c28c378339.jpg?1783905310",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/6/5/65b8af30-559b-43a9-8526-62c28c378339.jpg?1783905310"
+          }
+        }
+      ]
+    },
+    "[\"Spider-Man Noir\",null,null]": {
+      "id": "bc64366c-2691-48cd-bb4b-a4b088c6f16b",
+      "oracleId": "2efd6494-c5e1-41de-bc6e-8490ff046cd1",
+      "name": "Spider-Man Noir",
+      "manaValue": 5,
+      "colors": [
+        "B"
+      ],
+      "colorIdentity": [
+        "B"
+      ],
+      "set": "spm",
+      "collectorNumber": "67",
+      "scryfallUrl": "https://scryfall.com/card/spm/67/spider-man-noir",
+      "faces": [
+        {
+          "name": "Spider-Man Noir",
+          "manaCost": "{4}{B}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "Menace\nWhenever a creature you control attacks alone, put a +1/+1 counter on it. Then surveil X, where X is the number of counters on it. (Look at the top X cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)",
+          "power": "4",
+          "toughness": "4",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/b/c/bc64366c-2691-48cd-bb4b-a4b088c6f16b.jpg?1783905339",
+            "normal": "https://cards.scryfall.io/normal/front/b/c/bc64366c-2691-48cd-bb4b-a4b088c6f16b.jpg?1783905339",
+            "large": "https://cards.scryfall.io/large/front/b/c/bc64366c-2691-48cd-bb4b-a4b088c6f16b.jpg?1783905339",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/b/c/bc64366c-2691-48cd-bb4b-a4b088c6f16b.jpg?1783905339"
+          }
+        }
+      ]
+    },
+    "[\"Spider-Gwen, Free Spirit\",null,null]": {
+      "id": "3bc04fa7-6265-4549-91f6-eebdcd67398a",
+      "oracleId": "2648559d-1d96-47d2-a769-cfa2cbca2be5",
+      "name": "Spider-Gwen, Free Spirit",
+      "manaValue": 3,
+      "colors": [
+        "R"
+      ],
+      "colorIdentity": [
+        "R"
+      ],
+      "set": "spm",
+      "collectorNumber": "90",
+      "scryfallUrl": "https://scryfall.com/card/spm/90/spider-gwen-free-spirit",
+      "faces": [
+        {
+          "name": "Spider-Gwen, Free Spirit",
+          "manaCost": "{2}{R}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "Reach\nWhenever Spider-Gwen becomes tapped, you may discard a card. If you do, draw a card.",
+          "power": "2",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/3/b/3bc04fa7-6265-4549-91f6-eebdcd67398a.jpg?1783905333",
+            "normal": "https://cards.scryfall.io/normal/front/3/b/3bc04fa7-6265-4549-91f6-eebdcd67398a.jpg?1783905333",
+            "large": "https://cards.scryfall.io/large/front/3/b/3bc04fa7-6265-4549-91f6-eebdcd67398a.jpg?1783905333",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/3/b/3bc04fa7-6265-4549-91f6-eebdcd67398a.jpg?1783905333"
+          }
+        }
+      ]
+    },
+    "[\"Ghost-Spider, Gwen Stacy\",null,null]": {
+      "id": "fa0ccd32-63c8-47a2-8de1-5845dad8e682",
+      "oracleId": "1d95b5c0-d193-4a03-9954-23861ac1c762",
+      "name": "Ghost-Spider, Gwen Stacy",
+      "manaValue": 5,
+      "colors": [
+        "R"
+      ],
+      "colorIdentity": [
+        "R"
+      ],
+      "set": "spe",
+      "collectorNumber": "14",
+      "scryfallUrl": "https://scryfall.com/card/spe/14/ghost-spider-gwen-stacy",
+      "faces": [
+        {
+          "name": "Ghost-Spider, Gwen Stacy",
+          "manaCost": "{3}{R}{R}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "Menace (This creature can't be blocked except by two or more creatures.)\nWhenever Ghost-Spider attacks, she deals X damage to defending player, where X is the number of attacking creatures.",
+          "power": "4",
+          "toughness": "4",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/f/a/fa0ccd32-63c8-47a2-8de1-5845dad8e682.jpg?1783905370",
+            "normal": "https://cards.scryfall.io/normal/front/f/a/fa0ccd32-63c8-47a2-8de1-5845dad8e682.jpg?1783905370",
+            "large": "https://cards.scryfall.io/large/front/f/a/fa0ccd32-63c8-47a2-8de1-5845dad8e682.jpg?1783905370",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/f/a/fa0ccd32-63c8-47a2-8de1-5845dad8e682.jpg?1783905370"
+          }
+        }
+      ]
+    },
+    "[\"Superior Spider-Man\",null,null]": {
+      "id": "ad4adc3e-ec41-4406-8ff2-59ba8067cf4e",
+      "oracleId": "636cc915-9d1b-4ffe-9e74-795b78663911",
+      "name": "Superior Spider-Man",
+      "manaValue": 4,
+      "colors": [
+        "B",
+        "U"
+      ],
+      "colorIdentity": [
+        "B",
+        "U"
+      ],
+      "set": "spm",
+      "collectorNumber": "155",
+      "scryfallUrl": "https://scryfall.com/card/spm/155/superior-spider-man",
+      "faces": [
+        {
+          "name": "Superior Spider-Man",
+          "manaCost": "{2}{U}{B}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "Mind Swap — You may have Superior Spider-Man enter as a copy of any creature card in a graveyard, except his name is Superior Spider-Man and he's a 4/4 Spider Human Hero in addition to his other types. When you do, exile that card.",
+          "power": "4",
+          "toughness": "4",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/a/d/ad4adc3e-ec41-4406-8ff2-59ba8067cf4e.jpg?1783905308",
+            "normal": "https://cards.scryfall.io/normal/front/a/d/ad4adc3e-ec41-4406-8ff2-59ba8067cf4e.jpg?1783905308",
+            "large": "https://cards.scryfall.io/large/front/a/d/ad4adc3e-ec41-4406-8ff2-59ba8067cf4e.jpg?1783905308",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/a/d/ad4adc3e-ec41-4406-8ff2-59ba8067cf4e.jpg?1783905308"
+          }
+        }
+      ]
+    },
+    "[\"Symbiote Spider-Man\",null,null]": {
+      "id": "6a21c0ff-b51a-4946-9737-7872a7eef97b",
+      "oracleId": "bc681ecf-2a52-4782-9a47-90f5a9f435d8",
+      "name": "Symbiote Spider-Man",
+      "manaValue": 3,
+      "colors": [
+        "B",
+        "U"
+      ],
+      "colorIdentity": [
+        "B",
+        "U"
+      ],
+      "set": "spm",
+      "collectorNumber": "156",
+      "scryfallUrl": "https://scryfall.com/card/spm/156/symbiote-spider-man",
+      "faces": [
+        {
+          "name": "Symbiote Spider-Man",
+          "manaCost": "{2}{U/B}",
+          "typeLine": "Legendary Creature — Symbiote Spider Hero",
+          "oracleText": "Whenever this creature deals combat damage to a player, look at that many cards from the top of your library. Put one of them into your hand and the rest into your graveyard.\nFind New Host — {2}{U/B}, Exile this card from your graveyard: Put a +1/+1 counter on target creature you control. It gains this card's other abilities. Activate only as a sorcery.",
+          "power": "2",
+          "toughness": "4",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/6/a/6a21c0ff-b51a-4946-9737-7872a7eef97b.jpg?1783905310",
+            "normal": "https://cards.scryfall.io/normal/front/6/a/6a21c0ff-b51a-4946-9737-7872a7eef97b.jpg?1783905310",
+            "large": "https://cards.scryfall.io/large/front/6/a/6a21c0ff-b51a-4946-9737-7872a7eef97b.jpg?1783905310",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/6/a/6a21c0ff-b51a-4946-9737-7872a7eef97b.jpg?1783905310"
+          }
+        }
+      ]
+    },
+    "[\"Spider-Man, Web-Slinger\",null,null]": {
+      "id": "897418bc-df8c-4c97-b6bf-7c9133a8a577",
+      "oracleId": "505231d8-714f-4c5b-a635-d1662bd18a78",
+      "name": "Spider-Man, Web-Slinger",
+      "manaValue": 3,
+      "colors": [
+        "W"
+      ],
+      "colorIdentity": [
+        "W"
+      ],
+      "set": "spm",
+      "collectorNumber": "16",
+      "scryfallUrl": "https://scryfall.com/card/spm/16/spider-man-web-slinger",
+      "faces": [
+        {
+          "name": "Spider-Man, Web-Slinger",
+          "manaCost": "{2}{W}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "Web-slinging {W} (You may cast this spell for {W} if you also return a tapped creature you control to its owner's hand.)",
+          "power": "3",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/8/9/897418bc-df8c-4c97-b6bf-7c9133a8a577.jpg?1783905360",
+            "normal": "https://cards.scryfall.io/normal/front/8/9/897418bc-df8c-4c97-b6bf-7c9133a8a577.jpg?1783905360",
+            "large": "https://cards.scryfall.io/large/front/8/9/897418bc-df8c-4c97-b6bf-7c9133a8a577.jpg?1783905360",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/8/9/897418bc-df8c-4c97-b6bf-7c9133a8a577.jpg?1783905360"
+          }
+        }
+      ]
+    },
+    "[\"Spider-Man, Peter Parker\",null,null]": {
+      "id": "415bf221-215b-4c9f-b995-8d31ca95adc0",
+      "oracleId": "5be3243a-6840-4601-96c8-ffb756041d49",
+      "name": "Spider-Man, Peter Parker",
+      "manaValue": 5,
+      "colors": [
+        "W"
+      ],
+      "colorIdentity": [
+        "W"
+      ],
+      "set": "spe",
+      "collectorNumber": "4",
+      "scryfallUrl": "https://scryfall.com/card/spe/4/spider-man-peter-parker",
+      "faces": [
+        {
+          "name": "Spider-Man, Peter Parker",
+          "manaCost": "{3}{W}{W}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "Flying (This creature can't be blocked except by creatures with flying or reach.)\nWhenever you gain life, put a +1/+1 counter on target creature you control. It gains indestructible until end of turn. (Damage and effects that say \"destroy\" don't destroy it.)",
+          "power": "4",
+          "toughness": "4",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/4/1/415bf221-215b-4c9f-b995-8d31ca95adc0.jpg?1783905373",
+            "normal": "https://cards.scryfall.io/normal/front/4/1/415bf221-215b-4c9f-b995-8d31ca95adc0.jpg?1783905373",
+            "large": "https://cards.scryfall.io/large/front/4/1/415bf221-215b-4c9f-b995-8d31ca95adc0.jpg?1783905373",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/4/1/415bf221-215b-4c9f-b995-8d31ca95adc0.jpg?1783905373"
+          }
+        }
+      ]
+    },
+    "[\"Sensational Spider-Man\",null,null]": {
+      "id": "7a938fa9-cba2-4773-9be9-db1e37aa001f",
+      "oracleId": "8c489e39-b9ff-400f-a855-3cddf7e112e6",
+      "name": "Sensational Spider-Man",
+      "manaValue": 3,
+      "colors": [
+        "U",
+        "W"
+      ],
+      "colorIdentity": [
+        "U",
+        "W"
+      ],
+      "set": "spe",
+      "collectorNumber": "25",
+      "scryfallUrl": "https://scryfall.com/card/spe/25/sensational-spider-man",
+      "faces": [
+        {
+          "name": "Sensational Spider-Man",
+          "manaCost": "{1}{W}{U}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "Whenever Sensational Spider-Man attacks, tap target creature defending player controls and put a stun counter on it. Then you may remove up to three stun counters from among all permanents. Draw cards equal to the number of stun counters removed this way.",
+          "power": "3",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/7/a/7a938fa9-cba2-4773-9be9-db1e37aa001f.jpg?1783905366",
+            "normal": "https://cards.scryfall.io/normal/front/7/a/7a938fa9-cba2-4773-9be9-db1e37aa001f.jpg?1783905366",
+            "large": "https://cards.scryfall.io/large/front/7/a/7a938fa9-cba2-4773-9be9-db1e37aa001f.jpg?1783905366",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/7/a/7a938fa9-cba2-4773-9be9-db1e37aa001f.jpg?1783905366"
+          }
+        }
+      ]
+    },
+    "[\"Aunt May\",null,null]": {
+      "id": "ad96343b-baac-428c-8270-fcffbbbe9fb8",
+      "oracleId": "bdb769b5-c861-4ec1-ad6b-e2a56ca05fd1",
+      "name": "Aunt May",
+      "manaValue": 1,
+      "colors": [
+        "W"
+      ],
+      "colorIdentity": [
+        "W"
+      ],
+      "set": "spm",
+      "collectorNumber": "3",
+      "scryfallUrl": "https://scryfall.com/card/spm/3/aunt-may",
+      "faces": [
+        {
+          "name": "Aunt May",
+          "manaCost": "{W}",
+          "typeLine": "Legendary Creature — Human Citizen",
+          "oracleText": "Whenever another creature you control enters, you gain 1 life. If it's a Spider, put a +1/+1 counter on it.",
+          "power": "0",
+          "toughness": "2",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/a/d/ad96343b-baac-428c-8270-fcffbbbe9fb8.jpg?1783905365",
+            "normal": "https://cards.scryfall.io/normal/front/a/d/ad96343b-baac-428c-8270-fcffbbbe9fb8.jpg?1783905365",
+            "large": "https://cards.scryfall.io/large/front/a/d/ad96343b-baac-428c-8270-fcffbbbe9fb8.jpg?1783905365",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/a/d/ad96343b-baac-428c-8270-fcffbbbe9fb8.jpg?1783905365"
+          }
+        }
+      ]
+    },
+    "[\"Spinneret and Spiderling\",null,null]": {
+      "id": "a27834b7-e763-48ac-845e-ed49f2fa6c6d",
+      "oracleId": "daca1d5e-349d-4e8a-abc7-427dab43fb0c",
+      "name": "Spinneret and Spiderling",
+      "manaValue": 1,
+      "colors": [
+        "R"
+      ],
+      "colorIdentity": [
+        "R"
+      ],
+      "set": "spm",
+      "collectorNumber": "94",
+      "scryfallUrl": "https://scryfall.com/card/spm/94/spinneret-and-spiderling",
+      "faces": [
+        {
+          "name": "Spinneret and Spiderling",
+          "manaCost": "{R}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "Whenever you attack with two or more Spiders, put a +1/+1 counter on Spinneret and Spiderling.\nWhenever Spinneret and Spiderling deals 4 or more damage, exile the top card of your library. Until the end of your next turn, you may play that card.",
+          "power": "1",
+          "toughness": "2",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/a/2/a27834b7-e763-48ac-845e-ed49f2fa6c6d.jpg?1783905332",
+            "normal": "https://cards.scryfall.io/normal/front/a/2/a27834b7-e763-48ac-845e-ed49f2fa6c6d.jpg?1783905332",
+            "large": "https://cards.scryfall.io/large/front/a/2/a27834b7-e763-48ac-845e-ed49f2fa6c6d.jpg?1783905332",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/a/2/a27834b7-e763-48ac-845e-ed49f2fa6c6d.jpg?1783905332"
+          }
+        }
+      ]
+    },
+    "[\"Araña, Heart of the Spider\",null,null]": {
+      "id": "b02bfa0e-f761-45e1-b35c-f44ff7c5d0e8",
+      "oracleId": "a16037f2-a0f6-465d-8d6e-cec34b4a6320",
+      "name": "Araña, Heart of the Spider",
+      "manaValue": 3,
+      "colors": [
+        "R",
+        "W"
+      ],
+      "colorIdentity": [
+        "R",
+        "W"
+      ],
+      "set": "spm",
+      "collectorNumber": "123",
+      "scryfallUrl": "https://scryfall.com/card/spm/123/ara%C3%B1a-heart-of-the-spider",
+      "faces": [
+        {
+          "name": "Araña, Heart of the Spider",
+          "manaCost": "{1}{R}{W}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "Whenever you attack, put a +1/+1 counter on target attacking creature.\nWhenever a modified creature you control deals combat damage to a player, exile the top card of your library. You may play that card this turn. (Equipment, Auras you control, and counters are modifications.)",
+          "power": "3",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/b/0/b02bfa0e-f761-45e1-b35c-f44ff7c5d0e8.jpg?1783905320",
+            "normal": "https://cards.scryfall.io/normal/front/b/0/b02bfa0e-f761-45e1-b35c-f44ff7c5d0e8.jpg?1783905320",
+            "large": "https://cards.scryfall.io/large/front/b/0/b02bfa0e-f761-45e1-b35c-f44ff7c5d0e8.jpg?1783905320",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/b/0/b02bfa0e-f761-45e1-b35c-f44ff7c5d0e8.jpg?1783905320"
+          }
+        }
+      ]
+    },
+    "[\"Silk, Web Weaver\",null,null]": {
+      "id": "588dc8d9-6ce0-4bd7-afbd-84bb251fdcb1",
+      "oracleId": "50477dc8-9a2a-41eb-984d-c9e1e78e08a2",
+      "name": "Silk, Web Weaver",
+      "manaValue": 4,
+      "colors": [
+        "G",
+        "W"
+      ],
+      "colorIdentity": [
+        "G",
+        "W"
+      ],
+      "set": "spm",
+      "collectorNumber": "145",
+      "scryfallUrl": "https://scryfall.com/card/spm/145/silk-web-weaver",
+      "faces": [
+        {
+          "name": "Silk, Web Weaver",
+          "manaCost": "{2}{G}{W}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "Web-slinging {1}{G}{W} (You may cast this spell for {1}{G}{W} if you also return a tapped creature you control to its owner's hand.)\nWhenever you cast a creature spell, create a 1/1 green and white Human Citizen creature token.\n{3}{G}{W}: Creatures you control get +2/+2 and gain vigilance until end of turn.",
+          "power": "3",
+          "toughness": "5",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/5/8/588dc8d9-6ce0-4bd7-afbd-84bb251fdcb1.jpg?1783905311",
+            "normal": "https://cards.scryfall.io/normal/front/5/8/588dc8d9-6ce0-4bd7-afbd-84bb251fdcb1.jpg?1783905311",
+            "large": "https://cards.scryfall.io/large/front/5/8/588dc8d9-6ce0-4bd7-afbd-84bb251fdcb1.jpg?1783905311",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/5/8/588dc8d9-6ce0-4bd7-afbd-84bb251fdcb1.jpg?1783905311"
+          }
+        }
+      ]
+    },
+    "[\"Scarlet Spider, Ben Reilly\",null,null]": {
+      "id": "ee771581-f867-48d7-9ddb-897a1ffcdf0a",
+      "oracleId": "13ab2f3f-f65e-42b5-b743-39b30a4c4751",
+      "name": "Scarlet Spider, Ben Reilly",
+      "manaValue": 3,
+      "colors": [
+        "G",
+        "R"
+      ],
+      "colorIdentity": [
+        "G",
+        "R"
+      ],
+      "set": "spm",
+      "collectorNumber": "142",
+      "scryfallUrl": "https://scryfall.com/card/spm/142/scarlet-spider-ben-reilly",
+      "faces": [
+        {
+          "name": "Scarlet Spider, Ben Reilly",
+          "manaCost": "{1}{R}{G}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "Web-slinging {R}{G} (You may cast this spell for {R}{G} if you also return a tapped creature you control to its owner's hand.)\nTrample\nSensational Save — If Scarlet Spider was cast using web-slinging, he enters with X +1/+1 counters on him, where X is the mana value of the returned creature.",
+          "power": "4",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/e/e/ee771581-f867-48d7-9ddb-897a1ffcdf0a.jpg?1783905313",
+            "normal": "https://cards.scryfall.io/normal/front/e/e/ee771581-f867-48d7-9ddb-897a1ffcdf0a.jpg?1783905313",
+            "large": "https://cards.scryfall.io/large/front/e/e/ee771581-f867-48d7-9ddb-897a1ffcdf0a.jpg?1783905313",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/e/e/ee771581-f867-48d7-9ddb-897a1ffcdf0a.jpg?1783905313"
+          }
+        }
+      ]
+    },
+    "[\"Spider-Woman, Stunning Savior\",null,null]": {
+      "id": "bc9b2a76-3cce-4fd0-a4ef-932747cb11b2",
+      "oracleId": "be2b9c6d-4ecb-49ec-b276-4aa93c5dfc00",
+      "name": "Spider-Woman, Stunning Savior",
+      "manaValue": 2,
+      "colors": [
+        "U",
+        "W"
+      ],
+      "colorIdentity": [
+        "U",
+        "W"
+      ],
+      "set": "spm",
+      "collectorNumber": "152",
+      "scryfallUrl": "https://scryfall.com/card/spm/152/spider-woman-stunning-savior",
+      "faces": [
+        {
+          "name": "Spider-Woman, Stunning Savior",
+          "manaCost": "{1}{W/U}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "Flying\nVenom Blast — Artifacts and creatures your opponents control enter tapped.",
+          "power": "2",
+          "toughness": "2",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/b/c/bc9b2a76-3cce-4fd0-a4ef-932747cb11b2.jpg?1783905310",
+            "normal": "https://cards.scryfall.io/normal/front/b/c/bc9b2a76-3cce-4fd0-a4ef-932747cb11b2.jpg?1783905310",
+            "large": "https://cards.scryfall.io/large/front/b/c/bc9b2a76-3cce-4fd0-a4ef-932747cb11b2.jpg?1783905310",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/b/c/bc9b2a76-3cce-4fd0-a4ef-932747cb11b2.jpg?1783905310"
+          }
+        }
+      ]
+    },
+    "[\"SP//dr, Piloted by Peni\",null,null]": {
+      "id": "c47c1d83-e76d-4939-9ed6-05a9e709dea1",
+      "oracleId": "722ab6e4-a2e0-4aaa-a050-7b6436e22b40",
+      "name": "SP//dr, Piloted by Peni",
+      "manaValue": 5,
+      "colors": [
+        "U",
+        "W"
+      ],
+      "colorIdentity": [
+        "U",
+        "W"
+      ],
+      "set": "spm",
+      "collectorNumber": "147",
+      "scryfallUrl": "https://scryfall.com/card/spm/147/spdr-piloted-by-peni",
+      "faces": [
+        {
+          "name": "SP//dr, Piloted by Peni",
+          "manaCost": "{3}{W}{U}",
+          "typeLine": "Legendary Artifact Creature — Spider Hero",
+          "oracleText": "Vigilance\nWhen SP//dr enters, put a +1/+1 counter on target creature.\nWhenever a modified creature you control deals combat damage to a player, draw a card. (Equipment, Auras you control, and counters are modifications.)",
+          "power": "4",
+          "toughness": "4",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/c/4/c47c1d83-e76d-4939-9ed6-05a9e709dea1.jpg?1783905311",
+            "normal": "https://cards.scryfall.io/normal/front/c/4/c47c1d83-e76d-4939-9ed6-05a9e709dea1.jpg?1783905311",
+            "large": "https://cards.scryfall.io/large/front/c/4/c47c1d83-e76d-4939-9ed6-05a9e709dea1.jpg?1783905311",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/c/4/c47c1d83-e76d-4939-9ed6-05a9e709dea1.jpg?1783905311"
+          }
+        }
+      ]
+    },
+    "[\"Spiders-Man, Heroic Horde\",null,null]": {
+      "id": "1183262e-1f02-46b3-8cfa-fe30e0016c11",
+      "oracleId": "d21d7557-9702-46c1-8277-42a3442084c2",
+      "name": "Spiders-Man, Heroic Horde",
+      "manaValue": 2,
+      "colors": [
+        "G"
+      ],
+      "colorIdentity": [
+        "G"
+      ],
+      "set": "spm",
+      "collectorNumber": "117",
+      "scryfallUrl": "https://scryfall.com/card/spm/117/spiders-man-heroic-horde",
+      "faces": [
+        {
+          "name": "Spiders-Man, Heroic Horde",
+          "manaCost": "{1}{G}",
+          "typeLine": "Legendary Creature — Spider Hero",
+          "oracleText": "Web-slinging {4}{G}{G} (You may cast this spell for {4}{G}{G} if you also return a tapped creature you control to its owner's hand.)\nWhen Spiders-Man enters, if they were cast using web-slinging, you gain 3 life and create two 2/1 green Spider creature tokens with reach.",
+          "power": "2",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/1/1/1183262e-1f02-46b3-8cfa-fe30e0016c11.jpg?1783905323",
+            "normal": "https://cards.scryfall.io/normal/front/1/1/1183262e-1f02-46b3-8cfa-fe30e0016c11.jpg?1783905323",
+            "large": "https://cards.scryfall.io/large/front/1/1/1183262e-1f02-46b3-8cfa-fe30e0016c11.jpg?1783905323",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/1/1/1183262e-1f02-46b3-8cfa-fe30e0016c11.jpg?1783905323"
+          }
+        }
+      ]
+    },
+    "[\"Spider-UK\",null,null]": {
+      "id": "6beb4548-1fab-4b9e-bf24-f7b9aadecc87",
+      "oracleId": "ebf8d006-2997-431b-b4cb-9692741b45ca",
+      "name": "Spider-UK",
+      "manaValue": 4,
+      "colors": [
+        "W"
+      ],
+      "colorIdentity": [
+        "W"
+      ],
+      "set": "spm",
+      "collectorNumber": "17",
+      "scryfallUrl": "https://scryfall.com/card/spm/17/spider-uk",
+      "faces": [
+        {
+          "name": "Spider-UK",
+          "manaCost": "{3}{W}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "Web-slinging {2}{W} (You may cast this spell for {2}{W} if you also return a tapped creature you control to its owner's hand.)\nAt the beginning of your end step, if two or more creatures entered the battlefield under your control this turn, you draw a card and gain 2 life.",
+          "power": "3",
+          "toughness": "4",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/6/b/6beb4548-1fab-4b9e-bf24-f7b9aadecc87.jpg?1783905359",
+            "normal": "https://cards.scryfall.io/normal/front/6/b/6beb4548-1fab-4b9e-bf24-f7b9aadecc87.jpg?1783905359",
+            "large": "https://cards.scryfall.io/large/front/6/b/6beb4548-1fab-4b9e-bf24-f7b9aadecc87.jpg?1783905359",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/6/b/6beb4548-1fab-4b9e-bf24-f7b9aadecc87.jpg?1783905359"
+          }
+        }
+      ]
+    },
+    "[\"Spider-Punk\",null,null]": {
+      "id": "0bd41879-fcd4-4211-9b98-47e7cdba5399",
+      "oracleId": "03bf7a90-78c1-4e83-8553-e22d85e49876",
+      "name": "Spider-Punk",
+      "manaValue": 2,
+      "colors": [
+        "R"
+      ],
+      "colorIdentity": [
+        "R"
+      ],
+      "set": "spm",
+      "collectorNumber": "92",
+      "scryfallUrl": "https://scryfall.com/card/spm/92/spider-punk",
+      "faces": [
+        {
+          "name": "Spider-Punk",
+          "manaCost": "{1}{R}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "Riot (This creature enters with your choice of a +1/+1 counter or haste.)\nOther Spiders you control have riot.\nSpells and abilities can't be countered.\nDamage can't be prevented.",
+          "power": "2",
+          "toughness": "1",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/0/b/0bd41879-fcd4-4211-9b98-47e7cdba5399.jpg?1783905333",
+            "normal": "https://cards.scryfall.io/normal/front/0/b/0bd41879-fcd4-4211-9b98-47e7cdba5399.jpg?1783905333",
+            "large": "https://cards.scryfall.io/large/front/0/b/0bd41879-fcd4-4211-9b98-47e7cdba5399.jpg?1783905333",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/0/b/0bd41879-fcd4-4211-9b98-47e7cdba5399.jpg?1783905333"
+          }
+        }
+      ]
+    },
+    "[\"Gwenom, Remorseless\",null,null]": {
+      "id": "46b6cc5d-7a37-4e8b-a1a5-9a573056610c",
+      "oracleId": "c48cf135-b280-4e9f-a9d9-225104870741",
+      "name": "Gwenom, Remorseless",
+      "manaValue": 5,
+      "colors": [
+        "B"
+      ],
+      "colorIdentity": [
+        "B"
+      ],
+      "set": "spm",
+      "collectorNumber": "56",
+      "scryfallUrl": "https://scryfall.com/card/spm/56/gwenom-remorseless",
+      "faces": [
+        {
+          "name": "Gwenom, Remorseless",
+          "manaCost": "{3}{B}{B}",
+          "typeLine": "Legendary Creature — Symbiote Spider Hero",
+          "oracleText": "Deathtouch, lifelink\nWhenever Gwenom attacks, until end of turn, you may look at the top card of your library any time and you may play cards from the top of your library. If you cast a spell this way, pay life equal to its mana value rather than pay its mana cost.",
+          "power": "4",
+          "toughness": "4",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/4/6/46b6cc5d-7a37-4e8b-a1a5-9a573056610c.jpg?1783905344",
+            "normal": "https://cards.scryfall.io/normal/front/4/6/46b6cc5d-7a37-4e8b-a1a5-9a573056610c.jpg?1783905344",
+            "large": "https://cards.scryfall.io/large/front/4/6/46b6cc5d-7a37-4e8b-a1a5-9a573056610c.jpg?1783905344",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/4/6/46b6cc5d-7a37-4e8b-a1a5-9a573056610c.jpg?1783905344"
+          }
+        }
+      ]
+    },
+    "[\"Spider-Man, Brooklyn Visionary\",null,null]": {
+      "id": "e19929bc-cbe1-4970-952d-8e9d0193ddce",
+      "oracleId": "2ca85872-9436-4515-af50-c13e59605627",
+      "name": "Spider-Man, Brooklyn Visionary",
+      "manaValue": 5,
+      "colors": [
+        "G"
+      ],
+      "colorIdentity": [
+        "G"
+      ],
+      "set": "spm",
+      "collectorNumber": "115",
+      "scryfallUrl": "https://scryfall.com/card/spm/115/spider-man-brooklyn-visionary",
+      "faces": [
+        {
+          "name": "Spider-Man, Brooklyn Visionary",
+          "manaCost": "{4}{G}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "Web-slinging {2}{G} (You may cast this spell for {2}{G} if you also return a tapped creature you control to its owner's hand.)\nWhen Spider-Man enters, search your library for a basic land card, put it onto the battlefield tapped, then shuffle.",
+          "power": "4",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/e/1/e19929bc-cbe1-4970-952d-8e9d0193ddce.jpg?1783905323",
+            "normal": "https://cards.scryfall.io/normal/front/e/1/e19929bc-cbe1-4970-952d-8e9d0193ddce.jpg?1783905323",
+            "large": "https://cards.scryfall.io/large/front/e/1/e19929bc-cbe1-4970-952d-8e9d0193ddce.jpg?1783905323",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/e/1/e19929bc-cbe1-4970-952d-8e9d0193ddce.jpg?1783905323"
+          }
+        }
+      ]
+    },
+    "[\"Spider-Man, Miles Morales\",null,null]": {
+      "id": "61c17573-437e-4ffb-811f-8390d388d5a7",
+      "oracleId": "229ecaa1-b3c9-44a1-8e7a-857ea5b8b0df",
+      "name": "Spider-Man, Miles Morales",
+      "manaValue": 6,
+      "colors": [
+        "G"
+      ],
+      "colorIdentity": [
+        "G"
+      ],
+      "set": "spe",
+      "collectorNumber": "18",
+      "scryfallUrl": "https://scryfall.com/card/spe/18/spider-man-miles-morales",
+      "faces": [
+        {
+          "name": "Spider-Man, Miles Morales",
+          "manaCost": "{4}{G}{G}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "Vigilance, trample (Attacking doesn't cause this creature to tap. He can deal excess combat damage to the player he's attacking.)\nWhenever Spider-Man enters or attacks, put a +1/+1 counter on each other creature you control. Those creatures gain trample until end of turn.",
+          "power": "5",
+          "toughness": "5",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/6/1/61c17573-437e-4ffb-811f-8390d388d5a7.jpg?1783905368",
+            "normal": "https://cards.scryfall.io/normal/front/6/1/61c17573-437e-4ffb-811f-8390d388d5a7.jpg?1783905368",
+            "large": "https://cards.scryfall.io/large/front/6/1/61c17573-437e-4ffb-811f-8390d388d5a7.jpg?1783905368",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/6/1/61c17573-437e-4ffb-811f-8390d388d5a7.jpg?1783905368"
+          }
+        }
+      ]
+    },
+    "[\"Iron Spider, Stark Upgrade\",null,null]": {
+      "id": "8da5f34e-7f40-406a-88d2-bb1e3ed25200",
+      "oracleId": "e123fd7d-ace9-48a4-9510-eedcc837d8e8",
+      "name": "Iron Spider, Stark Upgrade",
+      "manaValue": 3,
+      "colors": [],
+      "colorIdentity": [],
+      "set": "spm",
+      "collectorNumber": "166",
+      "scryfallUrl": "https://scryfall.com/card/spm/166/iron-spider-stark-upgrade",
+      "faces": [
+        {
+          "name": "Iron Spider, Stark Upgrade",
+          "manaCost": "{3}",
+          "typeLine": "Legendary Artifact Creature — Spider Hero",
+          "oracleText": "Vigilance\n{T}: Put a +1/+1 counter on each artifact creature and/or Vehicle you control.\n{2}, Remove two +1/+1 counters from among artifacts you control: Draw a card.",
+          "power": "2",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/8/d/8da5f34e-7f40-406a-88d2-bb1e3ed25200.jpg?1783905305",
+            "normal": "https://cards.scryfall.io/normal/front/8/d/8da5f34e-7f40-406a-88d2-bb1e3ed25200.jpg?1783905305",
+            "large": "https://cards.scryfall.io/large/front/8/d/8da5f34e-7f40-406a-88d2-bb1e3ed25200.jpg?1783905305",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/8/d/8da5f34e-7f40-406a-88d2-bb1e3ed25200.jpg?1783905305"
+          }
+        }
+      ]
+    },
+    "[\"Mischievous Sneakling\",null,null]": {
+      "id": "3b66fa00-2fa6-4060-9e7f-8e3fde6deb73",
+      "name": "Mischievous Sneakling",
+      "manaValue": 2,
+      "colors": [
+        "B",
+        "U"
+      ],
+      "colorIdentity": [
+        "B",
+        "U"
+      ],
+      "set": "ecl",
+      "collectorNumber": "235",
+      "scryfallUrl": "https://scryfall.com/card/ecl/235/mischievous-sneakling",
+      "faces": [
+        {
+          "name": "Mischievous Sneakling",
+          "manaCost": "{1}{U/B}",
+          "typeLine": "Creature — Shapeshifter",
+          "oracleText": "Changeling\nFlash",
+          "power": "2",
+          "toughness": "2",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/3/b/3b66fa00-2fa6-4060-9e7f-8e3fde6deb73.jpg",
+            "normal": "https://cards.scryfall.io/normal/front/3/b/3b66fa00-2fa6-4060-9e7f-8e3fde6deb73.jpg",
+            "large": "https://cards.scryfall.io/large/front/3/b/3b66fa00-2fa6-4060-9e7f-8e3fde6deb73.jpg",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/3/b/3b66fa00-2fa6-4060-9e7f-8e3fde6deb73.jpg"
+          }
+        }
+      ]
+    },
+    "[\"Skyfisher Spider\",null,null]": {
+      "id": "e18927dd-c50c-4fb2-8d4c-d0f853b68294",
+      "name": "Skyfisher Spider",
+      "manaValue": 4,
+      "colors": [
+        "B",
+        "G"
+      ],
+      "colorIdentity": [
+        "B",
+        "G"
+      ],
+      "set": "blc",
+      "collectorNumber": "261",
+      "scryfallUrl": "https://scryfall.com/card/blc/261/skyfisher-spider",
+      "faces": [
+        {
+          "name": "Skyfisher Spider",
+          "manaCost": "{2}{B}{G}",
+          "typeLine": "Creature — Spider",
+          "oracleText": "Reach\nWhen this creature enters, you may sacrifice another creature. When you do, destroy target nonland permanent.\nWhen this creature dies, you may gain 1 life for each creature card in your graveyard. If you do, exile this card from your graveyard.",
+          "power": "3",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/e/1/e18927dd-c50c-4fb2-8d4c-d0f853b68294.jpg",
+            "normal": "https://cards.scryfall.io/normal/front/e/1/e18927dd-c50c-4fb2-8d4c-d0f853b68294.jpg",
+            "large": "https://cards.scryfall.io/large/front/e/1/e18927dd-c50c-4fb2-8d4c-d0f853b68294.jpg",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/e/1/e18927dd-c50c-4fb2-8d4c-d0f853b68294.jpg"
+          }
+        }
+      ]
+    },
+    "[\"Web-Warriors\",null,null]": {
+      "id": "741f5373-b51a-421a-9a74-326f0575c99b",
+      "oracleId": "3b23e4f8-882d-4cce-9b61-171ae2cc3a18",
+      "name": "Web-Warriors",
+      "manaValue": 5,
+      "colors": [
+        "G",
+        "W"
+      ],
+      "colorIdentity": [
+        "G",
+        "W"
+      ],
+      "set": "spm",
+      "collectorNumber": "159",
+      "scryfallUrl": "https://scryfall.com/card/spm/159/web-warriors",
+      "faces": [
+        {
+          "name": "Web-Warriors",
+          "manaCost": "{4}{G/W}",
+          "typeLine": "Creature — Spider Hero",
+          "oracleText": "When this creature enters, put a +1/+1 counter on each other creature you control.",
+          "power": "4",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/7/4/741f5373-b51a-421a-9a74-326f0575c99b.jpg?1783905306",
+            "normal": "https://cards.scryfall.io/normal/front/7/4/741f5373-b51a-421a-9a74-326f0575c99b.jpg?1783905306",
+            "large": "https://cards.scryfall.io/large/front/7/4/741f5373-b51a-421a-9a74-326f0575c99b.jpg?1783905306",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/7/4/741f5373-b51a-421a-9a74-326f0575c99b.jpg?1783905306"
+          }
+        }
+      ]
+    },
+    "[\"Spider Manifestation\",null,null]": {
+      "id": "99223677-b8a5-48f1-8009-e8475eada7db",
+      "oracleId": "8281f2b9-e81b-48da-812a-8713b2adf8ab",
+      "name": "Spider Manifestation",
+      "manaValue": 2,
+      "colors": [
+        "G",
+        "R"
+      ],
+      "colorIdentity": [
+        "G",
+        "R"
+      ],
+      "set": "spm",
+      "collectorNumber": "148",
+      "scryfallUrl": "https://scryfall.com/card/spm/148/spider-manifestation",
+      "faces": [
+        {
+          "name": "Spider Manifestation",
+          "manaCost": "{1}{R/G}",
+          "typeLine": "Creature — Spider Avatar",
+          "oracleText": "Reach\n{T}: Add {R} or {G}.\nWhenever you cast a spell with mana value 4 or greater, untap this creature.",
+          "power": "2",
+          "toughness": "2",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/9/9/99223677-b8a5-48f1-8009-e8475eada7db.jpg?1783905310",
+            "normal": "https://cards.scryfall.io/normal/front/9/9/99223677-b8a5-48f1-8009-e8475eada7db.jpg?1783905310",
+            "large": "https://cards.scryfall.io/large/front/9/9/99223677-b8a5-48f1-8009-e8475eada7db.jpg?1783905310",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/9/9/99223677-b8a5-48f1-8009-e8475eada7db.jpg?1783905310"
+          }
+        }
+      ]
+    },
+    "[\"Spider-Bot\",null,null]": {
+      "id": "24df824a-c1d6-4f09-b866-313b31fec5fb",
+      "oracleId": "e4bb33b2-adde-4176-9274-7598b559aa6a",
+      "name": "Spider-Bot",
+      "manaValue": 2,
+      "colors": [],
+      "colorIdentity": [],
+      "set": "spm",
+      "collectorNumber": "173",
+      "scryfallUrl": "https://scryfall.com/card/spm/173/spider-bot",
+      "faces": [
+        {
+          "name": "Spider-Bot",
+          "manaCost": "{2}",
+          "typeLine": "Artifact Creature — Spider Robot Scout",
+          "oracleText": "Reach\nWhen this creature enters, you may search your library for a basic land card, reveal it, then shuffle and put that card on top.",
+          "power": "2",
+          "toughness": "1",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/2/4/24df824a-c1d6-4f09-b866-313b31fec5fb.jpg?1783905301",
+            "normal": "https://cards.scryfall.io/normal/front/2/4/24df824a-c1d6-4f09-b866-313b31fec5fb.jpg?1783905301",
+            "large": "https://cards.scryfall.io/large/front/2/4/24df824a-c1d6-4f09-b866-313b31fec5fb.jpg?1783905301",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/2/4/24df824a-c1d6-4f09-b866-313b31fec5fb.jpg?1783905301"
+          }
+        }
+      ]
+    },
+    "[\"Three Tree Mascot\",null,null]": {
+      "id": "aaced75b-6e07-457c-8ea2-f74d99710d15",
+      "name": "Three Tree Mascot",
+      "manaValue": 2,
+      "colors": [],
+      "colorIdentity": [],
+      "set": "blb",
+      "collectorNumber": "251",
+      "scryfallUrl": "https://scryfall.com/card/blb/251/three-tree-mascot",
+      "faces": [
+        {
+          "name": "Three Tree Mascot",
+          "manaCost": "{2}",
+          "typeLine": "Artifact Creature — Shapeshifter",
+          "oracleText": "Changeling\n{1}: Add one mana of any color. Activate only once each turn.",
+          "power": "2",
+          "toughness": "1",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/a/a/aaced75b-6e07-457c-8ea2-f74d99710d15.jpg",
+            "normal": "https://cards.scryfall.io/normal/front/a/a/aaced75b-6e07-457c-8ea2-f74d99710d15.jpg",
+            "large": "https://cards.scryfall.io/large/front/a/a/aaced75b-6e07-457c-8ea2-f74d99710d15.jpg",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/a/a/aaced75b-6e07-457c-8ea2-f74d99710d15.jpg"
+          }
+        }
+      ]
+    },
+    "[\"Amazing Acrobatics\",null,null]": {
+      "id": "9a2f6d84-3d83-4f48-9906-11f681171930",
+      "oracleId": "0466f23c-d07c-4015-82d5-eab4b226f1ff",
+      "name": "Amazing Acrobatics",
+      "manaValue": 3,
+      "colors": [
+        "U"
+      ],
+      "colorIdentity": [
+        "U"
+      ],
+      "set": "spm",
+      "collectorNumber": "25",
+      "scryfallUrl": "https://scryfall.com/card/spm/25/amazing-acrobatics",
+      "faces": [
+        {
+          "name": "Amazing Acrobatics",
+          "manaCost": "{1}{U}{U}",
+          "typeLine": "Instant",
+          "oracleText": "Choose one or both —\n• Counter target spell.\n• Tap one or two target creatures.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/9/a/9a2f6d84-3d83-4f48-9906-11f681171930.jpg?1783905357",
+            "normal": "https://cards.scryfall.io/normal/front/9/a/9a2f6d84-3d83-4f48-9906-11f681171930.jpg?1783905357",
+            "large": "https://cards.scryfall.io/large/front/9/a/9a2f6d84-3d83-4f48-9906-11f681171930.jpg?1783905357",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/9/a/9a2f6d84-3d83-4f48-9906-11f681171930.jpg?1783905357"
+          }
+        }
+      ]
+    },
+    "[\"Wall Crawl\",null,null]": {
+      "id": "97a2a1ab-57ec-4210-9412-765ae4f02db0",
+      "oracleId": "4a09536e-dfc1-4b15-adc1-07ef866ebda0",
+      "name": "Wall Crawl",
+      "manaValue": 4,
+      "colors": [
+        "G"
+      ],
+      "colorIdentity": [
+        "G"
+      ],
+      "set": "spm",
+      "collectorNumber": "121",
+      "scryfallUrl": "https://scryfall.com/card/spm/121/wall-crawl",
+      "faces": [
+        {
+          "name": "Wall Crawl",
+          "manaCost": "{3}{G}",
+          "typeLine": "Enchantment",
+          "oracleText": "When this enchantment enters, create a 2/1 green Spider creature token with reach, then you gain 1 life for each Spider you control.\nSpiders you control get +1/+1 and can't be blocked by creatures with defender.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/9/7/97a2a1ab-57ec-4210-9412-765ae4f02db0.jpg?1783905321",
+            "normal": "https://cards.scryfall.io/normal/front/9/7/97a2a1ab-57ec-4210-9412-765ae4f02db0.jpg?1783905321",
+            "large": "https://cards.scryfall.io/large/front/9/7/97a2a1ab-57ec-4210-9412-765ae4f02db0.jpg?1783905321",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/9/7/97a2a1ab-57ec-4210-9412-765ae4f02db0.jpg?1783905321"
+          }
+        }
+      ]
+    },
+    "[\"Spider-Man No More\",null,null]": {
+      "id": "72dbab11-96ed-43db-8b59-ceca47c8cd22",
+      "oracleId": "163f1fce-70c8-44e3-a679-f97d52cd1e9a",
+      "name": "Spider-Man No More",
+      "manaValue": 2,
+      "colors": [
+        "U"
+      ],
+      "colorIdentity": [
+        "U"
+      ],
+      "set": "spm",
+      "collectorNumber": "45",
+      "scryfallUrl": "https://scryfall.com/card/spm/45/spider-man-no-more",
+      "faces": [
+        {
+          "name": "Spider-Man No More",
+          "manaCost": "{1}{U}",
+          "typeLine": "Enchantment — Aura",
+          "oracleText": "Enchant creature\nEnchanted creature is a Citizen with base power and toughness 1/1. It has defender and loses all other abilities. (It also loses all other creature types.)",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/7/2/72dbab11-96ed-43db-8b59-ceca47c8cd22.jpg?1783905348",
+            "normal": "https://cards.scryfall.io/normal/front/7/2/72dbab11-96ed-43db-8b59-ceca47c8cd22.jpg?1783905348",
+            "large": "https://cards.scryfall.io/large/front/7/2/72dbab11-96ed-43db-8b59-ceca47c8cd22.jpg?1783905348",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/7/2/72dbab11-96ed-43db-8b59-ceca47c8cd22.jpg?1783905348"
+          }
+        }
+      ]
+    },
+    "[\"Radioactive Spider\",null,null]": {
+      "id": "f2d267f5-7f12-45f8-8fcb-e0ba3fbdeddc",
+      "oracleId": "f15bd5c0-99ff-42c6-8eed-48de6df81b61",
+      "name": "Radioactive Spider",
+      "manaValue": 1,
+      "colors": [
+        "G"
+      ],
+      "colorIdentity": [
+        "G"
+      ],
+      "set": "spm",
+      "collectorNumber": "111",
+      "scryfallUrl": "https://scryfall.com/card/spm/111/radioactive-spider",
+      "faces": [
+        {
+          "name": "Radioactive Spider",
+          "manaCost": "{G}",
+          "typeLine": "Creature — Spider",
+          "oracleText": "Reach, deathtouch\nFateful Bite — {2}, Sacrifice this creature: Search your library for a Spider Hero card, reveal it, put it into your hand, then shuffle. Activate only as a sorcery.",
+          "power": "1",
+          "toughness": "1",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/f/2/f2d267f5-7f12-45f8-8fcb-e0ba3fbdeddc.jpg?1783905323",
+            "normal": "https://cards.scryfall.io/normal/front/f/2/f2d267f5-7f12-45f8-8fcb-e0ba3fbdeddc.jpg?1783905323",
+            "large": "https://cards.scryfall.io/large/front/f/2/f2d267f5-7f12-45f8-8fcb-e0ba3fbdeddc.jpg?1783905323",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/f/2/f2d267f5-7f12-45f8-8fcb-e0ba3fbdeddc.jpg?1783905323"
+          }
+        }
+      ]
+    },
+    "[\"Beast Within\",null,null]": {
+      "id": "7f419a04-7a18-4ea4-9581-bbc35bec4f16",
+      "oracleId": "7735eeba-693b-47e2-bd51-414379cf1016",
+      "name": "Beast Within",
+      "manaValue": 3,
+      "colors": [
+        "G"
+      ],
+      "colorIdentity": [
+        "G"
+      ],
+      "set": "mar",
+      "collectorNumber": "33",
+      "scryfallUrl": "https://scryfall.com/card/mar/33/beast-within",
+      "faces": [
+        {
+          "name": "Beast Within",
+          "manaCost": "{2}{G}",
+          "typeLine": "Instant",
+          "oracleText": "Destroy target permanent. Its controller creates a 3/3 green Beast creature token.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/7/f/7f419a04-7a18-4ea4-9581-bbc35bec4f16.jpg?1783905381",
+            "normal": "https://cards.scryfall.io/normal/front/7/f/7f419a04-7a18-4ea4-9581-bbc35bec4f16.jpg?1783905381",
+            "large": "https://cards.scryfall.io/large/front/7/f/7f419a04-7a18-4ea4-9581-bbc35bec4f16.jpg?1783905381",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/7/f/7f419a04-7a18-4ea4-9581-bbc35bec4f16.jpg?1783905381"
+          }
+        }
+      ]
+    },
+    "[\"Taurean Mauler\",null,null]": {
+      "id": "39938a5a-385b-47ba-a07b-8917cba14fd3",
+      "name": "Taurean Mauler",
+      "manaValue": 3,
+      "colors": [
+        "R"
+      ],
+      "colorIdentity": [
+        "R"
+      ],
+      "set": "tdc",
+      "collectorNumber": "238",
+      "scryfallUrl": "https://scryfall.com/card/tdc/238/taurean-mauler",
+      "faces": [
+        {
+          "name": "Taurean Mauler",
+          "manaCost": "{2}{R}",
+          "typeLine": "Creature — Shapeshifter",
+          "oracleText": "Changeling\nWhenever an opponent casts a spell, you may put a +1/+1 counter on this creature.",
+          "power": "2",
+          "toughness": "2",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/3/9/39938a5a-385b-47ba-a07b-8917cba14fd3.jpg",
+            "normal": "https://cards.scryfall.io/normal/front/3/9/39938a5a-385b-47ba-a07b-8917cba14fd3.jpg",
+            "large": "https://cards.scryfall.io/large/front/3/9/39938a5a-385b-47ba-a07b-8917cba14fd3.jpg",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/3/9/39938a5a-385b-47ba-a07b-8917cba14fd3.jpg"
+          }
+        }
+      ]
+    },
+    "[\"An Offer You Can't Refuse\",null,null]": {
+      "id": "fe1023a2-c096-4c62-8627-e865b348ba02",
+      "name": "An Offer You Can't Refuse",
+      "manaValue": 1,
+      "colors": [
+        "U"
+      ],
+      "colorIdentity": [
+        "U"
+      ],
+      "set": "fic",
+      "collectorNumber": "267",
+      "scryfallUrl": "https://scryfall.com/card/fic/267/an-offer-you-cant-refuse",
+      "faces": [
+        {
+          "name": "An Offer You Can't Refuse",
+          "manaCost": "{U}",
+          "typeLine": "Instant",
+          "oracleText": "Counter target noncreature spell. Its controller creates two Treasure tokens.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/f/e/fe1023a2-c096-4c62-8627-e865b348ba02.jpg",
+            "normal": "https://cards.scryfall.io/normal/front/f/e/fe1023a2-c096-4c62-8627-e865b348ba02.jpg",
+            "large": "https://cards.scryfall.io/large/front/f/e/fe1023a2-c096-4c62-8627-e865b348ba02.jpg",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/f/e/fe1023a2-c096-4c62-8627-e865b348ba02.jpg"
+          }
+        }
+      ]
+    },
+    "[\"Boros Charm\",null,null]": {
+      "id": "437b0685-ed50-40b9-ae0d-ec2f75026474",
+      "name": "Boros Charm",
+      "manaValue": 2,
+      "colors": [
+        "R",
+        "W"
+      ],
+      "colorIdentity": [
+        "R",
+        "W"
+      ],
+      "set": "ncc",
+      "collectorNumber": "332",
+      "scryfallUrl": "https://scryfall.com/card/ncc/332/boros-charm",
+      "faces": [
+        {
+          "name": "Boros Charm",
+          "manaCost": "{R}{W}",
+          "typeLine": "Instant",
+          "oracleText": "Choose one —\n• Boros Charm deals 4 damage to target player or planeswalker.\n• Permanents you control gain indestructible until end of turn.\n• Target creature gains double strike until end of turn.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/4/3/437b0685-ed50-40b9-ae0d-ec2f75026474.jpg",
+            "normal": "https://cards.scryfall.io/normal/front/4/3/437b0685-ed50-40b9-ae0d-ec2f75026474.jpg",
+            "large": "https://cards.scryfall.io/large/front/4/3/437b0685-ed50-40b9-ae0d-ec2f75026474.jpg",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/4/3/437b0685-ed50-40b9-ae0d-ec2f75026474.jpg"
+          }
+        }
+      ]
+    },
+    "[\"Savage Beating\",null,null]": {
+      "id": "291ffa45-f395-420f-8862-9a685b65ce69",
+      "oracleId": "89d1cd45-8148-4396-a9b8-e0f495e94b5b",
+      "name": "Savage Beating",
+      "manaValue": 5,
+      "colors": [
+        "R"
+      ],
+      "colorIdentity": [
+        "R"
+      ],
+      "set": "mar",
+      "collectorNumber": "26",
+      "scryfallUrl": "https://scryfall.com/card/mar/26/savage-beating",
+      "faces": [
+        {
+          "name": "Savage Beating",
+          "manaCost": "{3}{R}{R}",
+          "typeLine": "Instant",
+          "oracleText": "Cast this spell only during combat on your turn.\nChoose one —\n• Creatures you control gain double strike until end of turn.\n• Untap all creatures you control. After this phase, there is an additional combat phase.\nEntwine {1}{R} (Choose both if you pay the entwine cost.)",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/2/9/291ffa45-f395-420f-8862-9a685b65ce69.jpg?1783905384",
+            "normal": "https://cards.scryfall.io/normal/front/2/9/291ffa45-f395-420f-8862-9a685b65ce69.jpg?1783905384",
+            "large": "https://cards.scryfall.io/large/front/2/9/291ffa45-f395-420f-8862-9a685b65ce69.jpg?1783905384",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/2/9/291ffa45-f395-420f-8862-9a685b65ce69.jpg?1783905384"
+          }
+        }
+      ]
+    },
+    "[\"Arachnogenesis\",null,null]": {
+      "id": "77e2f5ac-5c0d-4503-b8ab-fee00eaaa4a3",
+      "oracleId": "b655bee5-52d3-467e-b16c-cfc2edf2b1a1",
+      "name": "Arachnogenesis",
+      "manaValue": 3,
+      "colors": [
+        "G"
+      ],
+      "colorIdentity": [
+        "G"
+      ],
+      "set": "mar",
+      "collectorNumber": "31",
+      "scryfallUrl": "https://scryfall.com/card/mar/31/arachnogenesis",
+      "faces": [
+        {
+          "name": "Arachnogenesis",
+          "manaCost": "{2}{G}",
+          "typeLine": "Instant",
+          "oracleText": "Create X 1/2 green Spider creature tokens with reach, where X is the number of creatures attacking you. Prevent all combat damage that would be dealt this turn by non-Spider creatures.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/7/7/77e2f5ac-5c0d-4503-b8ab-fee00eaaa4a3.jpg?1783905382",
+            "normal": "https://cards.scryfall.io/normal/front/7/7/77e2f5ac-5c0d-4503-b8ab-fee00eaaa4a3.jpg?1783905382",
+            "large": "https://cards.scryfall.io/large/front/7/7/77e2f5ac-5c0d-4503-b8ab-fee00eaaa4a3.jpg?1783905382",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/7/7/77e2f5ac-5c0d-4503-b8ab-fee00eaaa4a3.jpg?1783905382"
+          }
+        }
+      ]
+    },
+    "[\"Gwen Stacy // Ghost-Spider\",null,null]": {
+      "id": "b0f1597f-1dc7-465e-8fcb-0afe61bcca46",
+      "oracleId": "5f143d87-35fb-40e3-94ae-f85cfff9adb5",
+      "name": "Gwen Stacy // Ghost-Spider",
+      "manaValue": 2,
+      "colors": [],
+      "colorIdentity": [
+        "R",
+        "U",
+        "W"
+      ],
+      "set": "spm",
+      "collectorNumber": "78",
+      "scryfallUrl": "https://scryfall.com/card/spm/78/gwen-stacy-ghost-spider",
+      "faces": [
+        {
+          "name": "Gwen Stacy",
+          "manaCost": "{1}{R}",
+          "typeLine": "Legendary Creature — Human Performer Hero",
+          "oracleText": "When Gwen Stacy enters, exile the top card of your library. You may play that card for as long as you control this creature.\n{2}{U}{R}{W}: Transform Gwen Stacy. Activate only as a sorcery.",
+          "power": "2",
+          "toughness": "1",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/b/0/b0f1597f-1dc7-465e-8fcb-0afe61bcca46.jpg?1783905342",
+            "normal": "https://cards.scryfall.io/normal/front/b/0/b0f1597f-1dc7-465e-8fcb-0afe61bcca46.jpg?1783905342",
+            "large": "https://cards.scryfall.io/large/front/b/0/b0f1597f-1dc7-465e-8fcb-0afe61bcca46.jpg?1783905342",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/b/0/b0f1597f-1dc7-465e-8fcb-0afe61bcca46.jpg?1783905342"
+          }
+        },
+        {
+          "name": "Ghost-Spider",
+          "manaCost": "{2}{U}{R}{W}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "Flying, vigilance, haste\nWhenever you play a land from exile or cast a spell from exile, put a +1/+1 counter on Ghost-Spider.\nRemove two counters from Ghost-Spider: Exile the top card of your library. You may play that card this turn.",
+          "power": "4",
+          "toughness": "4",
+          "images": {
+            "small": "https://cards.scryfall.io/small/back/b/0/b0f1597f-1dc7-465e-8fcb-0afe61bcca46.jpg?1783905342",
+            "normal": "https://cards.scryfall.io/normal/back/b/0/b0f1597f-1dc7-465e-8fcb-0afe61bcca46.jpg?1783905342",
+            "large": "https://cards.scryfall.io/large/back/b/0/b0f1597f-1dc7-465e-8fcb-0afe61bcca46.jpg?1783905342",
+            "artCrop": "https://cards.scryfall.io/art_crop/back/b/0/b0f1597f-1dc7-465e-8fcb-0afe61bcca46.jpg?1783905342"
+          }
+        }
+      ]
+    },
+    "[\"Miles Morales // Ultimate Spider-Man\",null,null]": {
+      "id": "9f8b4d9b-208a-4673-a617-5e3edd069c33",
+      "oracleId": "be48c721-bdc6-4f2c-96d6-82d934b31615",
+      "name": "Miles Morales // Ultimate Spider-Man",
+      "manaValue": 2,
+      "colors": [],
+      "colorIdentity": [
+        "G",
+        "R",
+        "W"
+      ],
+      "set": "spm",
+      "collectorNumber": "108",
+      "scryfallUrl": "https://scryfall.com/card/spm/108/miles-morales-ultimate-spider-man",
+      "faces": [
+        {
+          "name": "Miles Morales",
+          "manaCost": "{1}{G}",
+          "typeLine": "Legendary Creature — Human Citizen Hero",
+          "oracleText": "When Miles Morales enters, put a +1/+1 counter on each of up to two target creatures.\n{3}{R}{G}{W}: Transform Miles Morales. Activate only as a sorcery.",
+          "power": "1",
+          "toughness": "2",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/9/f/9f8b4d9b-208a-4673-a617-5e3edd069c33.jpg?1783905331",
+            "normal": "https://cards.scryfall.io/normal/front/9/f/9f8b4d9b-208a-4673-a617-5e3edd069c33.jpg?1783905331",
+            "large": "https://cards.scryfall.io/large/front/9/f/9f8b4d9b-208a-4673-a617-5e3edd069c33.jpg?1783905331",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/9/f/9f8b4d9b-208a-4673-a617-5e3edd069c33.jpg?1783905331"
+          }
+        },
+        {
+          "name": "Ultimate Spider-Man",
+          "manaCost": "{3}{R}{G}{W}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "First strike, haste\nCamouflage — {2}: Put a +1/+1 counter on Ultimate Spider-Man. He gains hexproof and becomes colorless until end of turn.\nWhenever you attack, double the number of each kind of counter on each Spider and legendary creature you control.",
+          "power": "4",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/back/9/f/9f8b4d9b-208a-4673-a617-5e3edd069c33.jpg?1783905331",
+            "normal": "https://cards.scryfall.io/normal/back/9/f/9f8b4d9b-208a-4673-a617-5e3edd069c33.jpg?1783905331",
+            "large": "https://cards.scryfall.io/large/back/9/f/9f8b4d9b-208a-4673-a617-5e3edd069c33.jpg?1783905331",
+            "artCrop": "https://cards.scryfall.io/art_crop/back/9/f/9f8b4d9b-208a-4673-a617-5e3edd069c33.jpg?1783905331"
+          }
+        }
+      ]
+    },
+    "[\"Peter Parker // Amazing Spider-Man\",null,null]": {
+      "id": "3ce33422-5dba-4a42-8375-dd8ccc692a7b",
+      "oracleId": "f1b7488c-c675-42e9-818a-24a50347ec2c",
+      "name": "Peter Parker // Amazing Spider-Man",
+      "manaValue": 2,
+      "colors": [],
+      "colorIdentity": [
+        "G",
+        "U",
+        "W"
+      ],
+      "set": "spm",
+      "collectorNumber": "10",
+      "scryfallUrl": "https://scryfall.com/card/spm/10/peter-parker-amazing-spider-man",
+      "faces": [
+        {
+          "name": "Peter Parker",
+          "manaCost": "{1}{W}",
+          "typeLine": "Legendary Creature — Human Scientist Hero",
+          "oracleText": "When Peter Parker enters, create a 2/1 green Spider creature token with reach.\n{1}{G}{W}{U}: Transform Peter Parker. Activate only as a sorcery.",
+          "power": "0",
+          "toughness": "1",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/3/c/3ce33422-5dba-4a42-8375-dd8ccc692a7b.jpg?1783905367",
+            "normal": "https://cards.scryfall.io/normal/front/3/c/3ce33422-5dba-4a42-8375-dd8ccc692a7b.jpg?1783905367",
+            "large": "https://cards.scryfall.io/large/front/3/c/3ce33422-5dba-4a42-8375-dd8ccc692a7b.jpg?1783905367",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/3/c/3ce33422-5dba-4a42-8375-dd8ccc692a7b.jpg?1783905367"
+          }
+        },
+        {
+          "name": "Amazing Spider-Man",
+          "manaCost": "{1}{G}{W}{U}",
+          "typeLine": "Legendary Creature — Spider Human Hero",
+          "oracleText": "Vigilance, reach\nEach legendary spell you cast that's one or more colors has web-slinging {G}{W}{U}. (You may cast a spell for its web-slinging cost if you also return a tapped creature you control to its owner's hand.)",
+          "power": "4",
+          "toughness": "4",
+          "images": {
+            "small": "https://cards.scryfall.io/small/back/3/c/3ce33422-5dba-4a42-8375-dd8ccc692a7b.jpg?1783905367",
+            "normal": "https://cards.scryfall.io/normal/back/3/c/3ce33422-5dba-4a42-8375-dd8ccc692a7b.jpg?1783905367",
+            "large": "https://cards.scryfall.io/large/back/3/c/3ce33422-5dba-4a42-8375-dd8ccc692a7b.jpg?1783905367",
+            "artCrop": "https://cards.scryfall.io/art_crop/back/3/c/3ce33422-5dba-4a42-8375-dd8ccc692a7b.jpg?1783905367"
+          }
+        }
+      ]
+    },
+    "[\"Cultivator's Caravan\",null,null]": {
+      "id": "b46b3726-4bc8-4e3a-bc6d-402c81663712",
+      "name": "Cultivator's Caravan",
+      "manaValue": 3,
+      "colors": [],
+      "colorIdentity": [],
+      "set": "kld",
+      "collectorNumber": "203",
+      "scryfallUrl": "https://scryfall.com/card/kld/203/cultivators-caravan",
+      "faces": [
+        {
+          "name": "Cultivator's Caravan",
+          "manaCost": "{3}",
+          "typeLine": "Artifact — Vehicle",
+          "oracleText": "{T}: Add one mana of any color.\nCrew 3",
+          "power": "5",
+          "toughness": "5",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/b/4/b46b3726-4bc8-4e3a-bc6d-402c81663712.jpg",
+            "normal": "https://cards.scryfall.io/normal/front/b/4/b46b3726-4bc8-4e3a-bc6d-402c81663712.jpg",
+            "large": "https://cards.scryfall.io/large/front/b/4/b46b3726-4bc8-4e3a-bc6d-402c81663712.jpg",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/b/4/b46b3726-4bc8-4e3a-bc6d-402c81663712.jpg"
+          }
+        }
+      ]
+    },
+    "[\"Network Terminal\",null,null]": {
+      "id": "d61e596f-97ef-4eb3-af42-ddfe50d07667",
+      "name": "Network Terminal",
+      "manaValue": 3,
+      "colors": [],
+      "colorIdentity": [],
+      "set": "neo",
+      "collectorNumber": "251",
+      "scryfallUrl": "https://scryfall.com/card/neo/251/network-terminal",
+      "faces": [
+        {
+          "name": "Network Terminal",
+          "manaCost": "{3}",
+          "typeLine": "Artifact",
+          "oracleText": "{T}: Add one mana of any color.\n{1}, {T}, Tap another untapped artifact you control: Draw a card, then discard a card.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/d/6/d61e596f-97ef-4eb3-af42-ddfe50d07667.jpg",
+            "normal": "https://cards.scryfall.io/normal/front/d/6/d61e596f-97ef-4eb3-af42-ddfe50d07667.jpg",
+            "large": "https://cards.scryfall.io/large/front/d/6/d61e596f-97ef-4eb3-af42-ddfe50d07667.jpg",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/d/6/d61e596f-97ef-4eb3-af42-ddfe50d07667.jpg"
+          }
+        }
+      ]
+    },
+    "[\"Burnished Hart\",null,null]": {
+      "id": "ae40a6cf-9dd9-49c4-847c-de90c20d13ad",
+      "name": "Burnished Hart",
+      "manaValue": 3,
+      "colors": [],
+      "colorIdentity": [],
+      "set": "scd",
+      "collectorNumber": "260",
+      "scryfallUrl": "https://scryfall.com/card/scd/260/burnished-hart",
+      "faces": [
+        {
+          "name": "Burnished Hart",
+          "manaCost": "{3}",
+          "typeLine": "Artifact Creature — Elk",
+          "oracleText": "{3}, Sacrifice this creature: Search your library for up to two basic land cards, put them onto the battlefield tapped, then shuffle.",
+          "power": "2",
+          "toughness": "2",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/a/e/ae40a6cf-9dd9-49c4-847c-de90c20d13ad.jpg",
+            "normal": "https://cards.scryfall.io/normal/front/a/e/ae40a6cf-9dd9-49c4-847c-de90c20d13ad.jpg",
+            "large": "https://cards.scryfall.io/large/front/a/e/ae40a6cf-9dd9-49c4-847c-de90c20d13ad.jpg",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/a/e/ae40a6cf-9dd9-49c4-847c-de90c20d13ad.jpg"
+          }
+        }
+      ]
+    },
+    "[\"Careening Mine Cart\",null,null]": {
+      "id": "5a96d8ae-200a-40be-95a8-72b53638a090",
+      "name": "Careening Mine Cart",
+      "manaValue": 3,
+      "colors": [],
+      "colorIdentity": [],
+      "set": "lci",
+      "collectorNumber": "247",
+      "scryfallUrl": "https://scryfall.com/card/lci/247/careening-mine-cart",
+      "faces": [
+        {
+          "name": "Careening Mine Cart",
+          "manaCost": "{3}",
+          "typeLine": "Artifact — Vehicle",
+          "oracleText": "Whenever this Vehicle attacks, create a Treasure token.\nCrew 1",
+          "power": "3",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/5/a/5a96d8ae-200a-40be-95a8-72b53638a090.jpg",
+            "normal": "https://cards.scryfall.io/normal/front/5/a/5a96d8ae-200a-40be-95a8-72b53638a090.jpg",
+            "large": "https://cards.scryfall.io/large/front/5/a/5a96d8ae-200a-40be-95a8-72b53638a090.jpg",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/5/a/5a96d8ae-200a-40be-95a8-72b53638a090.jpg"
+          }
+        }
+      ]
+    },
+    "[\"Blood Crypt\",null,null]": {
+      "id": "5faba6c8-3463-47c1-ba01-09eb87fcb2d5",
+      "name": "Blood Crypt",
+      "manaValue": 0,
+      "colors": [],
+      "colorIdentity": [
+        "B",
+        "R"
+      ],
+      "set": "rna",
+      "collectorNumber": "245",
+      "scryfallUrl": "https://scryfall.com/card/rna/245/blood-crypt",
+      "faces": [
+        {
+          "name": "Blood Crypt",
+          "manaCost": "",
+          "typeLine": "Land — Swamp Mountain",
+          "oracleText": "({T}: Add {B} or {R}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/5/f/5faba6c8-3463-47c1-ba01-09eb87fcb2d5.jpg",
+            "normal": "https://cards.scryfall.io/normal/front/5/f/5faba6c8-3463-47c1-ba01-09eb87fcb2d5.jpg",
+            "large": "https://cards.scryfall.io/large/front/5/f/5faba6c8-3463-47c1-ba01-09eb87fcb2d5.jpg",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/5/f/5faba6c8-3463-47c1-ba01-09eb87fcb2d5.jpg"
+          }
+        }
+      ]
+    },
+    "[\"Multiversal Passage\",null,null]": {
+      "id": "f5fb426a-5618-4dd4-9c51-0cc847be8c1d",
+      "oracleId": "17770eeb-ecbf-4510-af2d-acececfbe146",
+      "name": "Multiversal Passage",
+      "manaValue": 0,
+      "colors": [],
+      "colorIdentity": [],
+      "set": "spm",
+      "collectorNumber": "180",
+      "scryfallUrl": "https://scryfall.com/card/spm/180/multiversal-passage",
+      "faces": [
+        {
+          "name": "Multiversal Passage",
+          "manaCost": "",
+          "typeLine": "Land",
+          "oracleText": "As this land enters, choose a basic land type. Then you may pay 2 life. If you don't, it enters tapped.\nThis land is the chosen type.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/f/5/f5fb426a-5618-4dd4-9c51-0cc847be8c1d.jpg?1783905299",
+            "normal": "https://cards.scryfall.io/normal/front/f/5/f5fb426a-5618-4dd4-9c51-0cc847be8c1d.jpg?1783905299",
+            "large": "https://cards.scryfall.io/large/front/f/5/f5fb426a-5618-4dd4-9c51-0cc847be8c1d.jpg?1783905299",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/f/5/f5fb426a-5618-4dd4-9c51-0cc847be8c1d.jpg?1783905299"
+          }
+        }
+      ]
+    },
+    "[\"Vibrant Cityscape\",null,null]": {
+      "id": "9c110fa1-2320-4652-b282-ed064a9ec9a9",
+      "oracleId": "6a7f3e1f-6798-4644-b64c-7765f81f0938",
+      "name": "Vibrant Cityscape",
+      "manaValue": 0,
+      "colors": [],
+      "colorIdentity": [],
+      "set": "spm",
+      "collectorNumber": "188",
+      "scryfallUrl": "https://scryfall.com/card/spm/188/vibrant-cityscape",
+      "faces": [
+        {
+          "name": "Vibrant Cityscape",
+          "manaCost": "",
+          "typeLine": "Land",
+          "oracleText": "{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/9/c/9c110fa1-2320-4652-b282-ed064a9ec9a9.jpg?1783905295",
+            "normal": "https://cards.scryfall.io/normal/front/9/c/9c110fa1-2320-4652-b282-ed064a9ec9a9.jpg?1783905295",
+            "large": "https://cards.scryfall.io/large/front/9/c/9c110fa1-2320-4652-b282-ed064a9ec9a9.jpg?1783905295",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/9/c/9c110fa1-2320-4652-b282-ed064a9ec9a9.jpg?1783905295"
+          }
+        }
+      ]
+    },
+    "[\"Idyllic Beachfront\",null,null]": {
+      "id": "c50ec22c-decb-419f-ae52-78ea1706eb11",
+      "name": "Idyllic Beachfront",
+      "manaValue": 0,
+      "colors": [],
+      "colorIdentity": [
+        "U",
+        "W"
+      ],
+      "set": "dmu",
+      "collectorNumber": "249",
+      "scryfallUrl": "https://scryfall.com/card/dmu/249/idyllic-beachfront",
+      "faces": [
+        {
+          "name": "Idyllic Beachfront",
+          "manaCost": "",
+          "typeLine": "Land — Plains Island",
+          "oracleText": "({T}: Add {W} or {U}.)\nThis land enters tapped.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/c/5/c50ec22c-decb-419f-ae52-78ea1706eb11.jpg",
+            "normal": "https://cards.scryfall.io/normal/front/c/5/c50ec22c-decb-419f-ae52-78ea1706eb11.jpg",
+            "large": "https://cards.scryfall.io/large/front/c/5/c50ec22c-decb-419f-ae52-78ea1706eb11.jpg",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/c/5/c50ec22c-decb-419f-ae52-78ea1706eb11.jpg"
+          }
+        }
+      ]
+    },
+    "[\"Thornwood Falls\",null,null]": {
+      "id": "9e57abd9-e864-4047-a3c8-618952071858",
+      "name": "Thornwood Falls",
+      "manaValue": 0,
+      "colors": [],
+      "colorIdentity": [
+        "G",
+        "U"
+      ],
+      "set": "ktk",
+      "collectorNumber": "244",
+      "scryfallUrl": "https://scryfall.com/card/ktk/244/thornwood-falls",
+      "faces": [
+        {
+          "name": "Thornwood Falls",
+          "manaCost": "",
+          "typeLine": "Land",
+          "oracleText": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {G} or {U}.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/9/e/9e57abd9-e864-4047-a3c8-618952071858.jpg",
+            "normal": "https://cards.scryfall.io/normal/front/9/e/9e57abd9-e864-4047-a3c8-618952071858.jpg",
+            "large": "https://cards.scryfall.io/large/front/9/e/9e57abd9-e864-4047-a3c8-618952071858.jpg",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/9/e/9e57abd9-e864-4047-a3c8-618952071858.jpg"
+          }
+        }
+      ]
+    },
+    "[\"Temple of Abandon\",null,null]": {
+      "id": "2f4a85ee-235c-448c-b75b-808a70ed95d2",
+      "name": "Temple of Abandon",
+      "manaValue": 0,
+      "colors": [],
+      "colorIdentity": [
+        "G",
+        "R"
+      ],
+      "set": "mkc",
+      "collectorNumber": "301",
+      "scryfallUrl": "https://scryfall.com/card/mkc/301/temple-of-abandon",
+      "faces": [
+        {
+          "name": "Temple of Abandon",
+          "manaCost": "",
+          "typeLine": "Land",
+          "oracleText": "This land enters tapped.\nWhen this land enters, scry 1.\n{T}: Add {R} or {G}.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/2/f/2f4a85ee-235c-448c-b75b-808a70ed95d2.jpg",
+            "normal": "https://cards.scryfall.io/normal/front/2/f/2f4a85ee-235c-448c-b75b-808a70ed95d2.jpg",
+            "large": "https://cards.scryfall.io/large/front/2/f/2f4a85ee-235c-448c-b75b-808a70ed95d2.jpg",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/2/f/2f4a85ee-235c-448c-b75b-808a70ed95d2.jpg"
+          }
+        }
+      ]
+    },
+    "[\"Oscorp Industries\",null,null]": {
+      "id": "1e609d6e-9e37-45d2-87de-8c76675f7cec",
+      "oracleId": "f432eb6a-f1bf-4ce7-b915-1488dccb4bb9",
+      "name": "Oscorp Industries",
+      "manaValue": 0,
+      "colors": [],
+      "colorIdentity": [
+        "B",
+        "R",
+        "U"
+      ],
+      "set": "spm",
+      "collectorNumber": "182",
+      "scryfallUrl": "https://scryfall.com/card/spm/182/oscorp-industries",
+      "faces": [
+        {
+          "name": "Oscorp Industries",
+          "manaCost": "",
+          "typeLine": "Land",
+          "oracleText": "This land enters tapped.\nWhen this land enters from a graveyard, you lose 2 life.\n{T}: Add {U}, {B}, or {R}.\nMayhem (You may play this card from your graveyard if you discarded it this turn. Timing rules still apply.)",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/1/e/1e609d6e-9e37-45d2-87de-8c76675f7cec.jpg?1783905299",
+            "normal": "https://cards.scryfall.io/normal/front/1/e/1e609d6e-9e37-45d2-87de-8c76675f7cec.jpg?1783905299",
+            "large": "https://cards.scryfall.io/large/front/1/e/1e609d6e-9e37-45d2-87de-8c76675f7cec.jpg?1783905299",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/1/e/1e609d6e-9e37-45d2-87de-8c76675f7cec.jpg?1783905299"
+          }
+        }
+      ]
+    },
+    "[\"Island\",null,null]": {
+      "id": "d59cb0b5-fd4f-4dde-a69f-7ca6aa12b89f",
+      "oracleId": "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+      "name": "Island",
+      "manaValue": 0,
+      "colors": [],
+      "colorIdentity": [
+        "U"
+      ],
+      "set": "spm",
+      "collectorNumber": "190",
+      "scryfallUrl": "https://scryfall.com/card/spm/190/island",
+      "faces": [
+        {
+          "name": "Island",
+          "manaCost": "",
+          "typeLine": "Basic Land — Island",
+          "oracleText": "({T}: Add {U}.)",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/d/5/d59cb0b5-fd4f-4dde-a69f-7ca6aa12b89f.jpg?1783905295",
+            "normal": "https://cards.scryfall.io/normal/front/d/5/d59cb0b5-fd4f-4dde-a69f-7ca6aa12b89f.jpg?1783905295",
+            "large": "https://cards.scryfall.io/large/front/d/5/d59cb0b5-fd4f-4dde-a69f-7ca6aa12b89f.jpg?1783905295",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/d/5/d59cb0b5-fd4f-4dde-a69f-7ca6aa12b89f.jpg?1783905295"
+          }
+        }
+      ]
+    },
+    "[\"Mountain\",null,null]": {
+      "id": "b044630d-50e7-431b-8e91-bd53e967f594",
+      "oracleId": "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+      "name": "Mountain",
+      "manaValue": 0,
+      "colors": [],
+      "colorIdentity": [
+        "R"
+      ],
+      "set": "spm",
+      "collectorNumber": "192",
+      "scryfallUrl": "https://scryfall.com/card/spm/192/mountain",
+      "faces": [
+        {
+          "name": "Mountain",
+          "manaCost": "",
+          "typeLine": "Basic Land — Mountain",
+          "oracleText": "({T}: Add {R}.)",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/b/0/b044630d-50e7-431b-8e91-bd53e967f594.jpg?1783905295",
+            "normal": "https://cards.scryfall.io/normal/front/b/0/b044630d-50e7-431b-8e91-bd53e967f594.jpg?1783905295",
+            "large": "https://cards.scryfall.io/large/front/b/0/b044630d-50e7-431b-8e91-bd53e967f594.jpg?1783905295",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/b/0/b044630d-50e7-431b-8e91-bd53e967f594.jpg?1783905295"
+          }
+        }
+      ]
     }
   }
 }

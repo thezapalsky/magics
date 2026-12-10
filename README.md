@@ -32,6 +32,10 @@ The three-part paper version records the same deck generation, not an upgrade.
 Its independent version is in `decks/sacrifice/VERSION`; root `VERSION` continues
 to track Lathril 0.3.3. Original versus playtest-print ownership is not inventoried.
 
+## Cosmic Spider-Man
+
+[Cosmic Spider-Man](decks/cosmic-spider-man/README.md) records the first Bracket 2 paper playtest list. Its [100-card export](decks/cosmic-spider-man/exports/cosmic-spider-man-0.1.0.txt) is available in the deck viewer at `/decks/cosmic-spider-man/0.1.0/`.
+
 ## Arena practice mirror
 
 The [Lathril Arena crafting plan](decks/lathril/arena-crafting-plan.md) now describes paper `0.3.3` and the saved [Arena 0.3.3 test target](decks/lathril/exports/arena-test-0.3.3.txt). Its only differences are Mind Stone for Sol Ring, The Soul Stone for Commander's Sphere, and Cost of Brilliance as the recorded ownership/wildcard proxy for Risky Research. Both contain Wood Elves; the old Elvish Aberration / Llanowar Tribe difference is gone. The target is not a newly verified client export. [EXP-003](experiments/EXP-003-competitive-brawl-benchmark/README.md) preserves historical Forge results for the older Arena snapshot; those results are not relabelled as 0.3.3 evidence.

@@ -8,7 +8,7 @@ import { CARD_VIEWS, DEFAULT_CARD_VIEW, groupBasicCopies, groupByMana, isCardVie
 
 test('every snapshot is complete, source-preserving and cached', () => {
   const cache = loadCache();
-  assert.equal(families.length, 6);
+  assert.equal(families.length, 7);
   for (const family of families) for (const snapshot of family.versions) {
     const deck = loadDeck(family, snapshot.version, cache);
     assert.equal(deck.total, 100);

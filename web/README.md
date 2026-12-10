@@ -5,7 +5,7 @@ No server, database, login, live collection tracking, simulation UI, or runtime 
 
 ## Spider-Man binder
 
-The home page includes a separate collection link below the six deck tiles, and the
+The home page includes a separate collection link below the seven deck tiles, and the
 header has Decks / Binder navigation. `/collections/spider-man/` opens the proposed
 four-pocket arrangement with both scenes and retains the video-verified layout as a second view.
 The 2026-11-17 video check recorded 60/79 SPM cards, eight owned SPE bonuses,
@@ -63,11 +63,11 @@ excluding the ordered Scene Box and the optional Miles/Punk upgrades. Print Gwen
 
 ## Home shelf
 
-Six separate commander-art tiles form a two-column shelf on desktop: Paper Lathril,
-Paper Sacrifice, Angels, Arena Simulator, Elves and Arena Sacrifice. Each is a direct link
+Seven separate commander-art tiles form a two-column shelf on desktop: Paper Lathril,
+Paper Sacrifice, Angels, Cosmic Spider-Man, Arena Simulator, Elves and Arena Sacrifice. Each is a direct link
 to its default version, with its own format, status and chosen cover printing.
 Narrow screens use a single column. The **All / Paper / Arena** buttons show all
-six decks by default, the three paper decks, or the three Arena decks. Filtering
+seven decks by default, the four paper decks, or the three Arena decks. Filtering
 updates immediately without fetching data or navigating; keyboard users can Tab
 to each button and activate it with Enter/Space. All decks remain visible before
 JavaScript runs and when JavaScript is unavailable.
@@ -154,6 +154,8 @@ All servers bind to loopback; starting a preview does not publish the site.
 | --- | --- | --- |
 | Paper Lathril | 0.3.3 | Canonical paper release |
 | Paper Sacrifice | 3.0.0 | Confirmed built paper deck; same card choices as Arena Sacrifice 3.0 |
+| Angels | 0.1.0 | Supplied Calling All Angels list |
+| Cosmic Spider-Man | 0.1.0 | Bracket 2 paper playtest list |
 | Arena simulator | 0.3.3 | Approved test target, not a verified client export |
 | Elves | 4.1 | Saved user-exported Arena snapshot |
 | Arena Sacrifice | 3.0 | Saved user-exported Arena snapshot |

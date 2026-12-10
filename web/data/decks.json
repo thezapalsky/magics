@@ -39,6 +39,18 @@
     ]
   },
   {
+    "id": "cosmic-spider-man",
+    "title": "Cosmic Spider-Man",
+    "subtitle": "Five-color Spiders",
+    "medium": "Paper",
+    "format": "Commander",
+    "description": "Bracket 2 paper playtest built around Spider creatures and combat.",
+    "defaultVersion": "0.1.0",
+    "versions": [
+      { "version": "0.1.0", "status": "Playtest list", "source": "decks/cosmic-spider-man/exports/cosmic-spider-man-0.1.0.txt", "note": "The selected 100-card paper list with four cards borrowed from Lathril and 39 lands." }
+    ]
+  },
+  {
     "id": "arena-simulator",
     "title": "Lathril simulator",
     "subtitle": "The Arena simulator",
