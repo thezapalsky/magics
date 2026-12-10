@@ -1,13 +1,19 @@
 {
   "schemaVersion": 1,
   "title": "Spider-Man binder",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-10",
   "verifiedAt": "2026-11-17",
   "evidence": {
     "source": "IMG_8150.MOV",
     "kind": "user-supplied binder video",
     "coverage": "26 four-pocket page sides, checked against the agreed fixed layout",
     "limits": "Names, positions and placeholders reviewed visually. Card authenticity, condition and foil finishes are not certified. Observed printing numbers are recorded only where legible; other artwork is reference artwork."
+  },
+  "ownershipConfirmation": {
+    "date": "2026-12-10",
+    "source": "User confirmed all SPM and SPE characters are collected",
+    "scope": "79 SPM and 14 SPE character identities; panorama artwork variants and scene-only extras are outside the completion target.",
+    "limits": "The confirmation establishes ownership by name. Newly acquired printings, foil finishes, and current physical arrangement were not inspected."
   },
   "rules": {
     "mainSet": "SPM",
@@ -90,8 +96,8 @@
       "set": "SPM",
       "collectorNumber": "10",
       "rarity": "Mythic",
-      "status": "missing",
-      "placeholder": "printed",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -101,8 +107,8 @@
       "set": "SPE",
       "collectorNumber": "4",
       "rarity": "Mythic",
-      "status": "missing",
-      "placeholder": "label",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -123,8 +129,8 @@
       "set": "SPE",
       "collectorNumber": "25",
       "rarity": "Rare",
-      "status": "missing",
-      "placeholder": "label",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -145,8 +151,8 @@
       "set": "SPM",
       "collectorNumber": "127",
       "rarity": "Mythic",
-      "status": "missing",
-      "placeholder": "printed",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -156,8 +162,8 @@
       "set": "SPM",
       "collectorNumber": "156",
       "rarity": "Rare",
-      "status": "missing",
-      "placeholder": "printed",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -178,8 +184,8 @@
       "set": "SPM",
       "collectorNumber": "155",
       "rarity": "Rare",
-      "status": "missing",
-      "placeholder": "printed",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -222,8 +228,8 @@
       "set": "SPM",
       "collectorNumber": "78",
       "rarity": "Mythic",
-      "status": "missing",
-      "placeholder": "printed",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -420,8 +426,8 @@
       "set": "SPM",
       "collectorNumber": "142",
       "rarity": "Rare",
-      "status": "missing",
-      "placeholder": "printed",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -464,8 +470,8 @@
       "set": "SPM",
       "collectorNumber": "2",
       "rarity": "Rare",
-      "status": "missing",
-      "placeholder": "printed",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -486,8 +492,8 @@
       "set": "SPM",
       "collectorNumber": "1",
       "rarity": "Mythic",
-      "status": "missing",
-      "placeholder": "printed",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -552,8 +558,8 @@
       "set": "SPM",
       "collectorNumber": "134",
       "rarity": "Rare",
-      "status": "missing",
-      "placeholder": "printed",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -563,8 +569,8 @@
       "set": "SPE",
       "collectorNumber": "3",
       "rarity": "Uncommon",
-      "status": "missing",
-      "placeholder": "label",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -596,8 +602,8 @@
       "set": "SPM",
       "collectorNumber": "81",
       "rarity": "Rare",
-      "status": "missing",
-      "placeholder": "printed",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -651,8 +657,8 @@
       "set": "SPM",
       "collectorNumber": "39",
       "rarity": "Mythic",
-      "status": "missing",
-      "placeholder": "printed",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -662,8 +668,8 @@
       "set": "SPE",
       "collectorNumber": "23",
       "rarity": "Rare",
-      "status": "missing",
-      "placeholder": "label",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -684,8 +690,8 @@
       "set": "SPM",
       "collectorNumber": "157",
       "rarity": "Rare",
-      "status": "missing",
-      "placeholder": "printed",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -706,8 +712,8 @@
       "set": "SPM",
       "collectorNumber": "55",
       "rarity": "Mythic",
-      "status": "missing",
-      "placeholder": "printed",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -739,8 +745,8 @@
       "set": "SPE",
       "collectorNumber": "22",
       "rarity": "Rare",
-      "status": "missing",
-      "placeholder": "label",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -750,8 +756,8 @@
       "set": "SPM",
       "collectorNumber": "125",
       "rarity": "Rare",
-      "status": "missing",
-      "placeholder": "printed",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -794,8 +800,8 @@
       "set": "SPE",
       "collectorNumber": "24",
       "rarity": "Rare",
-      "status": "missing",
-      "placeholder": "label",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -805,8 +811,8 @@
       "set": "SPM",
       "collectorNumber": "35",
       "rarity": "Rare",
-      "status": "missing",
-      "placeholder": "printed",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -838,8 +844,8 @@
       "set": "SPM",
       "collectorNumber": "76",
       "rarity": "Rare",
-      "status": "missing",
-      "placeholder": "printed",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -860,8 +866,8 @@
       "set": "SPM",
       "collectorNumber": "131",
       "rarity": "Rare",
-      "status": "missing",
-      "placeholder": "printed",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -893,8 +899,8 @@
       "set": "SPM",
       "collectorNumber": "167",
       "rarity": "Uncommon",
-      "status": "missing",
-      "placeholder": "printed",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {
@@ -948,8 +954,8 @@
       "set": "SPM",
       "collectorNumber": "59",
       "rarity": "Rare",
-      "status": "missing",
-      "placeholder": "printed",
+      "status": "owned",
+      "placeholder": null,
       "observedCollectorNumber": null
     },
     {

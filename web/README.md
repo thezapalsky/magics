@@ -7,17 +7,19 @@ No server, database, login, live collection tracking, simulation UI, or runtime 
 
 The home page includes a separate collection link below the seven deck tiles, and the
 header has Decks / Binder navigation. `/collections/spider-man/` opens the proposed
-four-pocket arrangement with both scenes and retains the video-verified layout as a second view.
-The 2026-11-17 video check recorded 60/79 SPM cards, eight owned SPE bonuses,
-19 printed SPM proxies and six SPE labels. SPE remains optional; gallery cards and
-duplicate gallery printings do not affect character completion.
+four-pocket display of the completed character collection, using the original
+slot order: **79/79 SPM and 14/14 SPE**, all 93 identities. The user confirmed
+completion on 2026-12-10. The 2026-11-17 video remains the source of the slot order.
+The earlier scene arrangement is selectable under Optional panoramas. Artwork variants,
+scene-only pieces and gallery printings are outside the completed character checklist.
 
-`../collections/spider-man/inventory.json` remains the verified ownership/layout
-source. Character progress and missing-card downloads are derived only from it.
+`../collections/spider-man/inventory.json` records current ownership and the original
+video-verified slot order, with the new confirmation recorded separately. Character
+progress and missing-card downloads are derived only from it.
 Update an acquired card's status to `owned` and placeholder to `null` in that file;
 never remove its identity or mark an order as delivered. Its original Vulture page has three empty pockets.
 
-`../collections/spider-man/scene-layout.json` projects the same collection into 26 full page
+The optional `../collections/spider-man/scene-layout.json` projects the same collection into 26 full page
 sides: MAR gallery on page 1, the ordered six-card scene across facing pages 2-3,
 with Kraven's Last Hunt and Peter Parker's Camera filling its two remaining pockets.
 The nine-card scene runs in artwork order through consecutive pockets on pages 4-6;
@@ -25,22 +27,21 @@ regular Multiversal Passage fills page 6's top right pocket, then the 82 remaini
 characters start with Peter at bottom left on the same page. Eleven characters and Multiversal Passage 0206 move into
 the scenes, so they are not repeated in the following sections. The three new scene-only
 cards plus the existing Passage are outside character counts. There are 104 displayed
-entries, with a card or missing-card placeholder assigned to every pocket. The complete proposed order and two remaining
-scene placeholders are documented in `../collections/spider-man/scene-layout.md`.
+entries, with a card or optional display placeholder assigned to every pocket. The
+original November plan is documented in `../collections/spider-man/scene-layout.md`.
 
-Scene targets are separate from the displayed printing. Miles and Spider-Punk use
-their owned regular copies, with 0200 and 0207 retained as optional scene upgrades.
-`useOwnedPrinting` selects the verified entry's existing metadata; `sceneCollectorNumber`
-preserves the upgrade target without mislabelling the displayed regular artwork.
-Gwen is missing and Web-Warriors ownership is unconfirmed, so those positions retain placeholders;
-the six Scene Box cards stay `ordered` until received. Scene Miles/Gwen use face 1,
-including on first opening the artwork reader. The proposed layout has no physical
-verification claim. Page 1 is a right-hand page, so facing pairs start at 2-3.
+Scene artwork numbers are retained for reference. Miles, Gwen and Spider-Punk use
+their owned character copies; `useOwnedPrinting` selects the inventory printing metadata.
+The four Scene Box character identities are also owned. Web-Warriors and the two
+nonlegendary Scene Box pieces retain their historical availability records outside the
+character target. Scene Miles/Gwen use face 1, including on first opening the artwork
+reader. The user is no longer pursuing panorama variants. The optional layout has no
+new physical verification claim. Page 1 is a right-hand page, so facing pairs start at 2-3.
 
 Filters cover names, display ownership, SPM/SPE characters, scenes and the gallery. Nonmatching cards
 are dimmed in their original pockets, and page numbers stay physical. Card inspection
-reuses the existing artwork reader, including double faces. The complete layout is
-server-rendered; with JavaScript off, cards and downloads remain available.
+reuses the existing artwork reader, including double faces. The character layout is
+server-rendered, with the optional scene plan selectable after hydration.
 
 `data/binder-cards.json` is a separate checked-in artwork/rules cache. Exact observed
 printing numbers are used where legible; otherwise the page explicitly calls artwork a
@@ -57,9 +58,9 @@ must resolve exactly; missing or mismatched identities stop the import. Normal b
 and website browsing never fetch card metadata. Only artwork images are external.
 Missing character lists are `/exports/spider-man-spm.txt` and `/exports/spider-man-spe.txt`;
 they retain double-faced names and use four-digit collector numbers for proxy selection.
-They deliberately do not add already-owned identities or nonlegendary scene pieces.
-`/exports/spider-man-scenes.txt` separately exports the two remaining scene placeholders,
-excluding the ordered Scene Box and the optional Miles/Punk upgrades. Print Gwen on her reverse face.
+Both character lists are empty for the completed collection. The optional
+`/exports/spider-man-scenes.txt` retains just the unconfirmed Web-Warriors display piece
+for the earlier artwork plan. It is outside the character checklist.
 
 ## Home shelf
 

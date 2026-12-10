@@ -1,6 +1,8 @@
-# Spider-Man binder - both scenes, four-pocket plan
+# Spider-Man binder - optional panorama reference
 
-Proposed 18 November 2026. This is a rearrangement plan, not a new physical verification or delivery record. Ownership remains 60/79 SPM plus eight SPE characters. The [verified inventory](inventory.json) and its 26-side layout remain intact; [scene-layout.json](scene-layout.json) holds the proposed placements.
+Originally proposed 18 November 2026. On 10 December the user confirmed the complete 79 SPM and 14 SPE character collection and ended the panorama variant chase. The website defaults to the [character inventory](inventory.json). Its optional [scene-layout.json](scene-layout.json) keeps the planned pocket geometry, uses owned character copies in each position, and retains only Web-Warriors as an unconfirmed optional display placeholder.
+
+The tables and moving instructions below preserve the November proposal and its historical ownership labels. They are a reference for the earlier arrangement, not an outstanding acquisition or rearrangement checklist.
 
 ## Page map
 
@@ -38,14 +40,14 @@ Sources checked 18 November 2026: [Wizards collecting guide](https://magic.wizar
 
 Use the real **Miles Morales** and **Spider-Punk** cards already owned in their designated pockets. Their regular artwork is a reference where the exact physical printing is unverified. Scene **0200** and **0207** remain optional upgrades; they are not proxies to print.
 
-Only two scene positions still need placeholders. [scene-proxies.txt](scene-proxies.txt) provides optional artwork for those positions:
+The November plan used two placeholders, listed below. The current optional [scene reference list](scene-proxies.txt) retains just Web-Warriors:
 
 - SPM **0202** - Gwen Stacy // Ghost-Spider. The character is still missing. A placeholder may show the **Ghost-Spider reverse face**; use a real regular copy if acquired first.
 - SPM **0203** - Web-Warriors. Ownership is unconfirmed. Use an owned regular copy if found; otherwise keep a placeholder. This nonlegendary scene piece stays outside the 79-card checklist.
 
 All six Scene Box pieces are **on order**. Their reserved positions can use temporary labels until delivery. Four are optional legendary creatures; Grasping Tentacles and Pumpkin Bombs are scene-only extras. Do not mark any of the six owned before arrival. When a scene upgrade arrives, replace the regular copy in that same pocket and put the replaced copy into storage.
 
-The [19-card character proxy list](missing.txt) is unchanged and serves a different purpose. It does not include artwork upgrades or nonlegendary scene pieces.
+The November 19-card character proxy list was separate from the artwork plan. The current [character missing list](missing.txt) is empty.
 
 ## Complete pocket order
 
@@ -80,7 +82,7 @@ Read each row top left, top right, bottom left, bottom right. **Regular copy** u
 | 25 (right) | Shocker, Unshakable (SPM 0089) - owned - character 86 | Shriek, Treblemaker (SPM 0144) - owned - character 87 | Spider-Slayer, Hatred Honed (SPM 0175) - owned - character 88 | The Spot, Living Portal (SPM 0231) - owned - character 89 |
 | 26 (left) | Stegron the Dinosaur Man (SPM 0095) - owned - character 90 | Swarm, Being of Bees (SPM 0069) - owned - character 91 | Tombstone, Career Criminal (SPM 0070) - owned - character 92 | Vulture, Scheming Scavenger (SPM 0158) - owned - character 93 |
 
-## Moving the physical cards once
+## Original moving instructions (historical)
 
 1. Keep the four MAR cards on page 1. Take the other Spider-Man cards out in the current order and keep their character numbers with the piles.
 2. Set aside the five owned scene printings, the owned regular Miles and Spider-Punk, and placeholders for Gwen/Web-Warriors. Fill pages 2-6 exactly as mapped; the large scene continues in artwork order through consecutive pockets.

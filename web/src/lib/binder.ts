@@ -148,10 +148,10 @@ export function validateBinderSceneLayout(plan: BinderScenePlan, verified: Binde
   }
 }
 
-export function missingBinderText(set: 'SPM' | 'SPE'): string {
-  const inventory = readBinderInventory();
-  return inventory.entries.filter(card => card.set === set && card.status === 'missing')
-    .map(card => `1 ${card.name} (${card.set}) ${card.collectorNumber.padStart(4, '0')}`).join('\n') + '\n';
+export function missingBinderText(set: 'SPM' | 'SPE', inventory = readBinderInventory()): string {
+  const lines = inventory.entries.filter(card => card.set === set && card.status === 'missing')
+    .map(card => `1 ${card.name} (${card.set}) ${card.collectorNumber.padStart(4, '0')}`);
+  return lines.length ? lines.join('\n') + '\n' : '';
 }
 
 export function sceneProxyText(): string {
