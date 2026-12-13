@@ -3,6 +3,7 @@
   import CardImage from './CardImage.svelte';
   import CardBrowser from './CardBrowser.svelte';
   import Mana from './Mana.svelte';
+  import OpeningHand from './OpeningHand.svelte';
   import { CARD_VIEWS, CARD_VIEW_STORAGE_KEY, DEFAULT_CARD_VIEW, cardTypes, groupByMana, isCardView, selectCards, type CardView } from '../lib/card-utils.ts';
   import { canWarmImages, ImagePreloader, readerImageUrls } from '../lib/image-preload.ts';
   import { nextColumnScroll, observeStackScroll, stackScrollState, type StackScrollState } from '../lib/stack-scroll.ts';
@@ -100,6 +101,7 @@
     <p class="commander-name">{deck.commander.name}</p>
     <div class="deck-facts"><span><strong>{deck.total}</strong> cards</span><span><strong>{deck.landCount}</strong> lands</span><span class="status"><i></i>{deck.snapshot.status}</span></div>
     <p class="snapshot-note">{deck.snapshot.note}</p>
+    <OpeningHand mainDeck={deck.cards} />
   </div>
   <button class="commander-preview" aria-label={`Inspect commander: ${deck.commander.name}`} onpointerenter={() => warmCard(deck.commander)} onfocus={() => warmCard(deck.commander)} onclick={(event) => inspect(deck.commander, event)}>
     <span class="commander-halo" aria-hidden="true"></span>
