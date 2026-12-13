@@ -1,7 +1,7 @@
 # Magics deck and binder viewer
 
 A static, read-only Astro + Svelte viewer for the decklists and Spider-Man binder in this repository.
-No server, database, login, live collection tracking, simulation UI, or runtime card-data API is needed.
+The viewer uses a static build with local filtering and opening-hand draws.
 
 ## Spider-Man binder
 
@@ -109,6 +109,14 @@ The preference key is now `magics-card-view-v2`: old choices start on stacks onc
 then any new explicit choice persists. Missing/unsupported values use stacks.
 The reader follows the current search/filter/order and shows grouped basics once.
 Rules remain available to screen readers, without duplicating printed text visually.
+
+### Draw Hand
+
+**Draw Hand** opens a seven-card sample from the selected version's main deck. Each
+draw respects the listed quantities and samples without replacement. For a short
+deck it shows all available cards. The hand is independent of the displayed card
+filters. **Draw again** takes a fresh sample, and Escape closes the dialog and
+returns focus to Draw Hand.
 
 ### Image warm-up
 

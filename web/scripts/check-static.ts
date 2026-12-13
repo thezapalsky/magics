@@ -34,6 +34,7 @@ for (const family of families) {
     assert.equal((html.match(/class="stack-card(?:\s|")/g) ?? []).length, deck.cards.length);
     assert.equal((html.match(/class="commander-preview(?:\s|")/g) ?? []).length, 1);
     assert.ok(html.includes('Card layout'));
+    assert.ok(html.includes('aria-controls="opening-hand">Draw Hand</button>'));
     const controls = html.slice(html.indexOf('aria-label="Card layout"'), html.indexOf('aria-label="Card layout"') + 900);
     assert.ok(controls.includes('aria-pressed="true"'));
     const positions = CARD_VIEWS.map(view => controls.indexOf(`>${view.label}</button>`));

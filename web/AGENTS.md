@@ -10,7 +10,7 @@ The root AGENTS.md applies. This directory is a read-only presentation layer, no
 - Use pinned Node/pnpm and the lockfile. Run package commands with `web/` as the working directory.
 - Keep builds network-independent. Refresh the checked-in card cache only explicitly.
 - Preserve digital `A-` identities and all faces. New overrides require primary-source provenance.
-- Keep controls restrained and artwork-led. No results dashboard, comparisons, editing, or draw testing in v1.
+- Keep controls restrained and artwork-led. Draw Hand samples opening hands from the selected deck version. Keep results dashboards, comparisons, and deck editing out of the viewer.
 - Use factual copy. Keep the grid, mana stacks, simple text list and artwork-only reader; do not repeat printed rules visually.
 - Keep each deck as a separate link in the two-column desktop shelf, one column on mobile. The home All / Paper / Arena buttons filter the existing links; Paper is the default. An explicit filter in the URL takes precedence. Do not combine covers or add a hover chooser unless requested again.
 - Default to Mana stacks; selector order is Mana stacks, Card browser, Grid, List. Lands/no-cost cards trail the mana columns.
