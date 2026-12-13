@@ -51,6 +51,18 @@
     ]
   },
   {
+    "id": "norman-villains",
+    "title": "Norman Osborn Villains",
+    "subtitle": "Green Goblin",
+    "medium": "Paper",
+    "format": "Commander",
+    "description": "Bracket 2 paper playtest built around Villains, discard, and mayhem.",
+    "defaultVersion": "0.1.0",
+    "versions": [
+      { "version": "0.1.0", "status": "Playtest list", "source": "decks/norman-villains/exports/norman-villains-0.1.0.txt", "note": "Norman Osborn // Green Goblin leads 99 cards, including 39 lands." }
+    ]
+  },
+  {
     "id": "arena-simulator",
     "title": "Lathril simulator",
     "subtitle": "The Arena simulator",
