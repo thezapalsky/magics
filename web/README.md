@@ -65,13 +65,15 @@ for the earlier artwork plan. It is outside the character checklist.
 ## Home shelf
 
 Eight separate commander-art tiles form a two-column shelf on desktop: Paper Lathril,
-Paper Sacrifice, Angels, Cosmic Spider-Man, Norman Osborn Villains, Arena Simulator, Elves and Arena Sacrifice. Each is a direct link
+Paper Sacrifice, Cosmic Spider-Man, Norman Osborn Villains, Angels, Arena Simulator, Elves and Arena Sacrifice. Each is a direct link
 to its default version, with its own format, status and chosen cover printing.
-Narrow screens use a single column. The **All / Paper / Arena** buttons show all
-eight decks by default, the five paper decks, or the three Arena decks. Filtering
-updates immediately without fetching data or navigating; keyboard users can Tab
-to each button and activate it with Enter/Space. All decks remain visible before
-JavaScript runs and when JavaScript is unavailable.
+Narrow screens use a single column. The home page defaults to the five **Paper**
+decks, with Angels last. The **All / Paper / Arena** buttons filter the shelf
+without a page reload. They save the choice in the URL as `?filter=all`,
+`?filter=paper`, or `?filter=arena`. Reloading or opening a shared URL keeps its
+explicit selection. Back and Forward restore the previous filter. Keyboard
+users can Tab to each button and activate it with Enter or Space. Without
+JavaScript, all eight deck links remain available.
 There is no combined Lathril tile, hover comparison or format chooser; both Lathril
 destinations remain equally visible. Arena is still a test target, not a verified
 client export. Older versions remain inside the individual deck pages.

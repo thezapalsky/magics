@@ -10,19 +10,26 @@ const decks = families.map(family => {
   const deck = loadDeck(family, family.defaultVersion, cache);
   return { ...deck, cover: loadCover(deck, cache) };
 });
+const paperCount = decks.filter(deck => deck.family.medium === 'Paper').length;
 ---
 <Layout>
+  <noscript>
+    <style is:inline>
+      .deck-shelf a.deck-cover[hidden] { display: block; }
+      .deck-filters, #deck-filter-status { display: none; }
+    </style>
+  </noscript>
   <section class="home-intro">
     <h1>My decks<span class="title-period">.</span></h1>
     <div class="deck-filters" role="group" aria-label="Deck platform">
-      <button type="button" data-deck-filter="all" aria-pressed="true" disabled>All</button>
-      <button type="button" data-deck-filter="paper" aria-pressed="false" disabled>Paper</button>
+      <button type="button" data-deck-filter="all" aria-pressed="false" disabled>All</button>
+      <button type="button" data-deck-filter="paper" aria-pressed="true" disabled>Paper</button>
       <button type="button" data-deck-filter="arena" aria-pressed="false" disabled>Arena</button>
     </div>
   </section>
-  <p class="sr-only" id="deck-filter-status" role="status" aria-live="polite">Showing all {decks.length} decks.</p>
+  <p class="sr-only" id="deck-filter-status" role="status" aria-live="polite">Showing {paperCount} paper decks.</p>
   <section class="deck-shelf" aria-label="The decks">
-    {decks.map((deck, index) => <DeckCover deck={deck} eager={index < 2} />)}
+    {decks.map((deck, index) => <DeckCover deck={deck} eager={index < 2} hidden={deck.family.medium === 'Arena'} />)}
   </section>
   <p class="shelf-note"><span aria-hidden="true">◇</span> Saved lists, not live collections. Older versions are inside each deck.</p>
   <section class="collection-shelf" aria-labelledby="collection-title">
@@ -41,7 +48,6 @@ const decks = families.map(family => {
   const platforms = new Set(['all', 'paper', 'arena']);
 
   function filterDecks(platform: string) {
-    if (!platforms.has(platform)) return;
     let visible = 0;
     for (const cover of covers) {
       cover.hidden = platform !== 'all' && cover.dataset.deckMedium !== platform;
@@ -51,8 +57,22 @@ const decks = families.map(family => {
     if (status) status.textContent = `Showing ${visible} ${platform === 'all' ? '' : `${platform} `}decks.`;
   }
 
+  function applyUrlFilter() {
+    const platform = new URLSearchParams(window.location.search).get('filter');
+    filterDecks(platform && platforms.has(platform) ? platform : 'paper');
+  }
+
+  applyUrlFilter();
+  window.addEventListener('popstate', applyUrlFilter);
   for (const button of buttons) {
-    button.addEventListener('click', () => filterDecks(button.dataset.deckFilter ?? 'all'));
+    const platform = button.dataset.deckFilter;
+    if (!platform || !platforms.has(platform)) continue;
+    button.addEventListener('click', () => {
+      const url = new URL(window.location.href);
+      url.searchParams.set('filter', platform);
+      if (url.href !== window.location.href) window.history.pushState(null, '', url);
+      filterDecks(platform);
+    });
     button.disabled = false;
   }
 </script>

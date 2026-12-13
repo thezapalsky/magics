@@ -7,13 +7,23 @@ import { loadBinder, missingBinderText, sceneProxyText } from '../src/lib/binder
 
 const cache = loadCache();
 const home = readFileSync(resolve('dist/index.html'), 'utf8');
-assert.equal((home.match(/class="deck-cover(?:\s|")/g) ?? []).length, families.length);
+const coverTags = home.match(/<a[^>]*class="deck-cover(?:\s|")[^>]*>/g) ?? [];
+assert.equal(coverTags.length, families.length);
+const paperTags = coverTags.filter(tag => tag.includes('data-deck-medium="paper"'));
+assert.equal(paperTags.length, families.filter(family => family.medium === 'Paper').length);
+assert.ok(paperTags.at(-1)?.includes('href="/decks/angels/'));
+for (const tag of coverTags) {
+  assert.equal(/\shidden(?:\s|=|>)/.test(tag), tag.includes('data-deck-medium="arena"'));
+}
 assert.ok(!home.includes('data-deck-choice'));
 assert.ok(!home.includes('data-deck-pair'));
 assert.ok(!home.includes('shared cards'));
 assert.ok(!home.includes('Paper to Arena substitutions'));
 assert.ok(home.includes('aria-label="Deck platform"'));
-for (const platform of ['all', 'paper', 'arena']) assert.ok(home.includes(`data-deck-filter="${platform}"`));
+for (const platform of ['all', 'paper', 'arena']) {
+  const filterTag = home.match(new RegExp(`<button[^>]*data-deck-filter="${platform}"[^>]*>`))?.[0];
+  assert.ok(filterTag?.includes(`aria-pressed="${platform === 'paper'}"`), `Incorrect initial filter state: ${platform}`);
+}
 for (const family of families) {
   assert.ok(home.includes(`/decks/${family.id}/${family.defaultVersion}/`));
   assert.ok(home.includes(`data-deck-medium="${family.medium.toLowerCase()}"`));

@@ -3,10 +3,11 @@ import type { CardMetadata, LoadedDeck } from '../lib/types.ts';
 interface Props {
   deck: LoadedDeck & { cover: CardMetadata };
   eager?: boolean;
+  hidden?: boolean;
 }
-const { deck, eager = false } = Astro.props;
+const { deck, eager = false, hidden = false } = Astro.props;
 ---
-<a class:list={['deck-cover', deck.family.id]} data-deck-medium={deck.family.medium.toLowerCase()} href={`/decks/${deck.family.id}/${deck.snapshot.version}/`} aria-label={`View ${deck.family.subtitle}, version ${deck.snapshot.version}`}>
+<a class:list={['deck-cover', deck.family.id]} data-deck-medium={deck.family.medium.toLowerCase()} hidden={hidden} href={`/decks/${deck.family.id}/${deck.snapshot.version}/`} aria-label={`View ${deck.family.subtitle}, version ${deck.snapshot.version}`}>
   <div class="cover-art">
     {deck.cover.faces[0].images?.artCrop && <img src={deck.cover.faces[0].images.artCrop} alt="" width="626" height="457" loading={eager ? 'eager' : 'lazy'} decoding="async" />}
   </div>
