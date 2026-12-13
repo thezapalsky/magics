@@ -8,7 +8,7 @@ import { CARD_VIEWS, DEFAULT_CARD_VIEW, groupBasicCopies, groupByMana, isCardVie
 
 test('every snapshot is complete, source-preserving and cached', () => {
   const cache = loadCache();
-  assert.equal(families.length, 7);
+  assert.equal(families.length, 8);
   for (const family of families) for (const snapshot of family.versions) {
     const deck = loadDeck(family, snapshot.version, cache);
     assert.equal(deck.total, 100);
@@ -34,6 +34,23 @@ test('Angels preserves the supplied Calling All Angels list with Giada and 32 Pl
   const signature = [source.commander.name, ...source.entries.map(card => `${card.quantity} ${card.name}`).sort()];
   assert.equal(createHash('sha256').update(JSON.stringify(signature)).digest('hex'),
     '1d0473d269d03da144de55970259bee5993c2e4d83bb3d7025f070f9d0445d8d');
+});
+
+test('Norman Osborn Villains preserves the approved paper snapshot and basic lands', () => {
+  const family = families.find(family => family.id === 'norman-villains')!;
+  const deck = loadDeck(family, '0.1.0');
+  const source = parseDeck(deck.exportText);
+  assert.equal(deck.commander.name, 'Norman Osborn // Green Goblin');
+  assert.deepEqual([...deck.commander.metadata.colorIdentity].sort(), ['B', 'R', 'U']);
+  assert.equal(deck.commander.metadata.faces.length, 2);
+  assert.equal(deck.total, 100);
+  assert.equal(deck.landCount, 39);
+  assert.deepEqual(source.entries.filter(card => card.quantity > 1).map(card => [card.name, card.quantity]), [
+    ['Island', 12], ['Swamp', 9], ['Mountain', 8],
+  ]);
+  const signature = [source.commander.name, ...source.entries.map(card => `${card.quantity} ${card.name}`).sort()];
+  assert.equal(createHash('sha256').update(JSON.stringify(signature)).digest('hex'),
+    '5a2eaf91b02d7dc322553c7de85989e69ecc269e7e75b87f005087b8b76ac102');
 });
 
 test('paper cover uses the selected FDN 349 printing without changing any deck or export', () => {

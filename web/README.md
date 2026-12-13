@@ -5,7 +5,7 @@ No server, database, login, live collection tracking, simulation UI, or runtime 
 
 ## Spider-Man binder
 
-The home page includes a separate collection link below the seven deck tiles, and the
+The home page includes a separate collection link below the eight deck tiles, and the
 header has Decks / Binder navigation. `/collections/spider-man/` opens the proposed
 four-pocket display of the completed character collection, using the original
 slot order: **79/79 SPM and 14/14 SPE**, all 93 identities. The user confirmed
@@ -64,14 +64,16 @@ for the earlier artwork plan. It is outside the character checklist.
 
 ## Home shelf
 
-Seven separate commander-art tiles form a two-column shelf on desktop: Paper Lathril,
-Paper Sacrifice, Angels, Cosmic Spider-Man, Arena Simulator, Elves and Arena Sacrifice. Each is a direct link
+Eight separate commander-art tiles form a two-column shelf on desktop: Paper Lathril,
+Paper Sacrifice, Cosmic Spider-Man, Norman Osborn Villains, Angels, Arena Simulator, Elves and Arena Sacrifice. Each is a direct link
 to its default version, with its own format, status and chosen cover printing.
-Narrow screens use a single column. The **All / Paper / Arena** buttons show all
-seven decks by default, the four paper decks, or the three Arena decks. Filtering
-updates immediately without fetching data or navigating; keyboard users can Tab
-to each button and activate it with Enter/Space. All decks remain visible before
-JavaScript runs and when JavaScript is unavailable.
+Narrow screens use a single column. The home page defaults to the five **Paper**
+decks, with Angels last. The **All / Paper / Arena** buttons filter the shelf
+without a page reload. They save the choice in the URL as `?filter=all`,
+`?filter=paper`, or `?filter=arena`. Reloading or opening a shared URL keeps its
+explicit selection. Back and Forward restore the previous filter. Keyboard
+users can Tab to each button and activate it with Enter or Space. Without
+JavaScript, all eight deck links remain available.
 There is no combined Lathril tile, hover comparison or format chooser; both Lathril
 destinations remain equally visible. Arena is still a test target, not a verified
 client export. Older versions remain inside the individual deck pages.
@@ -157,6 +159,7 @@ All servers bind to loopback; starting a preview does not publish the site.
 | Paper Sacrifice | 3.0.0 | Confirmed built paper deck; same card choices as Arena Sacrifice 3.0 |
 | Angels | 0.1.0 | Supplied Calling All Angels list |
 | Cosmic Spider-Man | 0.1.0 | Bracket 2 paper playtest list |
+| Norman Osborn Villains | 0.1.0 | Bracket 2 paper Villains playtest list |
 | Arena simulator | 0.3.3 | Approved test target, not a verified client export |
 | Elves | 4.1 | Saved user-exported Arena snapshot |
 | Arena Sacrifice | 3.0 | Saved user-exported Arena snapshot |

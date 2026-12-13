@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-19T08:39:51.783464+00:00",
+  "updatedAt": "2026-12-13T10:02:09.527Z",
   "cards": {
     "[\"Abomination of Llanowar\",\"cmr\",\"265\"]": {
       "id": "567dbc64-4d59-4bab-a551-08fc66c085fa",
@@ -12458,6 +12458,2095 @@
             "normal": "https://cards.scryfall.io/normal/front/b/0/b044630d-50e7-431b-8e91-bd53e967f594.jpg?1783905295",
             "large": "https://cards.scryfall.io/large/front/b/0/b044630d-50e7-431b-8e91-bd53e967f594.jpg?1783905295",
             "artCrop": "https://cards.scryfall.io/art_crop/front/b/0/b044630d-50e7-431b-8e91-bd53e967f594.jpg?1783905295"
+          }
+        }
+      ]
+    },
+    "[\"Abrade\",null,null]": {
+      "id": "847b4081-25c9-4a9a-a2f3-d5fdadbfe81b",
+      "oracleId": "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+      "name": "Abrade",
+      "manaValue": 2,
+      "colors": [
+        "R"
+      ],
+      "colorIdentity": [
+        "R"
+      ],
+      "set": "trc",
+      "collectorNumber": "449",
+      "scryfallUrl": "https://scryfall.com/card/trc/449/abrade",
+      "faces": [
+        {
+          "name": "Abrade",
+          "manaCost": "{1}{R}",
+          "typeLine": "Instant",
+          "oracleText": "Choose one —\n• Abrade deals 3 damage to target creature.\n• Destroy target artifact.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/8/4/847b4081-25c9-4a9a-a2f3-d5fdadbfe81b.jpg?1793111894",
+            "normal": "https://cards.scryfall.io/normal/front/8/4/847b4081-25c9-4a9a-a2f3-d5fdadbfe81b.jpg?1793111894",
+            "large": "https://cards.scryfall.io/large/front/8/4/847b4081-25c9-4a9a-a2f3-d5fdadbfe81b.jpg?1793111894",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/8/4/847b4081-25c9-4a9a-a2f3-d5fdadbfe81b.jpg?1793111894"
+          }
+        }
+      ]
+    },
+    "[\"Alchemax Slayer-Bots\",null,null]": {
+      "id": "0c28edfe-8b30-41b6-889b-c42d5eca778b",
+      "oracleId": "cdc7356c-9621-4420-9fda-c8b91df0ec7c",
+      "name": "Alchemax Slayer-Bots",
+      "manaValue": 3,
+      "colors": [
+        "U"
+      ],
+      "colorIdentity": [
+        "U"
+      ],
+      "set": "spe",
+      "collectorNumber": "5",
+      "scryfallUrl": "https://scryfall.com/card/spe/5/alchemax-slayer-bots",
+      "faces": [
+        {
+          "name": "Alchemax Slayer-Bots",
+          "manaCost": "{2}{U}",
+          "typeLine": "Artifact Creature — Robot Villain",
+          "oracleText": "When this creature enters, tap target creature an opponent controls and put a stun counter on it. (If a permanent with a stun counter would become untapped, remove one from it instead.)",
+          "power": "2",
+          "toughness": "2",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/0/c/0c28edfe-8b30-41b6-889b-c42d5eca778b.jpg?1783905374",
+            "normal": "https://cards.scryfall.io/normal/front/0/c/0c28edfe-8b30-41b6-889b-c42d5eca778b.jpg?1783905374",
+            "large": "https://cards.scryfall.io/large/front/0/c/0c28edfe-8b30-41b6-889b-c42d5eca778b.jpg?1783905374",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/0/c/0c28edfe-8b30-41b6-889b-c42d5eca778b.jpg?1783905374"
+          }
+        }
+      ]
+    },
+    "[\"Beetle, Legacy Criminal\",null,null]": {
+      "id": "a194f930-c99f-4915-8a62-e20ab2b4ad1f",
+      "oracleId": "87972de1-c1d7-408e-8d56-995590f639b8",
+      "name": "Beetle, Legacy Criminal",
+      "manaValue": 4,
+      "colors": [
+        "U"
+      ],
+      "colorIdentity": [
+        "U"
+      ],
+      "set": "spm",
+      "collectorNumber": "26",
+      "scryfallUrl": "https://scryfall.com/card/spm/26/beetle-legacy-criminal",
+      "faces": [
+        {
+          "name": "Beetle, Legacy Criminal",
+          "manaCost": "{3}{U}",
+          "typeLine": "Legendary Creature — Human Rogue Villain",
+          "oracleText": "Flying\n{1}{U}, Exile this card from your graveyard: Put a +1/+1 counter on target creature. It gains flying until end of turn. Activate only as a sorcery.",
+          "power": "3",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/a/1/a194f930-c99f-4915-8a62-e20ab2b4ad1f.jpg?1783905356",
+            "normal": "https://cards.scryfall.io/normal/front/a/1/a194f930-c99f-4915-8a62-e20ab2b4ad1f.jpg?1783905356",
+            "large": "https://cards.scryfall.io/large/front/a/1/a194f930-c99f-4915-8a62-e20ab2b4ad1f.jpg?1783905356",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/a/1/a194f930-c99f-4915-8a62-e20ab2b4ad1f.jpg?1783905356"
+          }
+        }
+      ]
+    },
+    "[\"Black Cat, Cunning Thief\",null,null]": {
+      "id": "0ed36ada-22c8-4e40-86c5-c116a0bee1c2",
+      "oracleId": "f5cdb413-2b72-4dc6-b93d-2532ac2ae568",
+      "name": "Black Cat, Cunning Thief",
+      "manaValue": 5,
+      "colors": [
+        "B"
+      ],
+      "colorIdentity": [
+        "B"
+      ],
+      "set": "spm",
+      "collectorNumber": "52",
+      "scryfallUrl": "https://scryfall.com/card/spm/52/black-cat-cunning-thief",
+      "faces": [
+        {
+          "name": "Black Cat, Cunning Thief",
+          "manaCost": "{3}{B}{B}",
+          "typeLine": "Legendary Creature — Human Rogue Villain",
+          "oracleText": "When Black Cat enters, look at the top nine cards of target opponent's library, exile two of them face down, then put the rest on the bottom of their library in a random order. You may play the exiled cards for as long as they remain exiled. Mana of any type can be spent to cast spells this way.",
+          "power": "2",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/0/e/0ed36ada-22c8-4e40-86c5-c116a0bee1c2.jpg?1783905347",
+            "normal": "https://cards.scryfall.io/normal/front/0/e/0ed36ada-22c8-4e40-86c5-c116a0bee1c2.jpg?1783905347",
+            "large": "https://cards.scryfall.io/large/front/0/e/0ed36ada-22c8-4e40-86c5-c116a0bee1c2.jpg?1783905347",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/0/e/0ed36ada-22c8-4e40-86c5-c116a0bee1c2.jpg?1783905347"
+          }
+        }
+      ]
+    },
+    "[\"Bloodfell Caves\",null,null]": {
+      "id": "1dde3c68-6f29-4c00-b668-c25ac9e3e13b",
+      "oracleId": "64e29bfc-9313-4e8c-808c-bc27f6b018a6",
+      "name": "Bloodfell Caves",
+      "manaValue": 0,
+      "colors": [],
+      "colorIdentity": [
+        "B",
+        "R"
+      ],
+      "set": "tdm",
+      "collectorNumber": "250",
+      "scryfallUrl": "https://scryfall.com/card/tdm/250/bloodfell-caves",
+      "faces": [
+        {
+          "name": "Bloodfell Caves",
+          "manaCost": "",
+          "typeLine": "Land",
+          "oracleText": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {B} or {R}.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/1/d/1dde3c68-6f29-4c00-b668-c25ac9e3e13b.jpg?1783907281",
+            "normal": "https://cards.scryfall.io/normal/front/1/d/1dde3c68-6f29-4c00-b668-c25ac9e3e13b.jpg?1783907281",
+            "large": "https://cards.scryfall.io/large/front/1/d/1dde3c68-6f29-4c00-b668-c25ac9e3e13b.jpg?1783907281",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/1/d/1dde3c68-6f29-4c00-b668-c25ac9e3e13b.jpg?1783907281"
+          }
+        }
+      ]
+    },
+    "[\"Carnage, Crimson Chaos\",null,null]": {
+      "id": "930befba-6068-493e-baa2-e9371cd99e93",
+      "oracleId": "c0efafc6-8ffb-4908-ae64-3f391722370a",
+      "name": "Carnage, Crimson Chaos",
+      "manaValue": 4,
+      "colors": [
+        "B",
+        "R"
+      ],
+      "colorIdentity": [
+        "B",
+        "R"
+      ],
+      "set": "spm",
+      "collectorNumber": "125",
+      "scryfallUrl": "https://scryfall.com/card/spm/125/carnage-crimson-chaos",
+      "faces": [
+        {
+          "name": "Carnage, Crimson Chaos",
+          "manaCost": "{2}{B}{R}",
+          "typeLine": "Legendary Creature — Symbiote Villain",
+          "oracleText": "Trample\nWhen Carnage enters, return target creature card with mana value 3 or less from your graveyard to the battlefield. It gains \"This creature attacks each combat if able\" and \"When this creature deals combat damage to a player, sacrifice it.\"\nMayhem {B}{R}",
+          "power": "4",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/9/3/930befba-6068-493e-baa2-e9371cd99e93.jpg?1783905319",
+            "normal": "https://cards.scryfall.io/normal/front/9/3/930befba-6068-493e-baa2-e9371cd99e93.jpg?1783905319",
+            "large": "https://cards.scryfall.io/large/front/9/3/930befba-6068-493e-baa2-e9371cd99e93.jpg?1783905319",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/9/3/930befba-6068-493e-baa2-e9371cd99e93.jpg?1783905319"
+          }
+        }
+      ]
+    },
+    "[\"Chameleon, Master of Disguise\",null,null]": {
+      "id": "dcc50ba7-c4be-4c20-a1fc-466194aab7c2",
+      "oracleId": "1ce239f2-79ad-4a30-8e8f-f985045f78dc",
+      "name": "Chameleon, Master of Disguise",
+      "manaValue": 4,
+      "colors": [
+        "U"
+      ],
+      "colorIdentity": [
+        "U"
+      ],
+      "set": "msc",
+      "collectorNumber": "148",
+      "scryfallUrl": "https://scryfall.com/card/msc/148/chameleon-master-of-disguise",
+      "faces": [
+        {
+          "name": "Chameleon, Master of Disguise",
+          "manaCost": "{3}{U}",
+          "typeLine": "Legendary Creature — Human Shapeshifter Villain",
+          "oracleText": "You may have Chameleon enter as a copy of a creature you control, except his name is Chameleon, Master of Disguise.\nMayhem {2}{U} (You may cast this card from your graveyard for {2}{U} if you discarded it this turn. Timing rules still apply.)",
+          "power": "2",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/d/c/dcc50ba7-c4be-4c20-a1fc-466194aab7c2.jpg?1783903241",
+            "normal": "https://cards.scryfall.io/normal/front/d/c/dcc50ba7-c4be-4c20-a1fc-466194aab7c2.jpg?1783903241",
+            "large": "https://cards.scryfall.io/large/front/d/c/dcc50ba7-c4be-4c20-a1fc-466194aab7c2.jpg?1783903241",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/d/c/dcc50ba7-c4be-4c20-a1fc-466194aab7c2.jpg?1783903241"
+          }
+        }
+      ]
+    },
+    "[\"Common Crook\",null,null]": {
+      "id": "79f4fd9c-8ec1-4ccd-95aa-12f169032e1b",
+      "oracleId": "ebcbfdba-34c7-40eb-91a9-d306ff5ae8b9",
+      "name": "Common Crook",
+      "manaValue": 2,
+      "colors": [
+        "B"
+      ],
+      "colorIdentity": [
+        "B"
+      ],
+      "set": "msc",
+      "collectorNumber": "792",
+      "scryfallUrl": "https://scryfall.com/card/msc/792/common-crook",
+      "faces": [
+        {
+          "name": "Common Crook",
+          "manaCost": "{1}{B}",
+          "typeLine": "Creature — Human Rogue Villain",
+          "oracleText": "When this creature dies, create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+          "power": "2",
+          "toughness": "2",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/7/9/79f4fd9c-8ec1-4ccd-95aa-12f169032e1b.jpg?1783903014",
+            "normal": "https://cards.scryfall.io/normal/front/7/9/79f4fd9c-8ec1-4ccd-95aa-12f169032e1b.jpg?1783903014",
+            "large": "https://cards.scryfall.io/large/front/7/9/79f4fd9c-8ec1-4ccd-95aa-12f169032e1b.jpg?1783903014",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/7/9/79f4fd9c-8ec1-4ccd-95aa-12f169032e1b.jpg?1783903014"
+          }
+        }
+      ]
+    },
+    "[\"Demand Answers\",null,null]": {
+      "id": "eca092fc-7c67-4a73-989e-5297bbaaea76",
+      "oracleId": "c11e84a1-dbda-429b-8cd6-fd0deaefc689",
+      "name": "Demand Answers",
+      "manaValue": 2,
+      "colors": [
+        "R"
+      ],
+      "colorIdentity": [
+        "R"
+      ],
+      "set": "mkm",
+      "collectorNumber": "122",
+      "scryfallUrl": "https://scryfall.com/card/mkm/122/demand-answers",
+      "faces": [
+        {
+          "name": "Demand Answers",
+          "manaCost": "{1}{R}",
+          "typeLine": "Instant",
+          "oracleText": "As an additional cost to cast this spell, sacrifice an artifact or discard a card.\nDraw two cards.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/e/c/eca092fc-7c67-4a73-989e-5297bbaaea76.jpg?1783912883",
+            "normal": "https://cards.scryfall.io/normal/front/e/c/eca092fc-7c67-4a73-989e-5297bbaaea76.jpg?1783912883",
+            "large": "https://cards.scryfall.io/large/front/e/c/eca092fc-7c67-4a73-989e-5297bbaaea76.jpg?1783912883",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/e/c/eca092fc-7c67-4a73-989e-5297bbaaea76.jpg?1783912883"
+          }
+        }
+      ]
+    },
+    "[\"Dismal Backwater\",null,null]": {
+      "id": "082b52c9-c46e-44d3-b723-546ba528e07b",
+      "oracleId": "865a2194-fca0-446e-aae3-ca475cd66e00",
+      "name": "Dismal Backwater",
+      "manaValue": 0,
+      "colors": [],
+      "colorIdentity": [
+        "B",
+        "U"
+      ],
+      "set": "tdm",
+      "collectorNumber": "254",
+      "scryfallUrl": "https://scryfall.com/card/tdm/254/dismal-backwater",
+      "faces": [
+        {
+          "name": "Dismal Backwater",
+          "manaCost": "",
+          "typeLine": "Land",
+          "oracleText": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {U} or {B}.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/0/8/082b52c9-c46e-44d3-b723-546ba528e07b.jpg?1783907280",
+            "normal": "https://cards.scryfall.io/normal/front/0/8/082b52c9-c46e-44d3-b723-546ba528e07b.jpg?1783907280",
+            "large": "https://cards.scryfall.io/large/front/0/8/082b52c9-c46e-44d3-b723-546ba528e07b.jpg?1783907280",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/0/8/082b52c9-c46e-44d3-b723-546ba528e07b.jpg?1783907280"
+          }
+        }
+      ]
+    },
+    "[\"Doc Ock, Sinister Scientist\",null,null]": {
+      "id": "38681802-429a-4465-8c23-f3d8f790431d",
+      "oracleId": "dbaa70e6-26de-4ce9-9543-e652cbe387c1",
+      "name": "Doc Ock, Sinister Scientist",
+      "manaValue": 5,
+      "colors": [
+        "U"
+      ],
+      "colorIdentity": [
+        "U"
+      ],
+      "set": "msc",
+      "collectorNumber": "783",
+      "scryfallUrl": "https://scryfall.com/card/msc/783/doc-ock-sinister-scientist",
+      "faces": [
+        {
+          "name": "Doc Ock, Sinister Scientist",
+          "manaCost": "{4}{U}",
+          "typeLine": "Legendary Creature — Human Scientist Villain",
+          "oracleText": "As long as there are eight or more cards in your graveyard, Doc Ock has base power and toughness 8/8.\nAs long as you control another Villain, Doc Ock has hexproof. (He can't be the target of spells or abilities your opponents control.)",
+          "power": "4",
+          "toughness": "5",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/3/8/38681802-429a-4465-8c23-f3d8f790431d.jpg?1783903017",
+            "normal": "https://cards.scryfall.io/normal/front/3/8/38681802-429a-4465-8c23-f3d8f790431d.jpg?1783903017",
+            "large": "https://cards.scryfall.io/large/front/3/8/38681802-429a-4465-8c23-f3d8f790431d.jpg?1783903017",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/3/8/38681802-429a-4465-8c23-f3d8f790431d.jpg?1783903017"
+          }
+        }
+      ]
+    },
+    "[\"Doc Ock's Henchmen\",null,null]": {
+      "id": "455e9558-494e-43b2-b661-8e996d767f49",
+      "oracleId": "ae91c16c-5267-4957-b36c-5aa787fa6b5e",
+      "name": "Doc Ock's Henchmen",
+      "manaValue": 3,
+      "colors": [
+        "U"
+      ],
+      "colorIdentity": [
+        "U"
+      ],
+      "set": "msc",
+      "collectorNumber": "784",
+      "scryfallUrl": "https://scryfall.com/card/msc/784/doc-ocks-henchmen",
+      "faces": [
+        {
+          "name": "Doc Ock's Henchmen",
+          "manaCost": "{2}{U}",
+          "typeLine": "Creature — Human Villain",
+          "oracleText": "Flash\nWhenever this creature attacks, it connives. (Draw a card, then discard a card. If you discarded a nonland card, put a +1/+1 counter on this creature.)",
+          "power": "2",
+          "toughness": "1",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/4/5/455e9558-494e-43b2-b661-8e996d767f49.jpg?1783903019",
+            "normal": "https://cards.scryfall.io/normal/front/4/5/455e9558-494e-43b2-b661-8e996d767f49.jpg?1783903019",
+            "large": "https://cards.scryfall.io/large/front/4/5/455e9558-494e-43b2-b661-8e996d767f49.jpg?1783903019",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/4/5/455e9558-494e-43b2-b661-8e996d767f49.jpg?1783903019"
+          }
+        }
+      ]
+    },
+    "[\"Doctor Octopus, Master Planner\",null,null]": {
+      "id": "76e1d361-18a1-4dec-a203-f83bf0014e02",
+      "oracleId": "2fecfbef-e521-4025-94ea-451c9abde3de",
+      "name": "Doctor Octopus, Master Planner",
+      "manaValue": 7,
+      "colors": [
+        "B",
+        "U"
+      ],
+      "colorIdentity": [
+        "B",
+        "U"
+      ],
+      "set": "spm",
+      "collectorNumber": "128",
+      "scryfallUrl": "https://scryfall.com/card/spm/128/doctor-octopus-master-planner",
+      "faces": [
+        {
+          "name": "Doctor Octopus, Master Planner",
+          "manaCost": "{5}{U}{B}",
+          "typeLine": "Legendary Creature — Human Scientist Villain",
+          "oracleText": "Other Villains you control get +2/+2.\nYour maximum hand size is eight.\nAt the beginning of your end step, if you have fewer than eight cards in hand, draw cards equal to the difference.",
+          "power": "4",
+          "toughness": "8",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/7/6/76e1d361-18a1-4dec-a203-f83bf0014e02.jpg?1783905317",
+            "normal": "https://cards.scryfall.io/normal/front/7/6/76e1d361-18a1-4dec-a203-f83bf0014e02.jpg?1783905317",
+            "large": "https://cards.scryfall.io/large/front/7/6/76e1d361-18a1-4dec-a203-f83bf0014e02.jpg?1783905317",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/7/6/76e1d361-18a1-4dec-a203-f83bf0014e02.jpg?1783905317"
+          }
+        }
+      ]
+    },
+    "[\"Dose of Dawnglow\",null,null]": {
+      "id": "47414323-ca30-45b7-a0b2-6668312bee04",
+      "oracleId": "f852bc33-e2f8-43be-9e6e-7badd1f894ef",
+      "name": "Dose of Dawnglow",
+      "manaValue": 5,
+      "colors": [
+        "B"
+      ],
+      "colorIdentity": [
+        "B"
+      ],
+      "set": "ecl",
+      "collectorNumber": "100",
+      "scryfallUrl": "https://scryfall.com/card/ecl/100/dose-of-dawnglow",
+      "faces": [
+        {
+          "name": "Dose of Dawnglow",
+          "manaCost": "{4}{B}",
+          "typeLine": "Instant",
+          "oracleText": "Return target creature card from your graveyard to the battlefield. Then if it isn't your main phase, blight 2. (Put two -1/-1 counters on a creature you control.)",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/4/7/47414323-ca30-45b7-a0b2-6668312bee04.jpg?1783904465",
+            "normal": "https://cards.scryfall.io/normal/front/4/7/47414323-ca30-45b7-a0b2-6668312bee04.jpg?1783904465",
+            "large": "https://cards.scryfall.io/large/front/4/7/47414323-ca30-45b7-a0b2-6668312bee04.jpg?1783904465",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/4/7/47414323-ca30-45b7-a0b2-6668312bee04.jpg?1783904465"
+          }
+        }
+      ]
+    },
+    "[\"Double Trouble\",null,null]": {
+      "id": "f9a73605-3a17-4887-8395-5bb8d10714bd",
+      "oracleId": "2ef063d2-8702-43a3-a7d0-fc255f8512d3",
+      "name": "Double Trouble",
+      "manaValue": 5,
+      "colors": [
+        "R"
+      ],
+      "colorIdentity": [
+        "R"
+      ],
+      "set": "spe",
+      "collectorNumber": "13",
+      "scryfallUrl": "https://scryfall.com/card/spe/13/double-trouble",
+      "faces": [
+        {
+          "name": "Double Trouble",
+          "manaCost": "{4}{R}",
+          "typeLine": "Instant",
+          "oracleText": "Double the power of each creature you control until end of turn.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/f/9/f9a73605-3a17-4887-8395-5bb8d10714bd.jpg?1783905371",
+            "normal": "https://cards.scryfall.io/normal/front/f/9/f9a73605-3a17-4887-8395-5bb8d10714bd.jpg?1783905371",
+            "large": "https://cards.scryfall.io/large/front/f/9/f9a73605-3a17-4887-8395-5bb8d10714bd.jpg?1783905371",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/f/9/f9a73605-3a17-4887-8395-5bb8d10714bd.jpg?1783905371"
+          }
+        }
+      ]
+    },
+    "[\"Electro, Assaulting Battery\",null,null]": {
+      "id": "d672cfad-e656-47f8-bf93-64f262aff33e",
+      "oracleId": "3db16fb8-5650-4568-b975-42ad3d44ebcd",
+      "name": "Electro, Assaulting Battery",
+      "manaValue": 3,
+      "colors": [
+        "R"
+      ],
+      "colorIdentity": [
+        "R"
+      ],
+      "set": "spm",
+      "collectorNumber": "76",
+      "scryfallUrl": "https://scryfall.com/card/spm/76/electro-assaulting-battery",
+      "faces": [
+        {
+          "name": "Electro, Assaulting Battery",
+          "manaCost": "{1}{R}{R}",
+          "typeLine": "Legendary Creature — Human Villain",
+          "oracleText": "Flying\nYou don't lose unspent red mana as steps and phases end.\nWhenever you cast an instant or sorcery spell, add {R}.\nWhen Electro leaves the battlefield, you may pay {X}. When you do, he deals X damage to target player.",
+          "power": "2",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/d/6/d672cfad-e656-47f8-bf93-64f262aff33e.jpg?1783905338",
+            "normal": "https://cards.scryfall.io/normal/front/d/6/d672cfad-e656-47f8-bf93-64f262aff33e.jpg?1783905338",
+            "large": "https://cards.scryfall.io/large/front/d/6/d672cfad-e656-47f8-bf93-64f262aff33e.jpg?1783905338",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/d/6/d672cfad-e656-47f8-bf93-64f262aff33e.jpg?1783905338"
+          }
+        }
+      ]
+    },
+    "[\"Flying Octobot\",null,null]": {
+      "id": "88de34bb-81bb-49b7-af33-3f064b38b9dd",
+      "oracleId": "5ef8925c-5f43-49ca-83f0-e2ca8e655600",
+      "name": "Flying Octobot",
+      "manaValue": 2,
+      "colors": [
+        "U"
+      ],
+      "colorIdentity": [
+        "U"
+      ],
+      "set": "msc",
+      "collectorNumber": "785",
+      "scryfallUrl": "https://scryfall.com/card/msc/785/flying-octobot",
+      "faces": [
+        {
+          "name": "Flying Octobot",
+          "manaCost": "{1}{U}",
+          "typeLine": "Artifact Creature — Robot Villain",
+          "oracleText": "Flying\nWhenever another Villain you control enters, put a +1/+1 counter on this creature. This ability triggers only once each turn.",
+          "power": "1",
+          "toughness": "1",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/8/8/88de34bb-81bb-49b7-af33-3f064b38b9dd.jpg?1783903015",
+            "normal": "https://cards.scryfall.io/normal/front/8/8/88de34bb-81bb-49b7-af33-3f064b38b9dd.jpg?1783903015",
+            "large": "https://cards.scryfall.io/large/front/8/8/88de34bb-81bb-49b7-af33-3f064b38b9dd.jpg?1783903015",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/8/8/88de34bb-81bb-49b7-af33-3f064b38b9dd.jpg?1783903015"
+          }
+        }
+      ]
+    },
+    "[\"Goldvein Pick\",null,null]": {
+      "id": "a241317d-2277-467e-a8f9-aa71c944e244",
+      "oracleId": "c1624d10-8838-4af8-aea1-a96c0fe6fd6b",
+      "name": "Goldvein Pick",
+      "manaValue": 2,
+      "colors": [],
+      "colorIdentity": [],
+      "set": "fdn",
+      "collectorNumber": "253",
+      "scryfallUrl": "https://scryfall.com/card/fdn/253/goldvein-pick",
+      "faces": [
+        {
+          "name": "Goldvein Pick",
+          "manaCost": "{2}",
+          "typeLine": "Artifact — Equipment",
+          "oracleText": "Equipped creature gets +1/+1.\nWhenever equipped creature deals combat damage to a player, create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")\nEquip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/a/2/a241317d-2277-467e-a8f9-aa71c944e244.jpg?1783909048",
+            "normal": "https://cards.scryfall.io/normal/front/a/2/a241317d-2277-467e-a8f9-aa71c944e244.jpg?1783909048",
+            "large": "https://cards.scryfall.io/large/front/a/2/a241317d-2277-467e-a8f9-aa71c944e244.jpg?1783909048",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/a/2/a241317d-2277-467e-a8f9-aa71c944e244.jpg?1783909048"
+          }
+        }
+      ]
+    },
+    "[\"Green Goblin, Nemesis\",null,null]": {
+      "id": "b2860277-5b9e-444a-81f9-58e23355a722",
+      "oracleId": "d1f1e48f-f1f4-497f-9112-79159d2f443b",
+      "name": "Green Goblin, Nemesis",
+      "manaValue": 4,
+      "colors": [
+        "B",
+        "R"
+      ],
+      "colorIdentity": [
+        "B",
+        "R"
+      ],
+      "set": "spe",
+      "collectorNumber": "23",
+      "scryfallUrl": "https://scryfall.com/card/spe/23/green-goblin-nemesis",
+      "faces": [
+        {
+          "name": "Green Goblin, Nemesis",
+          "manaCost": "{2}{B}{R}",
+          "typeLine": "Legendary Creature — Goblin Human Villain",
+          "oracleText": "Flying\nWhenever you discard a nonland card, put a +1/+1 counter on target Goblin you control.\nWhenever you discard a land card, create a tapped Treasure token.",
+          "power": "3",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/b/2/b2860277-5b9e-444a-81f9-58e23355a722.jpg?1783905367",
+            "normal": "https://cards.scryfall.io/normal/front/b/2/b2860277-5b9e-444a-81f9-58e23355a722.jpg?1783905367",
+            "large": "https://cards.scryfall.io/large/front/b/2/b2860277-5b9e-444a-81f9-58e23355a722.jpg?1783905367",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/b/2/b2860277-5b9e-444a-81f9-58e23355a722.jpg?1783905367"
+          }
+        }
+      ]
+    },
+    "[\"Green Goblin, Revenant\",null,null]": {
+      "id": "218ef931-46f5-4a4d-9f26-898a1ff8f70f",
+      "oracleId": "67175889-02f9-4ad8-a9ab-11db44328b67",
+      "name": "Green Goblin, Revenant",
+      "manaValue": 5,
+      "colors": [
+        "B",
+        "R"
+      ],
+      "colorIdentity": [
+        "B",
+        "R"
+      ],
+      "set": "spm",
+      "collectorNumber": "130",
+      "scryfallUrl": "https://scryfall.com/card/spm/130/green-goblin-revenant",
+      "faces": [
+        {
+          "name": "Green Goblin, Revenant",
+          "manaCost": "{3}{B}{R}",
+          "typeLine": "Legendary Creature — Goblin Human Villain",
+          "oracleText": "Flying, deathtouch\nWhenever Green Goblin attacks, discard a card. Then draw a card for each card you've discarded this turn.",
+          "power": "3",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/2/1/218ef931-46f5-4a4d-9f26-898a1ff8f70f.jpg?1783905318",
+            "normal": "https://cards.scryfall.io/normal/front/2/1/218ef931-46f5-4a4d-9f26-898a1ff8f70f.jpg?1783905318",
+            "large": "https://cards.scryfall.io/large/front/2/1/218ef931-46f5-4a4d-9f26-898a1ff8f70f.jpg?1783905318",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/2/1/218ef931-46f5-4a4d-9f26-898a1ff8f70f.jpg?1783905318"
+          }
+        }
+      ]
+    },
+    "[\"Grendel, Spawn of Knull\",null,null]": {
+      "id": "5fa7a8dc-67b3-4f96-af6e-98bb0a052d92",
+      "oracleId": "a93f0735-9854-487d-b646-d55e2bee00c0",
+      "name": "Grendel, Spawn of Knull",
+      "manaValue": 4,
+      "colors": [
+        "B"
+      ],
+      "colorIdentity": [
+        "B"
+      ],
+      "set": "spe",
+      "collectorNumber": "9",
+      "scryfallUrl": "https://scryfall.com/card/spe/9/grendel-spawn-of-knull",
+      "faces": [
+        {
+          "name": "Grendel, Spawn of Knull",
+          "manaCost": "{3}{B}",
+          "typeLine": "Legendary Creature — Symbiote Dragon Villain",
+          "oracleText": "Flying (This creature can't be blocked except by creatures with flying or reach.)\nDeathtouch (Any amount of damage this deals to a creature is enough to destroy it.)",
+          "power": "3",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/5/f/5fa7a8dc-67b3-4f96-af6e-98bb0a052d92.jpg?1783905373",
+            "normal": "https://cards.scryfall.io/normal/front/5/f/5fa7a8dc-67b3-4f96-af6e-98bb0a052d92.jpg?1783905373",
+            "large": "https://cards.scryfall.io/large/front/5/f/5fa7a8dc-67b3-4f96-af6e-98bb0a052d92.jpg?1783905373",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/5/f/5fa7a8dc-67b3-4f96-af6e-98bb0a052d92.jpg?1783905373"
+          }
+        }
+      ]
+    },
+    "[\"Hedron Archive\",null,null]": {
+      "id": "713ceecc-a3b0-4734-87a8-c235923a8d92",
+      "oracleId": "32263baa-d3f0-463f-92b3-4e9938476add",
+      "name": "Hedron Archive",
+      "manaValue": 4,
+      "colors": [],
+      "colorIdentity": [],
+      "set": "trc",
+      "collectorNumber": "492",
+      "scryfallUrl": "https://scryfall.com/card/trc/492/hedron-archive",
+      "faces": [
+        {
+          "name": "Hedron Archive",
+          "manaCost": "{4}",
+          "typeLine": "Artifact",
+          "oracleText": "{T}: Add {C}{C}.\n{2}, {T}, Sacrifice this artifact: Draw two cards.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/7/1/713ceecc-a3b0-4734-87a8-c235923a8d92.jpg?1793111937",
+            "normal": "https://cards.scryfall.io/normal/front/7/1/713ceecc-a3b0-4734-87a8-c235923a8d92.jpg?1793111937",
+            "large": "https://cards.scryfall.io/large/front/7/1/713ceecc-a3b0-4734-87a8-c235923a8d92.jpg?1793111937",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/7/1/713ceecc-a3b0-4734-87a8-c235923a8d92.jpg?1793111937"
+          }
+        }
+      ]
+    },
+    "[\"Hobgoblin, Mantled Marauder\",null,null]": {
+      "id": "a4dafd5a-e9eb-48b3-b3ec-8d6a9fd92116",
+      "oracleId": "1d453331-6b8e-4d3d-b658-683eab2760da",
+      "name": "Hobgoblin, Mantled Marauder",
+      "manaValue": 2,
+      "colors": [
+        "R"
+      ],
+      "colorIdentity": [
+        "R"
+      ],
+      "set": "msc",
+      "collectorNumber": "805",
+      "scryfallUrl": "https://scryfall.com/card/msc/805/hobgoblin-mantled-marauder",
+      "faces": [
+        {
+          "name": "Hobgoblin, Mantled Marauder",
+          "manaCost": "{1}{R}",
+          "typeLine": "Legendary Creature — Goblin Human Villain",
+          "oracleText": "Flying, haste\nWhenever you discard a card, Hobgoblin gets +2/+0 until end of turn.",
+          "power": "1",
+          "toughness": "2",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/a/4/a4dafd5a-e9eb-48b3-b3ec-8d6a9fd92116.jpg?1783903009",
+            "normal": "https://cards.scryfall.io/normal/front/a/4/a4dafd5a-e9eb-48b3-b3ec-8d6a9fd92116.jpg?1783903009",
+            "large": "https://cards.scryfall.io/large/front/a/4/a4dafd5a-e9eb-48b3-b3ec-8d6a9fd92116.jpg?1783903009",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/a/4/a4dafd5a-e9eb-48b3-b3ec-8d6a9fd92116.jpg?1783903009"
+          }
+        }
+      ]
+    },
+    "[\"Hydro-Man, Fluid Felon\",null,null]": {
+      "id": "e53115a4-8959-40fa-b763-931504a1c5a2",
+      "oracleId": "a93a8edf-2879-4cae-b3b9-b46298270823",
+      "name": "Hydro-Man, Fluid Felon",
+      "manaValue": 2,
+      "colors": [
+        "U"
+      ],
+      "colorIdentity": [
+        "U"
+      ],
+      "set": "spm",
+      "collectorNumber": "33",
+      "scryfallUrl": "https://scryfall.com/card/spm/33/hydro-man-fluid-felon",
+      "faces": [
+        {
+          "name": "Hydro-Man, Fluid Felon",
+          "manaCost": "{U}{U}",
+          "typeLine": "Legendary Creature — Elemental Villain",
+          "oracleText": "Whenever you cast a blue spell, if Hydro-Man is a creature, he gets +1/+1 until end of turn.\nAt the beginning of your end step, untap Hydro-Man. Until your next turn, he becomes a land and gains \"{T}: Add {U}.\" (He's not a creature during that time.)",
+          "power": "2",
+          "toughness": "2",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/e/5/e53115a4-8959-40fa-b763-931504a1c5a2.jpg?1783905353",
+            "normal": "https://cards.scryfall.io/normal/front/e/5/e53115a4-8959-40fa-b763-931504a1c5a2.jpg?1783905353",
+            "large": "https://cards.scryfall.io/large/front/e/5/e53115a4-8959-40fa-b763-931504a1c5a2.jpg?1783905353",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/e/5/e53115a4-8959-40fa-b763-931504a1c5a2.jpg?1783905353"
+          }
+        }
+      ]
+    },
+    "[\"Imprisoned in the Moon\",null,null]": {
+      "id": "0d150547-09f5-45ce-a825-89944b066bd4",
+      "oracleId": "339a7418-9a29-4eae-a3c2-ea590d175936",
+      "name": "Imprisoned in the Moon",
+      "manaValue": 3,
+      "colors": [
+        "U"
+      ],
+      "colorIdentity": [
+        "U"
+      ],
+      "set": "inr",
+      "collectorNumber": "69",
+      "scryfallUrl": "https://scryfall.com/card/inr/69/imprisoned-in-the-moon",
+      "faces": [
+        {
+          "name": "Imprisoned in the Moon",
+          "manaCost": "{2}{U}",
+          "typeLine": "Enchantment — Aura",
+          "oracleText": "Enchant creature, land, or planeswalker\nEnchanted permanent is a colorless land with \"{T}: Add {C}\" and loses all other card types and abilities.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/0/d/0d150547-09f5-45ce-a825-89944b066bd4.jpg?1783908161",
+            "normal": "https://cards.scryfall.io/normal/front/0/d/0d150547-09f5-45ce-a825-89944b066bd4.jpg?1783908161",
+            "large": "https://cards.scryfall.io/large/front/0/d/0d150547-09f5-45ce-a825-89944b066bd4.jpg?1783908161",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/0/d/0d150547-09f5-45ce-a825-89944b066bd4.jpg?1783908161"
+          }
+        }
+      ]
+    },
+    "[\"Inner Demons Gangsters\",null,null]": {
+      "id": "efec73e0-2dfa-42f7-bb95-3c2553821055",
+      "oracleId": "40b43763-3fbf-4ecd-8187-5d2c2c9cda82",
+      "name": "Inner Demons Gangsters",
+      "manaValue": 4,
+      "colors": [
+        "B"
+      ],
+      "colorIdentity": [
+        "B"
+      ],
+      "set": "msc",
+      "collectorNumber": "797",
+      "scryfallUrl": "https://scryfall.com/card/msc/797/inner-demons-gangsters",
+      "faces": [
+        {
+          "name": "Inner Demons Gangsters",
+          "manaCost": "{3}{B}",
+          "typeLine": "Creature — Human Rogue Villain",
+          "oracleText": "Discard a card: This creature gets +1/+0 and gains menace until end of turn. Activate only as a sorcery. (It can't be blocked except by two or more creatures.)",
+          "power": "3",
+          "toughness": "4",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/e/f/efec73e0-2dfa-42f7-bb95-3c2553821055.jpg?1783903013",
+            "normal": "https://cards.scryfall.io/normal/front/e/f/efec73e0-2dfa-42f7-bb95-3c2553821055.jpg?1783903013",
+            "large": "https://cards.scryfall.io/large/front/e/f/efec73e0-2dfa-42f7-bb95-3c2553821055.jpg?1783903013",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/e/f/efec73e0-2dfa-42f7-bb95-3c2553821055.jpg?1783903013"
+          }
+        }
+      ]
+    },
+    "[\"Lady Octopus, Inspired Inventor\",null,null]": {
+      "id": "8c5f360b-f9a0-46e0-9e8b-58e5b4b0389e",
+      "oracleId": "8e51fdb8-4f83-4e94-b36c-40a501075ecb",
+      "name": "Lady Octopus, Inspired Inventor",
+      "manaValue": 1,
+      "colors": [
+        "U"
+      ],
+      "colorIdentity": [
+        "U"
+      ],
+      "set": "spm",
+      "collectorNumber": "35",
+      "scryfallUrl": "https://scryfall.com/card/spm/35/lady-octopus-inspired-inventor",
+      "faces": [
+        {
+          "name": "Lady Octopus, Inspired Inventor",
+          "manaCost": "{U}",
+          "typeLine": "Legendary Creature — Human Scientist Villain",
+          "oracleText": "Whenever you draw your first or second card each turn, put an ingenuity counter on Lady Octopus.\n{T}: You may cast an artifact spell from your hand with mana value less than or equal to the number of ingenuity counters on Lady Octopus without paying its mana cost.",
+          "power": "0",
+          "toughness": "2",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/8/c/8c5f360b-f9a0-46e0-9e8b-58e5b4b0389e.jpg?1783905354",
+            "normal": "https://cards.scryfall.io/normal/front/8/c/8c5f360b-f9a0-46e0-9e8b-58e5b4b0389e.jpg?1783905354",
+            "large": "https://cards.scryfall.io/large/front/8/c/8c5f360b-f9a0-46e0-9e8b-58e5b4b0389e.jpg?1783905354",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/8/c/8c5f360b-f9a0-46e0-9e8b-58e5b4b0389e.jpg?1783905354"
+          }
+        }
+      ]
+    },
+    "[\"Lethal Protection\",null,null]": {
+      "id": "d98f0e44-f5c7-4e08-8a4a-d0280f22d132",
+      "oracleId": "49a7c053-81e9-47b7-af5c-c62cd0389ed4",
+      "name": "Lethal Protection",
+      "manaValue": 4,
+      "colors": [
+        "B"
+      ],
+      "colorIdentity": [
+        "B"
+      ],
+      "set": "spe",
+      "collectorNumber": "10",
+      "scryfallUrl": "https://scryfall.com/card/spe/10/lethal-protection",
+      "faces": [
+        {
+          "name": "Lethal Protection",
+          "manaCost": "{3}{B}",
+          "typeLine": "Sorcery",
+          "oracleText": "Destroy target creature. Return up to one target creature card from your graveyard to your hand.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/d/9/d98f0e44-f5c7-4e08-8a4a-d0280f22d132.jpg?1783905372",
+            "normal": "https://cards.scryfall.io/normal/front/d/9/d98f0e44-f5c7-4e08-8a4a-d0280f22d132.jpg?1783905372",
+            "large": "https://cards.scryfall.io/large/front/d/9/d98f0e44-f5c7-4e08-8a4a-d0280f22d132.jpg?1783905372",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/d/9/d98f0e44-f5c7-4e08-8a4a-d0280f22d132.jpg?1783905372"
+          }
+        }
+      ]
+    },
+    "[\"Mechanical Mobster\",null,null]": {
+      "id": "6c6d9ecc-2dd1-471a-8678-a2461b1084fa",
+      "oracleId": "b0672aa3-3207-4ff8-af8f-bdabacbb4d04",
+      "name": "Mechanical Mobster",
+      "manaValue": 3,
+      "colors": [],
+      "colorIdentity": [],
+      "set": "spm",
+      "collectorNumber": "168",
+      "scryfallUrl": "https://scryfall.com/card/spm/168/mechanical-mobster",
+      "faces": [
+        {
+          "name": "Mechanical Mobster",
+          "manaCost": "{3}",
+          "typeLine": "Artifact Creature — Human Robot Villain",
+          "oracleText": "When this creature enters, exile up to one target card from a graveyard. Target creature you control connives. (Draw a card, then discard a card. If you discarded a nonland card, put a +1/+1 counter on that creature.)",
+          "power": "2",
+          "toughness": "1",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/6/c/6c6d9ecc-2dd1-471a-8678-a2461b1084fa.jpg?1783905305",
+            "normal": "https://cards.scryfall.io/normal/front/6/c/6c6d9ecc-2dd1-471a-8678-a2461b1084fa.jpg?1783905305",
+            "large": "https://cards.scryfall.io/large/front/6/c/6c6d9ecc-2dd1-471a-8678-a2461b1084fa.jpg?1783905305",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/6/c/6c6d9ecc-2dd1-471a-8678-a2461b1084fa.jpg?1783905305"
+          }
+        }
+      ]
+    },
+    "[\"Merciless Enforcers\",null,null]": {
+      "id": "fba9c76c-1432-4554-88bd-3f5e8709a963",
+      "oracleId": "b32a7b97-0883-4c9f-a23d-ad269efd8cc3",
+      "name": "Merciless Enforcers",
+      "manaValue": 2,
+      "colors": [
+        "B"
+      ],
+      "colorIdentity": [
+        "B"
+      ],
+      "set": "spm",
+      "collectorNumber": "58",
+      "scryfallUrl": "https://scryfall.com/card/spm/58/merciless-enforcers",
+      "faces": [
+        {
+          "name": "Merciless Enforcers",
+          "manaCost": "{1}{B}",
+          "typeLine": "Creature — Human Mercenary Villain",
+          "oracleText": "Lifelink\n{3}{B}: This creature deals 1 damage to each opponent.",
+          "power": "2",
+          "toughness": "1",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/f/b/fba9c76c-1432-4554-88bd-3f5e8709a963.jpg?1783905345",
+            "normal": "https://cards.scryfall.io/normal/front/f/b/fba9c76c-1432-4554-88bd-3f5e8709a963.jpg?1783905345",
+            "large": "https://cards.scryfall.io/large/front/f/b/fba9c76c-1432-4554-88bd-3f5e8709a963.jpg?1783905345",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/f/b/fba9c76c-1432-4554-88bd-3f5e8709a963.jpg?1783905345"
+          }
+        }
+      ]
+    },
+    "[\"Mob Lookout\",null,null]": {
+      "id": "3a9d6068-dd7b-4cbe-a9d6-5f716d8d1917",
+      "oracleId": "47654b36-b215-4333-aa70-d88d627447e3",
+      "name": "Mob Lookout",
+      "manaValue": 2,
+      "colors": [
+        "B",
+        "U"
+      ],
+      "colorIdentity": [
+        "B",
+        "U"
+      ],
+      "set": "msc",
+      "collectorNumber": "821",
+      "scryfallUrl": "https://scryfall.com/card/msc/821/mob-lookout",
+      "faces": [
+        {
+          "name": "Mob Lookout",
+          "manaCost": "{1}{U/B}",
+          "typeLine": "Creature — Human Rogue Villain",
+          "oracleText": "When this creature enters, target creature you control connives. (Draw a card, then discard a card. If you discarded a nonland card, put a +1/+1 counter on that creature.)",
+          "power": "0",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/3/a/3a9d6068-dd7b-4cbe-a9d6-5f716d8d1917.jpg?1783903002",
+            "normal": "https://cards.scryfall.io/normal/front/3/a/3a9d6068-dd7b-4cbe-a9d6-5f716d8d1917.jpg?1783903002",
+            "large": "https://cards.scryfall.io/large/front/3/a/3a9d6068-dd7b-4cbe-a9d6-5f716d8d1917.jpg?1783903002",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/3/a/3a9d6068-dd7b-4cbe-a9d6-5f716d8d1917.jpg?1783903002"
+          }
+        }
+      ]
+    },
+    "[\"Moonsnare Prototype\",null,null]": {
+      "id": "9d8bc0e9-a536-4bca-92a6-8dca85e1e984",
+      "oracleId": "7346c266-19d8-4432-acf5-f00aff074ad5",
+      "name": "Moonsnare Prototype",
+      "manaValue": 1,
+      "colors": [
+        "U"
+      ],
+      "colorIdentity": [
+        "U"
+      ],
+      "set": "neo",
+      "collectorNumber": "69",
+      "scryfallUrl": "https://scryfall.com/card/neo/69/moonsnare-prototype",
+      "faces": [
+        {
+          "name": "Moonsnare Prototype",
+          "manaCost": "{U}",
+          "typeLine": "Artifact",
+          "oracleText": "{T}, Tap an untapped artifact or creature you control: Add {C}.\nChannel — {4}{U}, Discard this card: The owner of target nonland permanent puts it on their choice of the top or bottom of their library.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/9/d/9d8bc0e9-a536-4bca-92a6-8dca85e1e984.jpg?1783923897",
+            "normal": "https://cards.scryfall.io/normal/front/9/d/9d8bc0e9-a536-4bca-92a6-8dca85e1e984.jpg?1783923897",
+            "large": "https://cards.scryfall.io/large/front/9/d/9d8bc0e9-a536-4bca-92a6-8dca85e1e984.jpg?1783923897",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/9/d/9d8bc0e9-a536-4bca-92a6-8dca85e1e984.jpg?1783923897"
+          }
+        }
+      ]
+    },
+    "[\"Morbius the Living Vampire\",null,null]": {
+      "id": "b978d0e2-f5a7-4ade-befc-11b406e84477",
+      "oracleId": "1a947e4d-8a14-45f1-bb80-760a317b1ed0",
+      "name": "Morbius the Living Vampire",
+      "manaValue": 4,
+      "colors": [
+        "B",
+        "U"
+      ],
+      "colorIdentity": [
+        "B",
+        "U"
+      ],
+      "set": "spm",
+      "collectorNumber": "137",
+      "scryfallUrl": "https://scryfall.com/card/spm/137/morbius-the-living-vampire",
+      "faces": [
+        {
+          "name": "Morbius the Living Vampire",
+          "manaCost": "{2}{U}{B}",
+          "typeLine": "Legendary Creature — Vampire Scientist Villain",
+          "oracleText": "Flying, vigilance, lifelink\n{U}{B}, Exile this card from your graveyard: Look at the top three cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order.",
+          "power": "3",
+          "toughness": "1",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/b/9/b978d0e2-f5a7-4ade-befc-11b406e84477.jpg?1783905317",
+            "normal": "https://cards.scryfall.io/normal/front/b/9/b978d0e2-f5a7-4ade-befc-11b406e84477.jpg?1783905317",
+            "large": "https://cards.scryfall.io/large/front/b/9/b978d0e2-f5a7-4ade-befc-11b406e84477.jpg?1783905317",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/b/9/b978d0e2-f5a7-4ade-befc-11b406e84477.jpg?1783905317"
+          }
+        }
+      ]
+    },
+    "[\"Morlun, Devourer of Spiders\",null,null]": {
+      "id": "1beb2eb9-90b5-43ba-8b04-cfce7dcb744b",
+      "oracleId": "273ad15c-366a-4691-978b-d6028b57005a",
+      "name": "Morlun, Devourer of Spiders",
+      "manaValue": 2,
+      "colors": [
+        "B"
+      ],
+      "colorIdentity": [
+        "B"
+      ],
+      "set": "spm",
+      "collectorNumber": "59",
+      "scryfallUrl": "https://scryfall.com/card/spm/59/morlun-devourer-of-spiders",
+      "faces": [
+        {
+          "name": "Morlun, Devourer of Spiders",
+          "manaCost": "{X}{B}{B}",
+          "typeLine": "Legendary Creature — Vampire Villain",
+          "oracleText": "Lifelink\nMorlun enters with X +1/+1 counters on him.\nWhen Morlun enters, he deals X damage to target opponent.",
+          "power": "2",
+          "toughness": "1",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/1/b/1beb2eb9-90b5-43ba-8b04-cfce7dcb744b.jpg?1783905345",
+            "normal": "https://cards.scryfall.io/normal/front/1/b/1beb2eb9-90b5-43ba-8b04-cfce7dcb744b.jpg?1783905345",
+            "large": "https://cards.scryfall.io/large/front/1/b/1beb2eb9-90b5-43ba-8b04-cfce7dcb744b.jpg?1783905345",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/1/b/1beb2eb9-90b5-43ba-8b04-cfce7dcb744b.jpg?1783905345"
+          }
+        }
+      ]
+    },
+    "[\"Murky Sewer\",null,null]": {
+      "id": "6098d8be-4e3f-455d-8799-91435bf45a1c",
+      "oracleId": "c2cdefeb-3176-4faf-be54-a62d31f777a5",
+      "name": "Murky Sewer",
+      "manaValue": 0,
+      "colors": [],
+      "colorIdentity": [
+        "B",
+        "U"
+      ],
+      "set": "dsk",
+      "collectorNumber": "263",
+      "scryfallUrl": "https://scryfall.com/card/dsk/263/murky-sewer",
+      "faces": [
+        {
+          "name": "Murky Sewer",
+          "manaCost": "",
+          "typeLine": "Land",
+          "oracleText": "This land enters tapped unless a player has 13 or less life.\n{T}: Add {U} or {B}.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/6/0/6098d8be-4e3f-455d-8799-91435bf45a1c.jpg?1783909427",
+            "normal": "https://cards.scryfall.io/normal/front/6/0/6098d8be-4e3f-455d-8799-91435bf45a1c.jpg?1783909427",
+            "large": "https://cards.scryfall.io/large/front/6/0/6098d8be-4e3f-455d-8799-91435bf45a1c.jpg?1783909427",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/6/0/6098d8be-4e3f-455d-8799-91435bf45a1c.jpg?1783909427"
+          }
+        }
+      ]
+    },
+    "[\"Mysterio, Master of Illusion\",null,null]": {
+      "id": "facbd96f-c088-4377-b740-5e0fe99102bb",
+      "oracleId": "40f664d8-4c73-44aa-8fb1-d38771a42520",
+      "name": "Mysterio, Master of Illusion",
+      "manaValue": 4,
+      "colors": [
+        "U"
+      ],
+      "colorIdentity": [
+        "U"
+      ],
+      "set": "spm",
+      "collectorNumber": "37",
+      "scryfallUrl": "https://scryfall.com/card/spm/37/mysterio-master-of-illusion",
+      "faces": [
+        {
+          "name": "Mysterio, Master of Illusion",
+          "manaCost": "{3}{U}",
+          "typeLine": "Legendary Creature — Human Villain",
+          "oracleText": "When Mysterio enters, create a 3/3 blue Illusion Villain creature token for each nontoken Villain you control. Exile those tokens when Mysterio leaves the battlefield.",
+          "power": "3",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/f/a/facbd96f-c088-4377-b740-5e0fe99102bb.jpg?1783905353",
+            "normal": "https://cards.scryfall.io/normal/front/f/a/facbd96f-c088-4377-b740-5e0fe99102bb.jpg?1783905353",
+            "large": "https://cards.scryfall.io/large/front/f/a/facbd96f-c088-4377-b740-5e0fe99102bb.jpg?1783905353",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/f/a/facbd96f-c088-4377-b740-5e0fe99102bb.jpg?1783905353"
+          }
+        }
+      ]
+    },
+    "[\"Mysterio's Phantasm\",null,null]": {
+      "id": "79aa0a78-80a2-44be-8a79-92bcba9c040f",
+      "oracleId": "99419378-8a23-44f3-aebe-e62d6e20e877",
+      "name": "Mysterio's Phantasm",
+      "manaValue": 2,
+      "colors": [
+        "U"
+      ],
+      "colorIdentity": [
+        "U"
+      ],
+      "set": "spm",
+      "collectorNumber": "38",
+      "scryfallUrl": "https://scryfall.com/card/spm/38/mysterios-phantasm",
+      "faces": [
+        {
+          "name": "Mysterio's Phantasm",
+          "manaCost": "{1}{U}",
+          "typeLine": "Creature — Illusion Villain",
+          "oracleText": "Flying, vigilance\nWhenever this creature attacks, mill a card. (Put the top card of your library into your graveyard.)",
+          "power": "1",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/7/9/79aa0a78-80a2-44be-8a79-92bcba9c040f.jpg?1783905352",
+            "normal": "https://cards.scryfall.io/normal/front/7/9/79aa0a78-80a2-44be-8a79-92bcba9c040f.jpg?1783905352",
+            "large": "https://cards.scryfall.io/large/front/7/9/79aa0a78-80a2-44be-8a79-92bcba9c040f.jpg?1783905352",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/7/9/79aa0a78-80a2-44be-8a79-92bcba9c040f.jpg?1783905352"
+          }
+        }
+      ]
+    },
+    "[\"Norman Osborn // Green Goblin\",null,null]": {
+      "id": "d5c53af9-7150-4e78-8771-2de7980aa307",
+      "oracleId": "aa5b06a4-90c3-45e7-ab83-cb5c96ded21d",
+      "name": "Norman Osborn // Green Goblin",
+      "manaValue": 2,
+      "colors": [],
+      "colorIdentity": [
+        "B",
+        "R",
+        "U"
+      ],
+      "set": "spm",
+      "collectorNumber": "39",
+      "scryfallUrl": "https://scryfall.com/card/spm/39/norman-osborn-green-goblin",
+      "faces": [
+        {
+          "name": "Norman Osborn",
+          "manaCost": "{1}{U}",
+          "typeLine": "Legendary Creature — Human Scientist Villain",
+          "oracleText": "Norman Osborn can't be blocked.\nWhenever Norman Osborn deals combat damage to a player, he connives. (Draw a card, then discard a card. If you discarded a nonland card, put a +1/+1 counter on this creature.)\n{1}{U}{B}{R}: Transform Norman Osborn. Activate only as a sorcery.",
+          "power": "1",
+          "toughness": "1",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/d/5/d5c53af9-7150-4e78-8771-2de7980aa307.jpg?1783905356",
+            "normal": "https://cards.scryfall.io/normal/front/d/5/d5c53af9-7150-4e78-8771-2de7980aa307.jpg?1783905356",
+            "large": "https://cards.scryfall.io/large/front/d/5/d5c53af9-7150-4e78-8771-2de7980aa307.jpg?1783905356",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/d/5/d5c53af9-7150-4e78-8771-2de7980aa307.jpg?1783905356"
+          }
+        },
+        {
+          "name": "Green Goblin",
+          "manaCost": "{1}{U}{B}{R}",
+          "typeLine": "Legendary Creature — Goblin Human Villain",
+          "oracleText": "Flying, menace\nSpells you cast from your graveyard cost {2} less to cast.\nGoblin Formula — Each nonland card in your graveyard has mayhem. The mayhem cost is equal to its mana cost. (You may cast a card from your graveyard for its mayhem cost if you discarded it this turn. Timing rules still apply.)",
+          "power": "3",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/back/d/5/d5c53af9-7150-4e78-8771-2de7980aa307.jpg?1783905356",
+            "normal": "https://cards.scryfall.io/normal/back/d/5/d5c53af9-7150-4e78-8771-2de7980aa307.jpg?1783905356",
+            "large": "https://cards.scryfall.io/large/back/d/5/d5c53af9-7150-4e78-8771-2de7980aa307.jpg?1783905356",
+            "artCrop": "https://cards.scryfall.io/art_crop/back/d/5/d5c53af9-7150-4e78-8771-2de7980aa307.jpg?1783905356"
+          }
+        }
+      ]
+    },
+    "[\"Ominous Asylum\",null,null]": {
+      "id": "4329f94a-9110-4f07-b4a6-f1ccae97ccc9",
+      "oracleId": "676141c3-a433-4aba-86fb-729628f96dfa",
+      "name": "Ominous Asylum",
+      "manaValue": 0,
+      "colors": [],
+      "colorIdentity": [
+        "B",
+        "R"
+      ],
+      "set": "spm",
+      "collectorNumber": "181",
+      "scryfallUrl": "https://scryfall.com/card/spm/181/ominous-asylum",
+      "faces": [
+        {
+          "name": "Ominous Asylum",
+          "manaCost": "",
+          "typeLine": "Land",
+          "oracleText": "This land enters tapped.\n{T}: Add {B} or {R}.\n{4}, {T}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/4/3/4329f94a-9110-4f07-b4a6-f1ccae97ccc9.jpg?1783905299",
+            "normal": "https://cards.scryfall.io/normal/front/4/3/4329f94a-9110-4f07-b4a6-f1ccae97ccc9.jpg?1783905299",
+            "large": "https://cards.scryfall.io/large/front/4/3/4329f94a-9110-4f07-b4a6-f1ccae97ccc9.jpg?1783905299",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/4/3/4329f94a-9110-4f07-b4a6-f1ccae97ccc9.jpg?1783905299"
+          }
+        }
+      ]
+    },
+    "[\"Peter Parker's Camera\",null,null]": {
+      "id": "47875dff-c046-4cb0-b1e3-f926cbe25b59",
+      "oracleId": "10777360-c046-43e3-ab44-9d0b926fbbf8",
+      "name": "Peter Parker's Camera",
+      "manaValue": 1,
+      "colors": [],
+      "colorIdentity": [],
+      "set": "spm",
+      "collectorNumber": "171",
+      "scryfallUrl": "https://scryfall.com/card/spm/171/peter-parkers-camera",
+      "faces": [
+        {
+          "name": "Peter Parker's Camera",
+          "manaCost": "{1}",
+          "typeLine": "Artifact",
+          "oracleText": "This artifact enters with three film counters on it.\n{2}, {T}, Remove a film counter from this artifact: Copy target activated or triggered ability you control. You may choose new targets for the copy.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/4/7/47875dff-c046-4cb0-b1e3-f926cbe25b59.jpg?1783905303",
+            "normal": "https://cards.scryfall.io/normal/front/4/7/47875dff-c046-4cb0-b1e3-f926cbe25b59.jpg?1783905303",
+            "large": "https://cards.scryfall.io/large/front/4/7/47875dff-c046-4cb0-b1e3-f926cbe25b59.jpg?1783905303",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/4/7/47875dff-c046-4cb0-b1e3-f926cbe25b59.jpg?1783905303"
+          }
+        }
+      ]
+    },
+    "[\"Prison Break\",null,null]": {
+      "id": "6c45a5df-048e-4b73-89c6-5cdaa330319e",
+      "oracleId": "9c6a6332-37f0-4d7d-a86f-478cf0eeec91",
+      "name": "Prison Break",
+      "manaValue": 5,
+      "colors": [
+        "B"
+      ],
+      "colorIdentity": [
+        "B"
+      ],
+      "set": "spm",
+      "collectorNumber": "61",
+      "scryfallUrl": "https://scryfall.com/card/spm/61/prison-break",
+      "faces": [
+        {
+          "name": "Prison Break",
+          "manaCost": "{4}{B}",
+          "typeLine": "Sorcery",
+          "oracleText": "Return target creature card from your graveyard to the battlefield with an additional +1/+1 counter on it.\nMayhem {3}{B} (You may cast this card from your graveyard for {3}{B} if you discarded it this turn. Timing rules still apply.)",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/6/c/6c45a5df-048e-4b73-89c6-5cdaa330319e.jpg?1783905344",
+            "normal": "https://cards.scryfall.io/normal/front/6/c/6c45a5df-048e-4b73-89c6-5cdaa330319e.jpg?1783905344",
+            "large": "https://cards.scryfall.io/large/front/6/c/6c45a5df-048e-4b73-89c6-5cdaa330319e.jpg?1783905344",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/6/c/6c45a5df-048e-4b73-89c6-5cdaa330319e.jpg?1783905344"
+          }
+        }
+      ]
+    },
+    "[\"Prowler, Clawed Thief\",null,null]": {
+      "id": "08d18fce-e250-4bcb-9acf-08a8a6e4f1e2",
+      "oracleId": "76742bfc-ae99-4b06-b29d-e0e41d92ae14",
+      "name": "Prowler, Clawed Thief",
+      "manaValue": 3,
+      "colors": [
+        "B",
+        "U"
+      ],
+      "colorIdentity": [
+        "B",
+        "U"
+      ],
+      "set": "msc",
+      "collectorNumber": "186",
+      "scryfallUrl": "https://scryfall.com/card/msc/186/prowler-clawed-thief",
+      "faces": [
+        {
+          "name": "Prowler, Clawed Thief",
+          "manaCost": "{1}{U}{B}",
+          "typeLine": "Legendary Creature — Human Rogue Villain",
+          "oracleText": "Menace (This creature can't be blocked except by two or more creatures.)\nWhenever another Villain you control enters, Prowler connives. (Draw a card, then discard a card. If you discarded a nonland card, put a +1/+1 counter on this creature.)",
+          "power": "2",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/0/8/08d18fce-e250-4bcb-9acf-08a8a6e4f1e2.jpg?1783903224",
+            "normal": "https://cards.scryfall.io/normal/front/0/8/08d18fce-e250-4bcb-9acf-08a8a6e4f1e2.jpg?1783903224",
+            "large": "https://cards.scryfall.io/large/front/0/8/08d18fce-e250-4bcb-9acf-08a8a6e4f1e2.jpg?1783903224",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/0/8/08d18fce-e250-4bcb-9acf-08a8a6e4f1e2.jpg?1783903224"
+          }
+        }
+      ]
+    },
+    "[\"Pumpkin Bombardment\",null,null]": {
+      "id": "b64074c0-5fa5-4d6c-b3ef-9a9f69ca385c",
+      "oracleId": "37827e84-9f5f-49ed-b939-0cf80dac82e7",
+      "name": "Pumpkin Bombardment",
+      "manaValue": 1,
+      "colors": [
+        "B",
+        "R"
+      ],
+      "colorIdentity": [
+        "B",
+        "R"
+      ],
+      "set": "msc",
+      "collectorNumber": "822",
+      "scryfallUrl": "https://scryfall.com/card/msc/822/pumpkin-bombardment",
+      "faces": [
+        {
+          "name": "Pumpkin Bombardment",
+          "manaCost": "{B/R}",
+          "typeLine": "Sorcery",
+          "oracleText": "As an additional cost to cast this spell, discard a card or pay {2}.\nPumpkin Bombardment deals 3 damage to target creature.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/b/6/b64074c0-5fa5-4d6c-b3ef-9a9f69ca385c.jpg?1783903004",
+            "normal": "https://cards.scryfall.io/normal/front/b/6/b64074c0-5fa5-4d6c-b3ef-9a9f69ca385c.jpg?1783903004",
+            "large": "https://cards.scryfall.io/large/front/b/6/b64074c0-5fa5-4d6c-b3ef-9a9f69ca385c.jpg?1783903004",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/b/6/b64074c0-5fa5-4d6c-b3ef-9a9f69ca385c.jpg?1783903004"
+          }
+        }
+      ]
+    },
+    "[\"Ral and the Implicit Maze\",null,null]": {
+      "id": "ebadb7dc-69a4-43c9-a2f8-d846b231c71c",
+      "oracleId": "3affd37a-d4f6-488a-b30f-8e824b640687",
+      "name": "Ral and the Implicit Maze",
+      "manaValue": 5,
+      "colors": [
+        "R"
+      ],
+      "colorIdentity": [
+        "R"
+      ],
+      "set": "mh3",
+      "collectorNumber": "132",
+      "scryfallUrl": "https://scryfall.com/card/mh3/132/ral-and-the-implicit-maze",
+      "faces": [
+        {
+          "name": "Ral and the Implicit Maze",
+          "manaCost": "{3}{R}{R}",
+          "typeLine": "Enchantment — Saga",
+          "oracleText": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — This Saga deals 2 damage to each creature and planeswalker your opponents control.\nII — You may discard a card. If you do, exile the top two cards of your library. You may play them until the end of your next turn.\nIII — Create a Spellgorger Weird token. (It's a {2}{R} 2/2 Weird creature with \"Whenever you cast a noncreature spell, put a +1/+1 counter on Spellgorger Weird.\")",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/e/b/ebadb7dc-69a4-43c9-a2f8-d846b231c71c.jpg?1783911269",
+            "normal": "https://cards.scryfall.io/normal/front/e/b/ebadb7dc-69a4-43c9-a2f8-d846b231c71c.jpg?1783911269",
+            "large": "https://cards.scryfall.io/large/front/e/b/ebadb7dc-69a4-43c9-a2f8-d846b231c71c.jpg?1783911269",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/e/b/ebadb7dc-69a4-43c9-a2f8-d846b231c71c.jpg?1783911269"
+          }
+        }
+      ]
+    },
+    "[\"Refute\",null,null]": {
+      "id": "b3ef9271-f16e-4912-9e92-75c3777b4102",
+      "oracleId": "eb1dfa29-7371-4cb6-bfa2-16f7820b69be",
+      "name": "Refute",
+      "manaValue": 3,
+      "colors": [
+        "U"
+      ],
+      "colorIdentity": [
+        "U"
+      ],
+      "set": "trc",
+      "collectorNumber": "579",
+      "scryfallUrl": "https://scryfall.com/card/trc/579/refute",
+      "faces": [
+        {
+          "name": "Refute",
+          "manaCost": "{1}{U}{U}",
+          "typeLine": "Instant",
+          "oracleText": "Counter target spell. Draw a card, then discard a card.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/b/3/b3ef9271-f16e-4912-9e92-75c3777b4102.jpg?1785981177",
+            "normal": "https://cards.scryfall.io/normal/front/b/3/b3ef9271-f16e-4912-9e92-75c3777b4102.jpg?1785981177",
+            "large": "https://cards.scryfall.io/large/front/b/3/b3ef9271-f16e-4912-9e92-75c3777b4102.jpg?1785981177",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/b/3/b3ef9271-f16e-4912-9e92-75c3777b4102.jpg?1785981177"
+          }
+        }
+      ]
+    },
+    "[\"Sandman's Quicksand\",null,null]": {
+      "id": "b7795e17-6717-464c-9ae3-20da52ba005a",
+      "oracleId": "f2b376d2-a2f4-4d23-a1fb-eb7b6ebd0b7a",
+      "name": "Sandman's Quicksand",
+      "manaValue": 3,
+      "colors": [
+        "B"
+      ],
+      "colorIdentity": [
+        "B"
+      ],
+      "set": "spm",
+      "collectorNumber": "63",
+      "scryfallUrl": "https://scryfall.com/card/spm/63/sandmans-quicksand",
+      "faces": [
+        {
+          "name": "Sandman's Quicksand",
+          "manaCost": "{1}{B}{B}",
+          "typeLine": "Sorcery",
+          "oracleText": "Mayhem {3}{B} (You may cast this card from your graveyard for {3}{B} if you discarded it this turn. Timing rules still apply.)\nAll creatures get -2/-2 until end of turn. If this spell's mayhem cost was paid, creatures your opponents control get -2/-2 until end of turn instead.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/b/7/b7795e17-6717-464c-9ae3-20da52ba005a.jpg?1783905343",
+            "normal": "https://cards.scryfall.io/normal/front/b/7/b7795e17-6717-464c-9ae3-20da52ba005a.jpg?1783905343",
+            "large": "https://cards.scryfall.io/large/front/b/7/b7795e17-6717-464c-9ae3-20da52ba005a.jpg?1783905343",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/b/7/b7795e17-6717-464c-9ae3-20da52ba005a.jpg?1783905343"
+          }
+        }
+      ]
+    },
+    "[\"Scorpion, Seething Striker\",null,null]": {
+      "id": "cf407e08-b27f-42ba-b824-75846a80e238",
+      "oracleId": "c357230a-afde-4c2a-b390-9f6928599236",
+      "name": "Scorpion, Seething Striker",
+      "manaValue": 4,
+      "colors": [
+        "B"
+      ],
+      "colorIdentity": [
+        "B"
+      ],
+      "set": "spm",
+      "collectorNumber": "64",
+      "scryfallUrl": "https://scryfall.com/card/spm/64/scorpion-seething-striker",
+      "faces": [
+        {
+          "name": "Scorpion, Seething Striker",
+          "manaCost": "{3}{B}",
+          "typeLine": "Legendary Creature — Scorpion Human Villain",
+          "oracleText": "Deathtouch\nAt the beginning of your end step, if a creature died this turn, target creature you control connives. (Draw a card, then discard a card. If you discarded a nonland card, put a +1/+1 counter on that creature.)",
+          "power": "3",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/c/f/cf407e08-b27f-42ba-b824-75846a80e238.jpg?1783905342",
+            "normal": "https://cards.scryfall.io/normal/front/c/f/cf407e08-b27f-42ba-b824-75846a80e238.jpg?1783905342",
+            "large": "https://cards.scryfall.io/large/front/c/f/cf407e08-b27f-42ba-b824-75846a80e238.jpg?1783905342",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/c/f/cf407e08-b27f-42ba-b824-75846a80e238.jpg?1783905342"
+          }
+        }
+      ]
+    },
+    "[\"Shadow of the Goblin\",null,null]": {
+      "id": "854b6898-c480-435b-8952-a077c7977cec",
+      "oracleId": "f343b6f9-41c3-419b-a57c-a7b08603ef5c",
+      "name": "Shadow of the Goblin",
+      "manaValue": 2,
+      "colors": [
+        "R"
+      ],
+      "colorIdentity": [
+        "R"
+      ],
+      "set": "spm",
+      "collectorNumber": "87",
+      "scryfallUrl": "https://scryfall.com/card/spm/87/shadow-of-the-goblin",
+      "faces": [
+        {
+          "name": "Shadow of the Goblin",
+          "manaCost": "{1}{R}",
+          "typeLine": "Enchantment",
+          "oracleText": "Unreliable Visions — At the beginning of your first main phase, discard a card. If you do, draw a card.\nUndying Vengeance — Whenever you play a land or cast a spell from anywhere other than your hand, this enchantment deals 1 damage to each opponent.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/8/5/854b6898-c480-435b-8952-a077c7977cec.jpg?1783905334",
+            "normal": "https://cards.scryfall.io/normal/front/8/5/854b6898-c480-435b-8952-a077c7977cec.jpg?1783905334",
+            "large": "https://cards.scryfall.io/large/front/8/5/854b6898-c480-435b-8952-a077c7977cec.jpg?1783905334",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/8/5/854b6898-c480-435b-8952-a077c7977cec.jpg?1783905334"
+          }
+        }
+      ]
+    },
+    "[\"Shatter the Oath\",null,null]": {
+      "id": "cc79f0f7-0a09-4a74-b2b9-cc1ce608d89f",
+      "oracleId": "f545870d-b628-4acb-88c7-37c2d72a5a85",
+      "name": "Shatter the Oath",
+      "manaValue": 5,
+      "colors": [
+        "B"
+      ],
+      "colorIdentity": [
+        "B"
+      ],
+      "set": "woe",
+      "collectorNumber": "106",
+      "scryfallUrl": "https://scryfall.com/card/woe/106/shatter-the-oath",
+      "faces": [
+        {
+          "name": "Shatter the Oath",
+          "manaCost": "{3}{B}{B}",
+          "typeLine": "Sorcery",
+          "oracleText": "Destroy target creature or enchantment. Create a Wicked Role token attached to up to one target creature you control. (If you control another Role on it, put that one into the graveyard. Enchanted creature gets +1/+1. When this token is put into a graveyard, each opponent loses 1 life.)",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/c/c/cc79f0f7-0a09-4a74-b2b9-cc1ce608d89f.jpg?1783915102",
+            "normal": "https://cards.scryfall.io/normal/front/c/c/cc79f0f7-0a09-4a74-b2b9-cc1ce608d89f.jpg?1783915102",
+            "large": "https://cards.scryfall.io/large/front/c/c/cc79f0f7-0a09-4a74-b2b9-cc1ce608d89f.jpg?1783915102",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/c/c/cc79f0f7-0a09-4a74-b2b9-cc1ce608d89f.jpg?1783915102"
+          }
+        }
+      ]
+    },
+    "[\"Shriek, Treblemaker\",null,null]": {
+      "id": "01f1900e-b10f-47dd-8b3d-6913fa661186",
+      "oracleId": "5773ae05-44bc-423c-846c-f323dd8a5079",
+      "name": "Shriek, Treblemaker",
+      "manaValue": 3,
+      "colors": [
+        "B",
+        "R"
+      ],
+      "colorIdentity": [
+        "B",
+        "R"
+      ],
+      "set": "spm",
+      "collectorNumber": "144",
+      "scryfallUrl": "https://scryfall.com/card/spm/144/shriek-treblemaker",
+      "faces": [
+        {
+          "name": "Shriek, Treblemaker",
+          "manaCost": "{2}{B/R}",
+          "typeLine": "Legendary Creature — Mutant Villain",
+          "oracleText": "At the beginning of your first main phase, you may discard a card. When you do, target creature can't block this turn.\nSonic Blast — Whenever a creature an opponent controls dies, Shriek deals 1 damage to that player.",
+          "power": "2",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/0/1/01f1900e-b10f-47dd-8b3d-6913fa661186.jpg?1783905312",
+            "normal": "https://cards.scryfall.io/normal/front/0/1/01f1900e-b10f-47dd-8b3d-6913fa661186.jpg?1783905312",
+            "large": "https://cards.scryfall.io/large/front/0/1/01f1900e-b10f-47dd-8b3d-6913fa661186.jpg?1783905312",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/0/1/01f1900e-b10f-47dd-8b3d-6913fa661186.jpg?1783905312"
+          }
+        }
+      ]
+    },
+    "[\"Sinister Hideout\",null,null]": {
+      "id": "23190d7e-5165-49bd-b307-bf81877d228d",
+      "oracleId": "80f08b47-a237-4efd-8d86-dfe35a816b0e",
+      "name": "Sinister Hideout",
+      "manaValue": 0,
+      "colors": [],
+      "colorIdentity": [
+        "B",
+        "U"
+      ],
+      "set": "spm",
+      "collectorNumber": "184",
+      "scryfallUrl": "https://scryfall.com/card/spm/184/sinister-hideout",
+      "faces": [
+        {
+          "name": "Sinister Hideout",
+          "manaCost": "",
+          "typeLine": "Land",
+          "oracleText": "This land enters tapped.\n{T}: Add {U} or {B}.\n{4}, {T}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/2/3/23190d7e-5165-49bd-b307-bf81877d228d.jpg?1783905298",
+            "normal": "https://cards.scryfall.io/normal/front/2/3/23190d7e-5165-49bd-b307-bf81877d228d.jpg?1783905298",
+            "large": "https://cards.scryfall.io/large/front/2/3/23190d7e-5165-49bd-b307-bf81877d228d.jpg?1783905298",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/2/3/23190d7e-5165-49bd-b307-bf81877d228d.jpg?1783905298"
+          }
+        }
+      ]
+    },
+    "[\"Spider-Slayer, Hatred Honed\",null,null]": {
+      "id": "ac37ca6f-a6ee-4dfb-949f-2562f98d09d0",
+      "oracleId": "ca68f436-2522-4007-87bf-2669c7743db0",
+      "name": "Spider-Slayer, Hatred Honed",
+      "manaValue": 2,
+      "colors": [],
+      "colorIdentity": [],
+      "set": "spm",
+      "collectorNumber": "175",
+      "scryfallUrl": "https://scryfall.com/card/spm/175/spider-slayer-hatred-honed",
+      "faces": [
+        {
+          "name": "Spider-Slayer, Hatred Honed",
+          "manaCost": "{2}",
+          "typeLine": "Legendary Artifact Creature — Human Villain",
+          "oracleText": "Whenever Spider-Slayer deals damage to a Spider, destroy that creature.\n{6}, Exile this card from your graveyard: Create two tapped 1/1 colorless Robot artifact creature tokens with flying.",
+          "power": "2",
+          "toughness": "1",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/a/c/ac37ca6f-a6ee-4dfb-949f-2562f98d09d0.jpg?1783905300",
+            "normal": "https://cards.scryfall.io/normal/front/a/c/ac37ca6f-a6ee-4dfb-949f-2562f98d09d0.jpg?1783905300",
+            "large": "https://cards.scryfall.io/large/front/a/c/ac37ca6f-a6ee-4dfb-949f-2562f98d09d0.jpg?1783905300",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/a/c/ac37ca6f-a6ee-4dfb-949f-2562f98d09d0.jpg?1783905300"
+          }
+        }
+      ]
+    },
+    "[\"Stegron the Dinosaur Man\",null,null]": {
+      "id": "5fef478f-3cb4-4b1f-9544-d7690d2b5144",
+      "oracleId": "5c94b616-8edf-465c-b316-4599df95c52a",
+      "name": "Stegron the Dinosaur Man",
+      "manaValue": 5,
+      "colors": [
+        "R"
+      ],
+      "colorIdentity": [
+        "R"
+      ],
+      "set": "msc",
+      "collectorNumber": "810",
+      "scryfallUrl": "https://scryfall.com/card/msc/810/stegron-the-dinosaur-man",
+      "faces": [
+        {
+          "name": "Stegron the Dinosaur Man",
+          "manaCost": "{4}{R}",
+          "typeLine": "Legendary Creature — Dinosaur Villain",
+          "oracleText": "Menace (This creature can't be blocked except by two or more creatures.)\nDinosaur Formula — {1}{R}, Discard this card: Until end of turn, target creature you control gets +3/+1 and becomes a Dinosaur in addition to its other types.",
+          "power": "5",
+          "toughness": "4",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/5/f/5fef478f-3cb4-4b1f-9544-d7690d2b5144.jpg?1783903006",
+            "normal": "https://cards.scryfall.io/normal/front/5/f/5fef478f-3cb4-4b1f-9544-d7690d2b5144.jpg?1783903006",
+            "large": "https://cards.scryfall.io/large/front/5/f/5fef478f-3cb4-4b1f-9544-d7690d2b5144.jpg?1783903006",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/5/f/5fef478f-3cb4-4b1f-9544-d7690d2b5144.jpg?1783903006"
+          }
+        }
+      ]
+    },
+    "[\"Superior Foes of Spider-Man\",null,null]": {
+      "id": "bb759a0b-df7b-43c8-8e8e-bd52535cdbc0",
+      "oracleId": "a6a7af21-e52c-4f7f-a57f-bd365d075966",
+      "name": "Superior Foes of Spider-Man",
+      "manaValue": 3,
+      "colors": [
+        "R"
+      ],
+      "colorIdentity": [
+        "R"
+      ],
+      "set": "msc",
+      "collectorNumber": "167",
+      "scryfallUrl": "https://scryfall.com/card/msc/167/superior-foes-of-spider-man",
+      "faces": [
+        {
+          "name": "Superior Foes of Spider-Man",
+          "manaCost": "{2}{R}",
+          "typeLine": "Creature — Human Rogue Villain",
+          "oracleText": "Trample\nWhenever you cast a spell with mana value 4 or greater, you may exile the top card of your library. If you do, you may play that card until you exile another card with this creature.",
+          "power": "3",
+          "toughness": "3",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/b/b/bb759a0b-df7b-43c8-8e8e-bd52535cdbc0.jpg?1783903232",
+            "normal": "https://cards.scryfall.io/normal/front/b/b/bb759a0b-df7b-43c8-8e8e-bd52535cdbc0.jpg?1783903232",
+            "large": "https://cards.scryfall.io/large/front/b/b/bb759a0b-df7b-43c8-8e8e-bd52535cdbc0.jpg?1783903232",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/b/b/bb759a0b-df7b-43c8-8e8e-bd52535cdbc0.jpg?1783903232"
+          }
+        }
+      ]
+    },
+    "[\"Swarm, Being of Bees\",null,null]": {
+      "id": "8a89d8ca-d084-415a-9247-90902f8bb541",
+      "oracleId": "10c8cf3b-2530-49e7-b38e-95cdaae8a6e7",
+      "name": "Swarm, Being of Bees",
+      "manaValue": 3,
+      "colors": [
+        "B"
+      ],
+      "colorIdentity": [
+        "B"
+      ],
+      "set": "msc",
+      "collectorNumber": "799",
+      "scryfallUrl": "https://scryfall.com/card/msc/799/swarm-being-of-bees",
+      "faces": [
+        {
+          "name": "Swarm, Being of Bees",
+          "manaCost": "{2}{B}",
+          "typeLine": "Legendary Creature — Insect Villain",
+          "oracleText": "Flash\nFlying\nMayhem {B} (You may cast this card from your graveyard for {B} if you discarded it this turn. Timing rules still apply.)",
+          "power": "2",
+          "toughness": "2",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/8/a/8a89d8ca-d084-415a-9247-90902f8bb541.jpg?1783903012",
+            "normal": "https://cards.scryfall.io/normal/front/8/a/8a89d8ca-d084-415a-9247-90902f8bb541.jpg?1783903012",
+            "large": "https://cards.scryfall.io/large/front/8/a/8a89d8ca-d084-415a-9247-90902f8bb541.jpg?1783903012",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/8/a/8a89d8ca-d084-415a-9247-90902f8bb541.jpg?1783903012"
+          }
+        }
+      ]
+    },
+    "[\"Swiftwater Cliffs\",null,null]": {
+      "id": "ca53fb19-b8ca-485b-af1a-5117ae54bfe3",
+      "oracleId": "2f4ad084-2062-44c0-9975-15f100204531",
+      "name": "Swiftwater Cliffs",
+      "manaValue": 0,
+      "colors": [],
+      "colorIdentity": [
+        "R",
+        "U"
+      ],
+      "set": "tdm",
+      "collectorNumber": "268",
+      "scryfallUrl": "https://scryfall.com/card/tdm/268/swiftwater-cliffs",
+      "faces": [
+        {
+          "name": "Swiftwater Cliffs",
+          "manaCost": "",
+          "typeLine": "Land",
+          "oracleText": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {U} or {R}.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/c/a/ca53fb19-b8ca-485b-af1a-5117ae54bfe3.jpg?1783907271",
+            "normal": "https://cards.scryfall.io/normal/front/c/a/ca53fb19-b8ca-485b-af1a-5117ae54bfe3.jpg?1783907271",
+            "large": "https://cards.scryfall.io/large/front/c/a/ca53fb19-b8ca-485b-af1a-5117ae54bfe3.jpg?1783907271",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/c/a/ca53fb19-b8ca-485b-af1a-5117ae54bfe3.jpg?1783907271"
+          }
+        }
+      ]
+    },
+    "[\"Symbiote Spawn\",null,null]": {
+      "id": "6a79e848-ca3e-48d6-8522-f564f6f3e908",
+      "oracleId": "7c3ff360-461a-44f3-a8f2-eb061b149cf5",
+      "name": "Symbiote Spawn",
+      "manaValue": 3,
+      "colors": [
+        "B"
+      ],
+      "colorIdentity": [
+        "B"
+      ],
+      "set": "spe",
+      "collectorNumber": "11",
+      "scryfallUrl": "https://scryfall.com/card/spe/11/symbiote-spawn",
+      "faces": [
+        {
+          "name": "Symbiote Spawn",
+          "manaCost": "{2}{B}",
+          "typeLine": "Creature — Symbiote Villain",
+          "oracleText": "When this creature dies, each opponent loses 2 life and you gain 2 life.",
+          "power": "3",
+          "toughness": "2",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/6/a/6a79e848-ca3e-48d6-8522-f564f6f3e908.jpg?1783905372",
+            "normal": "https://cards.scryfall.io/normal/front/6/a/6a79e848-ca3e-48d6-8522-f564f6f3e908.jpg?1783905372",
+            "large": "https://cards.scryfall.io/large/front/6/a/6a79e848-ca3e-48d6-8522-f564f6f3e908.jpg?1783905372",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/6/a/6a79e848-ca3e-48d6-8522-f564f6f3e908.jpg?1783905372"
+          }
+        }
+      ]
+    },
+    "[\"Temple of Epiphany\",null,null]": {
+      "id": "cc63cd97-de9e-4d31-babb-aaad1277169e",
+      "oracleId": "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+      "name": "Temple of Epiphany",
+      "manaValue": 0,
+      "colors": [],
+      "colorIdentity": [
+        "R",
+        "U"
+      ],
+      "set": "soc",
+      "collectorNumber": "412",
+      "scryfallUrl": "https://scryfall.com/card/soc/412/temple-of-epiphany",
+      "faces": [
+        {
+          "name": "Temple of Epiphany",
+          "manaCost": "",
+          "typeLine": "Land",
+          "oracleText": "This land enters tapped.\nWhen this land enters, scry 1. (Look at the top card of your library. You may put that card on the bottom.)\n{T}: Add {U} or {R}.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/c/c/cc63cd97-de9e-4d31-babb-aaad1277169e.jpg?1783903716",
+            "normal": "https://cards.scryfall.io/normal/front/c/c/cc63cd97-de9e-4d31-babb-aaad1277169e.jpg?1783903716",
+            "large": "https://cards.scryfall.io/large/front/c/c/cc63cd97-de9e-4d31-babb-aaad1277169e.jpg?1783903716",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/c/c/cc63cd97-de9e-4d31-babb-aaad1277169e.jpg?1783903716"
+          }
+        }
+      ]
+    },
+    "[\"Temple of Malice\",null,null]": {
+      "id": "33d15edb-8d85-4fb4-a9e8-957105ca4511",
+      "oracleId": "7c439c18-31dc-41fe-b03d-3fca06e6fc0b",
+      "name": "Temple of Malice",
+      "manaValue": 0,
+      "colors": [],
+      "colorIdentity": [
+        "B",
+        "R"
+      ],
+      "set": "trc",
+      "collectorNumber": "567",
+      "scryfallUrl": "https://scryfall.com/card/trc/567/temple-of-malice",
+      "faces": [
+        {
+          "name": "Temple of Malice",
+          "manaCost": "",
+          "typeLine": "Land",
+          "oracleText": "This land enters tapped.\nWhen this land enters, scry 1. (Look at the top card of your library. You may put that card on the bottom.)\n{T}: Add {B} or {R}.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/3/3/33d15edb-8d85-4fb4-a9e8-957105ca4511.jpg?1793197619",
+            "normal": "https://cards.scryfall.io/normal/front/3/3/33d15edb-8d85-4fb4-a9e8-957105ca4511.jpg?1793197619",
+            "large": "https://cards.scryfall.io/large/front/3/3/33d15edb-8d85-4fb4-a9e8-957105ca4511.jpg?1793197619",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/3/3/33d15edb-8d85-4fb4-a9e8-957105ca4511.jpg?1793197619"
+          }
+        }
+      ]
+    },
+    "[\"The Death of Gwen Stacy\",null,null]": {
+      "id": "690f1f31-f8c5-4336-9ec9-72ff761e3adc",
+      "oracleId": "2624b5c5-ba59-4e20-8e66-e463268366e4",
+      "name": "The Death of Gwen Stacy",
+      "manaValue": 3,
+      "colors": [
+        "B"
+      ],
+      "colorIdentity": [
+        "B"
+      ],
+      "set": "spm",
+      "collectorNumber": "54",
+      "scryfallUrl": "https://scryfall.com/card/spm/54/the-death-of-gwen-stacy",
+      "faces": [
+        {
+          "name": "The Death of Gwen Stacy",
+          "manaCost": "{2}{B}",
+          "typeLine": "Enchantment — Saga",
+          "oracleText": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Destroy target creature.\nII — Each player may discard a card. Each player who doesn't loses 3 life.\nIII — Exile any number of target players' graveyards.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/6/9/690f1f31-f8c5-4336-9ec9-72ff761e3adc.jpg?1783905346",
+            "normal": "https://cards.scryfall.io/normal/front/6/9/690f1f31-f8c5-4336-9ec9-72ff761e3adc.jpg?1783905346",
+            "large": "https://cards.scryfall.io/large/front/6/9/690f1f31-f8c5-4336-9ec9-72ff761e3adc.jpg?1783905346",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/6/9/690f1f31-f8c5-4336-9ec9-72ff761e3adc.jpg?1783905346"
+          }
+        }
+      ]
+    },
+    "[\"Thirst for Identity\",null,null]": {
+      "id": "c3949f8c-d1c5-45c2-80ed-a57f4f9af86e",
+      "oracleId": "045ece1e-23aa-4122-8726-86b2af4345ba",
+      "name": "Thirst for Identity",
+      "manaValue": 3,
+      "colors": [
+        "U"
+      ],
+      "colorIdentity": [
+        "U"
+      ],
+      "set": "ecl",
+      "collectorNumber": "79",
+      "scryfallUrl": "https://scryfall.com/card/ecl/79/thirst-for-identity",
+      "faces": [
+        {
+          "name": "Thirst for Identity",
+          "manaCost": "{2}{U}",
+          "typeLine": "Instant",
+          "oracleText": "Draw three cards. Then discard two cards unless you discard a creature card.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/c/3/c3949f8c-d1c5-45c2-80ed-a57f4f9af86e.jpg?1783904479",
+            "normal": "https://cards.scryfall.io/normal/front/c/3/c3949f8c-d1c5-45c2-80ed-a57f4f9af86e.jpg?1783904479",
+            "large": "https://cards.scryfall.io/large/front/c/3/c3949f8c-d1c5-45c2-80ed-a57f4f9af86e.jpg?1783904479",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/c/3/c3949f8c-d1c5-45c2-80ed-a57f4f9af86e.jpg?1783904479"
+          }
+        }
+      ]
+    },
+    "[\"Thrill of Possibility\",null,null]": {
+      "id": "ddb01913-ad41-4a20-bef0-cf8412cce39c",
+      "oracleId": "1cb0610b-a731-42c2-b93f-0a29f63cebf4",
+      "name": "Thrill of Possibility",
+      "manaValue": 2,
+      "colors": [
+        "R"
+      ],
+      "colorIdentity": [
+        "R"
+      ],
+      "set": "trc",
+      "collectorNumber": "455",
+      "scryfallUrl": "https://scryfall.com/card/trc/455/thrill-of-possibility",
+      "faces": [
+        {
+          "name": "Thrill of Possibility",
+          "manaCost": "{1}{R}",
+          "typeLine": "Instant",
+          "oracleText": "As an additional cost to cast this spell, discard a card.\nDraw two cards.",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/d/d/ddb01913-ad41-4a20-bef0-cf8412cce39c.jpg?1793111905",
+            "normal": "https://cards.scryfall.io/normal/front/d/d/ddb01913-ad41-4a20-bef0-cf8412cce39c.jpg?1793111905",
+            "large": "https://cards.scryfall.io/large/front/d/d/ddb01913-ad41-4a20-bef0-cf8412cce39c.jpg?1793111905",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/d/d/ddb01913-ad41-4a20-bef0-cf8412cce39c.jpg?1793111905"
+          }
+        }
+      ]
+    },
+    "[\"Tombstone, Career Criminal\",null,null]": {
+      "id": "d3cd086b-8ffe-452f-9bb1-cc235058a3af",
+      "oracleId": "6ad2cbb6-2291-420c-bfc8-ed3f079b59bf",
+      "name": "Tombstone, Career Criminal",
+      "manaValue": 3,
+      "colors": [
+        "B"
+      ],
+      "colorIdentity": [
+        "B"
+      ],
+      "set": "msc",
+      "collectorNumber": "160",
+      "scryfallUrl": "https://scryfall.com/card/msc/160/tombstone-career-criminal",
+      "faces": [
+        {
+          "name": "Tombstone, Career Criminal",
+          "manaCost": "{2}{B}",
+          "typeLine": "Legendary Creature — Human Villain",
+          "oracleText": "When Tombstone enters, return target Villain card from your graveyard to your hand.\nVillain spells you cast cost {1} less to cast.",
+          "power": "2",
+          "toughness": "2",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/d/3/d3cd086b-8ffe-452f-9bb1-cc235058a3af.jpg?1783903236",
+            "normal": "https://cards.scryfall.io/normal/front/d/3/d3cd086b-8ffe-452f-9bb1-cc235058a3af.jpg?1783903236",
+            "large": "https://cards.scryfall.io/large/front/d/3/d3cd086b-8ffe-452f-9bb1-cc235058a3af.jpg?1783903236",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/d/3/d3cd086b-8ffe-452f-9bb1-cc235058a3af.jpg?1783903236"
+          }
+        }
+      ]
+    },
+    "[\"Treasure Dredger\",null,null]": {
+      "id": "c88df498-147c-4609-8a94-d8d10a87e37c",
+      "oracleId": "9a691e96-fb47-4c23-a063-3b287c51147b",
+      "name": "Treasure Dredger",
+      "manaValue": 2,
+      "colors": [
+        "B"
+      ],
+      "colorIdentity": [
+        "B"
+      ],
+      "set": "otj",
+      "collectorNumber": "110",
+      "scryfallUrl": "https://scryfall.com/card/otj/110/treasure-dredger",
+      "faces": [
+        {
+          "name": "Treasure Dredger",
+          "manaCost": "{1}{B}",
+          "typeLine": "Creature — Human Rogue",
+          "oracleText": "{1}, {T}, Pay 1 life: Create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+          "power": "2",
+          "toughness": "2",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/c/8/c88df498-147c-4609-8a94-d8d10a87e37c.jpg?1783911826",
+            "normal": "https://cards.scryfall.io/normal/front/c/8/c88df498-147c-4609-8a94-d8d10a87e37c.jpg?1783911826",
+            "large": "https://cards.scryfall.io/large/front/c/8/c88df498-147c-4609-8a94-d8d10a87e37c.jpg?1783911826",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/c/8/c88df498-147c-4609-8a94-d8d10a87e37c.jpg?1783911826"
+          }
+        }
+      ]
+    },
+    "[\"Ultimate Green Goblin\",null,null]": {
+      "id": "e82d3f71-8404-40e7-b7fa-35713d1b384e",
+      "oracleId": "b5b43d01-fce6-4a00-9c19-7a7e2a09d833",
+      "name": "Ultimate Green Goblin",
+      "manaValue": 3,
+      "colors": [
+        "B",
+        "R"
+      ],
+      "colorIdentity": [
+        "B",
+        "R"
+      ],
+      "set": "spm",
+      "collectorNumber": "157",
+      "scryfallUrl": "https://scryfall.com/card/spm/157/ultimate-green-goblin",
+      "faces": [
+        {
+          "name": "Ultimate Green Goblin",
+          "manaCost": "{1}{B/R}{B/R}",
+          "typeLine": "Legendary Creature — Goblin Villain",
+          "oracleText": "At the beginning of your upkeep, discard a card, then create a Treasure token.\nMayhem {2}{B/R} (You may cast this card from your graveyard for {2}{B/R} if you discarded it this turn. Timing rules still apply.)",
+          "power": "5",
+          "toughness": "4",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/e/8/e82d3f71-8404-40e7-b7fa-35713d1b384e.jpg?1783905308",
+            "normal": "https://cards.scryfall.io/normal/front/e/8/e82d3f71-8404-40e7-b7fa-35713d1b384e.jpg?1783905308",
+            "large": "https://cards.scryfall.io/large/front/e/8/e82d3f71-8404-40e7-b7fa-35713d1b384e.jpg?1783905308",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/e/8/e82d3f71-8404-40e7-b7fa-35713d1b384e.jpg?1783905308"
+          }
+        }
+      ]
+    },
+    "[\"Unstable Experiment\",null,null]": {
+      "id": "4972517e-3d3f-40aa-84c5-5481c54b6f81",
+      "oracleId": "5b7bbc76-22cc-482e-8d65-34cff34c93c8",
+      "name": "Unstable Experiment",
+      "manaValue": 2,
+      "colors": [
+        "U"
+      ],
+      "colorIdentity": [
+        "U"
+      ],
+      "set": "msc",
+      "collectorNumber": "789",
+      "scryfallUrl": "https://scryfall.com/card/msc/789/unstable-experiment",
+      "faces": [
+        {
+          "name": "Unstable Experiment",
+          "manaCost": "{1}{U}",
+          "typeLine": "Instant",
+          "oracleText": "Target player draws a card, then up to one target creature you control connives. (Draw a card, then discard a card. If you discarded a nonland card, put a +1/+1 counter on that creature.)",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/4/9/4972517e-3d3f-40aa-84c5-5481c54b6f81.jpg?1783903015",
+            "normal": "https://cards.scryfall.io/normal/front/4/9/4972517e-3d3f-40aa-84c5-5481c54b6f81.jpg?1783903015",
+            "large": "https://cards.scryfall.io/large/front/4/9/4972517e-3d3f-40aa-84c5-5481c54b6f81.jpg?1783903015",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/4/9/4972517e-3d3f-40aa-84c5-5481c54b6f81.jpg?1783903015"
+          }
+        }
+      ]
+    },
+    "[\"Venom, Eddie Brock\",null,null]": {
+      "id": "eab647ce-fe86-450d-b5e8-ebcda631f6a1",
+      "oracleId": "9132d7e6-7190-45e1-9c57-8fe2e5d0f2f2",
+      "name": "Venom, Eddie Brock",
+      "manaValue": 6,
+      "colors": [
+        "B"
+      ],
+      "colorIdentity": [
+        "B"
+      ],
+      "set": "spe",
+      "collectorNumber": "12",
+      "scryfallUrl": "https://scryfall.com/card/spe/12/venom-eddie-brock",
+      "faces": [
+        {
+          "name": "Venom, Eddie Brock",
+          "manaCost": "{4}{B}{B}",
+          "typeLine": "Legendary Creature — Symbiote Villain",
+          "oracleText": "Menace (This creature can't be blocked except by two or more creatures.)\nWhenever another creature dies, put a +1/+1 counter on Venom. If that creature was a Villain, draw a card.",
+          "power": "6",
+          "toughness": "4",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/e/a/eab647ce-fe86-450d-b5e8-ebcda631f6a1.jpg?1783905371",
+            "normal": "https://cards.scryfall.io/normal/front/e/a/eab647ce-fe86-450d-b5e8-ebcda631f6a1.jpg?1783905371",
+            "large": "https://cards.scryfall.io/large/front/e/a/eab647ce-fe86-450d-b5e8-ebcda631f6a1.jpg?1783905371",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/e/a/eab647ce-fe86-450d-b5e8-ebcda631f6a1.jpg?1783905371"
+          }
+        }
+      ]
+    },
+    "[\"Venom, Evil Unleashed\",null,null]": {
+      "id": "78fcfdd0-7744-4fed-83dc-6b9a3235ab6f",
+      "oracleId": "6731d861-cc52-4a2e-8c33-154681fd50e4",
+      "name": "Venom, Evil Unleashed",
+      "manaValue": 5,
+      "colors": [
+        "B"
+      ],
+      "colorIdentity": [
+        "B"
+      ],
+      "set": "msc",
+      "collectorNumber": "800",
+      "scryfallUrl": "https://scryfall.com/card/msc/800/venom-evil-unleashed",
+      "faces": [
+        {
+          "name": "Venom, Evil Unleashed",
+          "manaCost": "{4}{B}",
+          "typeLine": "Legendary Creature — Symbiote Villain",
+          "oracleText": "Deathtouch\n{2}{B}, Exile this card from your graveyard: Put two +1/+1 counters on target creature. It gains deathtouch until end of turn. Activate only as a sorcery.",
+          "power": "4",
+          "toughness": "5",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/7/8/78fcfdd0-7744-4fed-83dc-6b9a3235ab6f.jpg?1783903011",
+            "normal": "https://cards.scryfall.io/normal/front/7/8/78fcfdd0-7744-4fed-83dc-6b9a3235ab6f.jpg?1783903011",
+            "large": "https://cards.scryfall.io/large/front/7/8/78fcfdd0-7744-4fed-83dc-6b9a3235ab6f.jpg?1783903011",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/7/8/78fcfdd0-7744-4fed-83dc-6b9a3235ab6f.jpg?1783903011"
+          }
+        }
+      ]
+    },
+    "[\"Vulture, Scheming Scavenger\",null,null]": {
+      "id": "e29281be-e722-4149-93a0-6dd3f0f64253",
+      "oracleId": "0409765a-bbb4-465e-99b3-3687bffc3cf9",
+      "name": "Vulture, Scheming Scavenger",
+      "manaValue": 6,
+      "colors": [
+        "B",
+        "U"
+      ],
+      "colorIdentity": [
+        "B",
+        "U"
+      ],
+      "set": "spm",
+      "collectorNumber": "158",
+      "scryfallUrl": "https://scryfall.com/card/spm/158/vulture-scheming-scavenger",
+      "faces": [
+        {
+          "name": "Vulture, Scheming Scavenger",
+          "manaCost": "{5}{U/B}",
+          "typeLine": "Legendary Creature — Human Artificer Villain",
+          "oracleText": "Flying\nWhenever Vulture attacks, other Villains you control gain flying until end of turn.",
+          "power": "4",
+          "toughness": "6",
+          "images": {
+            "small": "https://cards.scryfall.io/small/front/e/2/e29281be-e722-4149-93a0-6dd3f0f64253.jpg?1783905308",
+            "normal": "https://cards.scryfall.io/normal/front/e/2/e29281be-e722-4149-93a0-6dd3f0f64253.jpg?1783905308",
+            "large": "https://cards.scryfall.io/large/front/e/2/e29281be-e722-4149-93a0-6dd3f0f64253.jpg?1783905308",
+            "artCrop": "https://cards.scryfall.io/art_crop/front/e/2/e29281be-e722-4149-93a0-6dd3f0f64253.jpg?1783905308"
           }
         }
       ]

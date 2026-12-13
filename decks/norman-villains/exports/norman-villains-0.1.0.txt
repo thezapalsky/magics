@@ -1,0 +1,83 @@
+// COMMANDER
+1 Norman Osborn // Green Goblin
+
+// DECK
+1 Black Cat, Cunning Thief
+1 Green Goblin, Nemesis
+1 Green Goblin, Revenant
+1 Ultimate Green Goblin
+1 Hobgoblin, Mantled Marauder
+1 Venom, Eddie Brock
+1 Venom, Evil Unleashed
+1 Carnage, Crimson Chaos
+1 Grendel, Spawn of Knull
+1 Doc Ock, Sinister Scientist
+1 Doctor Octopus, Master Planner
+1 Lady Octopus, Inspired Inventor
+1 Beetle, Legacy Criminal
+1 Chameleon, Master of Disguise
+1 Electro, Assaulting Battery
+1 Hydro-Man, Fluid Felon
+1 Morbius the Living Vampire
+1 Morlun, Devourer of Spiders
+1 Mysterio, Master of Illusion
+1 Prowler, Clawed Thief
+1 Scorpion, Seething Striker
+1 Shriek, Treblemaker
+1 Spider-Slayer, Hatred Honed
+1 Stegron the Dinosaur Man
+1 Swarm, Being of Bees
+1 Tombstone, Career Criminal
+1 Vulture, Scheming Scavenger
+
+1 Alchemax Slayer-Bots
+1 Common Crook
+1 Doc Ock's Henchmen
+1 Flying Octobot
+1 Inner Demons Gangsters
+1 Mechanical Mobster
+1 Merciless Enforcers
+1 Mob Lookout
+1 Mysterio's Phantasm
+1 Superior Foes of Spider-Man
+1 Symbiote Spawn
+
+1 Goldvein Pick
+1 Hedron Archive
+1 Moonsnare Prototype
+1 Peter Parker's Camera
+1 Treasure Dredger
+
+1 Demand Answers
+1 Shadow of the Goblin
+1 Thirst for Identity
+1 Thrill of Possibility
+1 Unstable Experiment
+
+1 Abrade
+1 Imprisoned in the Moon
+1 Lethal Protection
+1 Pumpkin Bombardment
+1 Ral and the Implicit Maze
+1 Refute
+1 Sandman's Quicksand
+1 Shatter the Oath
+1 The Death of Gwen Stacy
+
+1 Dose of Dawnglow
+1 Double Trouble
+1 Prison Break
+
+1 Bloodfell Caves
+1 Dismal Backwater
+1 Multiversal Passage
+1 Murky Sewer
+1 Ominous Asylum
+1 Sinister Hideout
+1 Swiftwater Cliffs
+1 Temple of Epiphany
+1 Temple of Malice
+1 Vibrant Cityscape
+12 Island
+9 Swamp
+8 Mountain

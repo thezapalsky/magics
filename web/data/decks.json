@@ -27,18 +27,6 @@
     ]
   },
   {
-    "id": "angels",
-    "title": "Angels",
-    "subtitle": "Giada, Font of Hope",
-    "medium": "Paper",
-    "format": "Commander",
-    "description": "Calling All Angels: the supplied mono-white Giada Commander list.",
-    "defaultVersion": "0.1.0",
-    "versions": [
-      { "version": "0.1.0", "status": "Saved list", "source": "decks/angels/exports/angels-0.1.0.txt", "note": "Calling All Angels. Exact supplied 100-card list, with Giada as commander." }
-    ]
-  },
-  {
     "id": "cosmic-spider-man",
     "title": "Cosmic Spider-Man",
     "subtitle": "Five-color Spiders",
@@ -48,6 +36,30 @@
     "defaultVersion": "0.1.0",
     "versions": [
       { "version": "0.1.0", "status": "Playtest list", "source": "decks/cosmic-spider-man/exports/cosmic-spider-man-0.1.0.txt", "note": "The selected 100-card paper list with four cards borrowed from Lathril and 39 lands." }
+    ]
+  },
+  {
+    "id": "norman-villains",
+    "title": "Norman Osborn Villains",
+    "subtitle": "Green Goblin",
+    "medium": "Paper",
+    "format": "Commander",
+    "description": "Bracket 2 paper playtest built around Villains, discard, and mayhem.",
+    "defaultVersion": "0.1.0",
+    "versions": [
+      { "version": "0.1.0", "status": "Playtest list", "source": "decks/norman-villains/exports/norman-villains-0.1.0.txt", "note": "Norman Osborn // Green Goblin leads 99 cards, including 39 lands." }
+    ]
+  },
+  {
+    "id": "angels",
+    "title": "Angels",
+    "subtitle": "Giada, Font of Hope",
+    "medium": "Paper",
+    "format": "Commander",
+    "description": "Calling All Angels: the supplied mono-white Giada Commander list.",
+    "defaultVersion": "0.1.0",
+    "versions": [
+      { "version": "0.1.0", "status": "Saved list", "source": "decks/angels/exports/angels-0.1.0.txt", "note": "Calling All Angels. Exact supplied 100-card list, with Giada as commander." }
     ]
   },
   {
